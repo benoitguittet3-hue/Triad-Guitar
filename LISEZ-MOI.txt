@@ -1,0 +1,15 @@
+TRIAD MASTER – VERSION ANDROID (PWA)
+
+Contenu :
+- index.html : application complète
+- manifest.webmanifest : configuration installable
+- sw.js : cache hors connexion
+- icon.svg : icône
+
+INSTALLATION SUR ANDROID
+1. Hébergez le contenu de ce dossier sur un site HTTPS (par exemple GitHub Pages ou Netlify).
+2. Ouvrez l'adresse HTTPS dans Chrome sur Android.
+3. Ouvrez le menu ⋮ puis choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+4. Lancez Triad Master depuis l'icône. Après le premier chargement, l'application peut fonctionner hors connexion.
+
+IMPORTANT : ce ZIP est une application web installable (PWA), pas un fichier APK. Android exige une adresse HTTPS pour installer une PWA. Ce paquet ne s'installe pas en ouvrant directement index.html depuis le gestionnaire de fichiers.

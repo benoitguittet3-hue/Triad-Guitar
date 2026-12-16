@@ -8,19 +8,59 @@
 <style>
 :root{color-scheme:dark;--bg:#101c28;--panel:#192b3a;--panel2:#22394a;--text:#f2f6f8;--muted:#a9bac6;--accent:#38aa87;--line:#344b5c}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px system-ui,-apple-system,Segoe UI,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-main{max-width:760px;margin:auto;padding:14px 14px 30px}.hero{background:linear-gradient(130deg,#142c40,#28635f);padding:20px;border-radius:20px}.eyebrow{font-size:11px;letter-spacing:2px;opacity:.8;font-weight:800}.hero h1{font-size:28px;margin:6px 0}.stats{display:flex;gap:8px;margin-top:16px}.stat{flex:1;background:#ffffff18;padding:10px;border-radius:12px}.stat b{display:block;font-size:22px}.nav{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:14px 0}.nav button{flex:1;border:0;background:none;color:var(--muted);padding:11px 3px;border-radius:9px;font-weight:700;font-size:13px}.nav button.active{background:#245d54;color:white}.page{display:none}.page.active{display:block}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px;margin:12px 0}.row{display:flex;gap:10px}.field{flex:1;min-width:0}.field label{font-size:13px;font-weight:700;display:block;margin-bottom:6px}select{width:100%;padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:white;font:inherit}.btn{border:0;background:var(--accent);color:#08261e;font-weight:800;padding:13px 15px;border-radius:11px;width:100%;font-size:15px}.btn.secondary{background:var(--panel2);color:white;border:1px solid var(--line)}.big-notes{text-align:center;background:var(--panel2);padding:15px;border-radius:12px;margin:12px 0}.big-notes strong{font-size:27px;display:block}.muted{color:var(--muted);font-size:13px}.board{overflow-x:auto;background:#243b49;border-radius:12px;padding:10px 10px 8px;margin-top:10px;-webkit-overflow-scrolling:touch}.neck{--cw:42px;display:grid;grid-template-columns:30px repeat(25,var(--cw));width:max-content}.neck>div{display:flex;align-items:center;justify-content:center;position:relative}.nk-num{height:22px;font-size:11px;color:#d4dce1;font-weight:700}.nk-num.on{color:#fff}.nk-str{font-size:12px;font-weight:800;color:#fff;height:40px}.nk-str.off{color:#6f8593;font-weight:600}.nk-cell{height:40px;border-right:2px solid #71818b}.nk-cell.f0{border-right:5px solid #d9d2c0;background:#1d3140}.nk-cell:after{content:"";position:absolute;left:0;right:0;top:50%;height:var(--th,2px);background:#b9b1a1;transform:translateY(-50%);opacity:.95}.nk-cell.off:after{opacity:.28}.nk-cell.f0:after{left:0}.nk-inlay{height:20px}.nk-inlay i{width:9px;height:9px;border-radius:50%;background:#7e929e;display:block}.nk-inlay i+i{margin-left:7px}.dot{height:30px;width:30px;border-radius:50%;background:#e5b85c;color:#172c3a;font-size:11px;font-weight:900;display:grid;place-items:center;z-index:2;box-shadow:0 1px 4px #0008}.dot.root{background:#56c49a}.dot.fifth{background:#6aa8f0}.nk-zone{background:#38aa8718}.neck>.nk-str,.neck>.nk-corner{position:sticky;left:0;z-index:4;background:#243b49}.row .btn.secondary{padding:13px 8px;white-space:nowrap}.nk-hint{font-size:11px;color:var(--muted);margin:6px 2px 0}.ruler-wrap{overflow-x:auto;margin-top:10px;-webkit-overflow-scrolling:touch}.ruler{min-width:560px}.rgrid{display:grid;grid-template-columns:repeat(13,1fr)}.rgrid.half{grid-template-columns:repeat(26,1fr)}.rc{text-align:center;padding:2px 1px}.rdeg{font-size:11px;font-weight:800;color:var(--muted);height:16px}.rdeg.hl{color:#fff}.rn{margin:2px auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;line-height:1.05;background:var(--panel2);border:1px solid var(--line);color:#e8eef2}.rn.acc{background:#142230;color:#9fb2bf;border-style:dashed;font-size:9.5px}.rn.root{background:#56c49a;color:#08261e;border:0}.rn.third{background:#e5b85c;color:#172c3a;border:0}.rn.fifth{background:#6aa8f0;color:#0d2236;border:0}.rsemi{font-size:10px;color:#8da1ae;height:15px}.rstep{background:#ffffff14;border-radius:8px;text-align:center;font-size:11px;font-weight:800;padding:4px 0;margin:6px 3px 0;border:1px solid var(--line)}.rstep.a{background:#e5b85c22;border-color:#e5b85c88}.rstep.b{background:#6aa8f022;border-color:#6aa8f088}.rlegend{font-size:12px;color:var(--muted);margin:8px 0 0}.rlabel{font-weight:800;font-size:14px;margin:12px 0 0}.labels{display:none}.seg{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:12px 0}.seg button{flex:1;border:0;background:none;color:var(--muted);padding:10px 2px;border-radius:9px;font-weight:700;font-size:13px}.seg button.active{background:#245d54;color:#fff}.vn{display:grid;grid-template-columns:24px repeat(6,1fr) 20px;max-width:390px;margin:10px auto 0;background:#243b49;border-radius:12px;padding:8px 8px 6px;-webkit-tap-highlight-color:transparent}.vn>div{display:flex;align-items:center;justify-content:center;position:relative;min-height:37px}.vn .h{min-height:26px;font-weight:800;font-size:13px;color:#fff}.vn .fn{font-size:11px;color:#d4dce1;font-weight:700}.vn .c{border-bottom:2px solid #71818b;cursor:pointer}.vn .c.f0{border-bottom:5px solid #d9d2c0;background:#1d3140}.vn .c:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:var(--th,2px);background:#b9b1a1;transform:translateX(-50%);opacity:.85}.vn .in i{width:7px;height:7px;border-radius:50%;background:#7e929e;display:block}.vn .in i+i{margin-left:3px}.nt{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;z-index:2;position:relative;box-shadow:0 1px 3px #0007}.nt.nat{background:#e8eef2;color:#13222e}.nt.acc{background:#142230;color:#aebfcb;border:1px dashed #6f8593}.nt.sel,.nt.ok{background:#56c49a;color:#08261e}.nt.q{background:#e5b85c;color:#172c3a;font-size:16px;animation:pulse 1.2s infinite}.nt.bad{background:#c0505a;color:#fff}.vn .c.hint{background:#e5b85c55;animation:pulse .6s 2}@keyframes pulse{50%{transform:scale(1.1)}}.vn.s>div{min-height:27px}.vn.s .h{min-height:22px}.vn.s .nt{width:24px;height:24px;font-size:11px}.vn.s .nt.q{font-size:14px}#nAns{position:sticky;bottom:6px;background:var(--panel);padding:4px 0 2px;z-index:5}.agrid{display:grid;gap:6px;margin-top:8px}.agrid.n7{grid-template-columns:repeat(7,1fr)}.agrid.n5{grid-template-columns:repeat(5,1fr);padding:0 6%}.nbtn{border:1px solid var(--line);background:var(--panel2);color:#fff;border-radius:10px;padding:9px 0;font-weight:800;font-size:14px;line-height:1.15}.nbtn small{display:block;font-weight:600;font-size:10px;color:var(--muted)}.nbtn.correct{background:#245d54;border-color:#38aa87}.nbtn.wrong{background:#5c2a2f;border-color:#c0505a}ul.tips{padding-left:18px;margin:8px 0 0;color:var(--muted);font-size:14px;line-height:1.55}ul.tips b{color:#fff}.hidden{display:none!important}.pill{display:inline-block;background:var(--panel2);padding:5px 9px;border-radius:30px;font-size:11px;margin:3px}.choice{width:100%;text-align:left;padding:14px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:white;margin:5px 0;font:inherit}.choice.correct{border-color:#38aa87;background:#164a3e}.choice.wrong{border-color:#d66;background:#4a252b}.hidden{display:none!important}.feedback{padding:12px;background:var(--panel2);border-radius:10px;margin-top:10px}.progress{height:9px;background:var(--panel2);border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--accent)}h2{font-size:20px;margin:18px 0 5px}h3{margin:3px 0 8px}p{line-height:1.45}.small{font-size:12px;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
+main{max-width:760px;margin:auto;padding:14px 14px 30px}.hero{background:linear-gradient(130deg,#142c40,#28635f);padding:20px;border-radius:20px}.eyebrow{font-size:11px;letter-spacing:2px;opacity:.8;font-weight:800}.hero h1{font-size:28px;margin:6px 0}.stats{display:flex;gap:8px;margin-top:16px}.stat{flex:1;background:#ffffff18;padding:10px;border-radius:12px}.stat b{display:block;font-size:22px}.nav{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:14px 0}.nav button{flex:1;border:0;background:none;color:var(--muted);padding:11px 3px;border-radius:9px;font-weight:700;font-size:13px}.nav button.active{background:#245d54;color:white}.page{display:none}.page.active{display:block}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px;margin:12px 0}.row{display:flex;gap:10px}.field{flex:1;min-width:0}.field label{font-size:13px;font-weight:700;display:block;margin-bottom:6px}select{width:100%;padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:white;font:inherit}.btn{border:0;background:var(--accent);color:#08261e;font-weight:800;padding:13px 15px;border-radius:11px;width:100%;font-size:15px}.btn.secondary{background:var(--panel2);color:white;border:1px solid var(--line)}.big-notes{text-align:center;background:var(--panel2);padding:15px;border-radius:12px;margin:12px 0}.big-notes strong{font-size:27px;display:block}.muted{color:var(--muted);font-size:13px}.board{overflow-x:auto;background:#243b49;border-radius:12px;padding:10px 10px 8px;margin-top:10px;-webkit-overflow-scrolling:touch}.neck{--cw:42px;display:grid;grid-template-columns:30px repeat(25,var(--cw));width:max-content}.neck>div{display:flex;align-items:center;justify-content:center;position:relative}.nk-num{height:22px;font-size:11px;color:#d4dce1;font-weight:700}.nk-num.on{color:#fff}.nk-str{font-size:12px;font-weight:800;color:#fff;height:40px}.nk-str.off{color:#6f8593;font-weight:600}.nk-cell{height:40px;border-right:2px solid #71818b}.nk-cell.f0{border-right:5px solid #d9d2c0;background:#1d3140}.nk-cell:after{content:"";position:absolute;left:0;right:0;top:50%;height:var(--th,2px);background:#b9b1a1;transform:translateY(-50%);opacity:.95}.nk-cell.off:after{opacity:.28}.nk-cell.f0:after{left:0}.nk-inlay{height:20px}.nk-inlay i{width:9px;height:9px;border-radius:50%;background:#7e929e;display:block}.nk-inlay i+i{margin-left:7px}.dot{height:30px;width:30px;border-radius:50%;background:#e5b85c;color:#172c3a;font-size:11px;font-weight:900;display:grid;place-items:center;z-index:2;box-shadow:0 1px 4px #0008}.dot.root{background:#56c49a}.dot.fifth{background:#6aa8f0}.nk-zone{background:#38aa8718}.neck>.nk-str,.neck>.nk-corner{position:sticky;left:0;z-index:4;background:#243b49}.row .btn.secondary{padding:13px 8px;white-space:nowrap}.nk-hint{font-size:11px;color:var(--muted);margin:6px 2px 0}.ruler-wrap{overflow-x:auto;margin-top:10px;-webkit-overflow-scrolling:touch}.ruler{min-width:560px}.rgrid{display:grid;grid-template-columns:repeat(13,1fr)}.rgrid.half{grid-template-columns:repeat(26,1fr)}.rc{text-align:center;padding:2px 1px}.rdeg{font-size:11px;font-weight:800;color:var(--muted);height:16px}.rdeg.hl{color:#fff}.rn{margin:2px auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;line-height:1.05;background:var(--panel2);border:1px solid var(--line);color:#e8eef2}.rn.acc{background:#142230;color:#9fb2bf;border-style:dashed;font-size:9.5px}.rn.root{background:#56c49a;color:#08261e;border:0}.rn.third{background:#e5b85c;color:#172c3a;border:0}.rn.fifth{background:#6aa8f0;color:#0d2236;border:0}.rsemi{font-size:10px;color:#8da1ae;height:15px}.rstep{background:#ffffff14;border-radius:8px;text-align:center;font-size:11px;font-weight:800;padding:4px 0;margin:6px 3px 0;border:1px solid var(--line)}.rstep.a{background:#e5b85c22;border-color:#e5b85c88}.rstep.b{background:#6aa8f022;border-color:#6aa8f088}.rlegend{font-size:12px;color:var(--muted);margin:8px 0 0}.rlabel{font-weight:800;font-size:14px;margin:12px 0 0}.labels{display:none}.seg{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:12px 0}.seg button{flex:1;border:0;background:none;color:var(--muted);padding:10px 2px;border-radius:9px;font-weight:700;font-size:13px}.seg button.active{background:#245d54;color:#fff}.vn{display:grid;grid-template-columns:24px repeat(6,1fr) 20px;max-width:390px;margin:10px auto 0;background:#243b49;border-radius:12px;padding:8px 8px 6px;-webkit-tap-highlight-color:transparent}.vn>div{display:flex;align-items:center;justify-content:center;position:relative;min-height:37px}.vn .h{min-height:26px;font-weight:800;font-size:13px;color:#fff}.vn .fn{font-size:11px;color:#d4dce1;font-weight:700}.vn .c{border-bottom:2px solid #71818b;cursor:pointer}.vn .c.f0{border-bottom:5px solid #d9d2c0;background:#1d3140}.vn .c:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:var(--th,2px);background:#b9b1a1;transform:translateX(-50%);opacity:.85}.vn .in i{width:7px;height:7px;border-radius:50%;background:#7e929e;display:block}.vn .in i+i{margin-left:3px}.nt{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;z-index:2;position:relative;box-shadow:0 1px 3px #0007}.nt.nat{background:#e8eef2;color:#13222e}.nt.acc{background:#142230;color:#aebfcb;border:1px dashed #6f8593}.nt.sel,.nt.ok{background:#56c49a;color:#08261e}.nt.q{background:#e5b85c;color:#172c3a;font-size:16px;animation:pulse 1.2s infinite}.nt.bad{background:#c0505a;color:#fff}.vn .c.hint{background:#e5b85c55;animation:pulse .6s 2}@keyframes pulse{50%{transform:scale(1.1)}}.vn.s>div{min-height:27px}.vn.s .h{min-height:22px}.vn.s .nt{width:24px;height:24px;font-size:11px}.vn.s .nt.q{font-size:14px}#nAns{position:sticky;bottom:6px;background:var(--panel);padding:4px 0 2px;z-index:5}.agrid{display:grid;gap:6px;margin-top:8px}.agrid.n7{grid-template-columns:repeat(7,1fr)}.agrid.n5{grid-template-columns:repeat(5,1fr);padding:0 6%}.nbtn{border:1px solid var(--line);background:var(--panel2);color:#fff;border-radius:10px;padding:9px 0;font-weight:800;font-size:14px;line-height:1.15}.nbtn small{display:block;font-weight:600;font-size:10px;color:var(--muted)}.nbtn.correct{background:#245d54;border-color:#38aa87}.nbtn.wrong{background:#5c2a2f;border-color:#c0505a}ul.tips{padding-left:18px;margin:8px 0 0;color:var(--muted);font-size:14px;line-height:1.55}ul.tips b{color:#fff}.hidden{display:none!important}.hero svg{display:block;width:100%;height:auto;max-height:175px;margin:8px 0 0}.mini{display:flex;justify-content:space-between;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:13px;margin-bottom:8px}.intro{color:var(--muted);line-height:1.5;margin:4px 2px 8px}.intro b{color:#fff}.menu{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:13px 14px;margin:10px 0;cursor:pointer}.mt{display:flex;align-items:center;gap:10px;font-size:17px}.mt .go{margin-left:auto;color:var(--accent);font-weight:800}.menu p{margin:6px 0 10px;color:var(--muted);font-size:14px;line-height:1.4}.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{border:1px solid var(--line);background:var(--panel2);color:#fff;border-radius:30px;padding:6px 12px;font-size:12px;font-weight:700}.beer{background:linear-gradient(130deg,#2a2a18,#3a3116);border-color:#6b5a2a}.beer h3{margin-top:0}.bbtn{flex:1;border:0;border-radius:11px;padding:9px 4px;background:#e5b85c;color:#2b2208;font-weight:800;font-size:13px;line-height:1.25}.bbtn small{display:block;font-weight:700;font-size:11px;opacity:.8}.th{margin:20px 2px 0}.ivrow{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}.ivrow:first-child{border-top:0}.ivab{min-width:46px;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:6px 0;font-weight:800}.ivm{flex:1;min-width:0}.ivm b{display:block;font-size:14px}.ivm span{font-size:12px;color:var(--muted)}.ivn{font-size:12px;color:#e5b85c;font-weight:800;white-space:nowrap}.nt.iv{background:#e5b85c;color:#172c3a}.agrid.n3{grid-template-columns:repeat(3,1fr)}.agrid.n4{grid-template-columns:repeat(4,1fr)}.pill{display:inline-block;background:var(--panel2);padding:5px 9px;border-radius:30px;font-size:11px;margin:3px}.choice{width:100%;text-align:left;padding:14px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:white;margin:5px 0;font:inherit}.choice.correct{border-color:#38aa87;background:#164a3e}.choice.wrong{border-color:#d66;background:#4a252b}.hidden{display:none!important}.feedback{padding:12px;background:var(--panel2);border-radius:10px;margin-top:10px}.progress{height:9px;background:var(--panel2);border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--accent)}h2{font-size:20px;margin:18px 0 5px}h3{margin:3px 0 8px}p{line-height:1.45}.small{font-size:12px;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
 @media(min-width:600px){main{padding:22px}.hero h1{font-size:34px}}
 </style></head>
 <body><main>
-<header class="hero"><div class="eyebrow">GUITAR TRAINING STUDIO</div><h1>TRIAD MASTER 🎸</h1><div>Le manche devient ton terrain de jeu.</div><div class="stats"><div class="stat"><b id="score">0</b><span class="small">Points</span></div><div class="stat"><b id="level">1</b><span class="small">Niveau</span></div><div class="stat"><b id="streak">0</b><span class="small">Série</span></div></div></header>
-<nav class="nav"><button class="active" data-page="explore">Explorer</button><button data-page="learn">Cours</button><button data-page="notes">Notes</button><button data-page="quiz">Quiz</button><button data-page="progress">Progrès</button></nav>
-<section id="explore" class="page active">
+<header class="hero" id="hero"><div class="eyebrow">GUITAR TRAINING STUDIO</div><h1>TRIAD MASTER 🎸</h1><div>Le manche devient ton terrain de jeu.</div><svg viewBox="0 0 360 190" role="img" aria-label="Guitariste stylisé en plein solo">
+<defs><radialGradient id="spot" cx="50%" cy="48%" r="55%"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="gtr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd76a"/><stop offset="1" stop-color="#e0792f"/></linearGradient></defs>
+<polygon points="40,0 90,0 190,175 120,175" fill="#fff" opacity=".07"/><polygon points="320,0 270,0 190,175 250,175" fill="#fff" opacity=".07"/>
+<ellipse cx="180" cy="92" rx="160" ry="98" fill="url(#spot)"/>
+<ellipse cx="172" cy="180" rx="105" ry="7" fill="#06121b" opacity=".5"/>
+<g stroke="#0a1722" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M168 114 L146 148 L112 172" stroke-width="14"/><path d="M172 114 L208 138 L216 172" stroke-width="14"/>
+<path d="M100 176 H122" stroke-width="9"/><path d="M208 177 H230" stroke-width="9"/>
+<path d="M170 114 L150 72" stroke-width="24"/>
+<path d="M150 76 L172 100 L190 114" stroke-width="9"/>
+</g>
+<g transform="rotate(-32 194 116)"><rect x="214" y="112" width="100" height="7" rx="2" fill="#2b1f14"/><rect x="214" y="113" width="100" height="2" fill="#d9c9a0" opacity=".7"/><rect x="312" y="107" width="18" height="15" rx="3" fill="#2b1f14"/>
+<path d="M220 110 L215 93 C211 87 203 89 201 97 C195 101 190 99 184 97 C167 93 157 104 157 116 C157 128 167 139 184 135 C190 133 195 131 201 135 C203 143 211 145 215 139 L220 122 Z" fill="url(#gtr)" stroke="#a5521c" stroke-width="1.5"/><circle cx="176" cy="116" r="4" fill="#2b1f14" opacity=".55"/><rect x="186" y="106" width="3" height="20" rx="1" fill="#2b1f14"/><rect x="198" y="106" width="3" height="20" rx="1" fill="#2b1f14"/></g>
+<g stroke="#0a1722" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M152 74 L196 62 L240 87" stroke-width="9"/></g>
+<circle cx="142" cy="50" r="12.5" fill="#0a1722"/>
+<path d="M136 41 C120 26 98 32 80 48 C98 46 108 50 114 58 C102 60 94 70 86 84 C104 74 118 68 132 62 Z" fill="#0a1722"/>
+<g fill="#ffd76a"><path d="M338 26 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z"/><path d="M56 62 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/><path d="M262 140 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" opacity=".8"/></g>
+<g stroke="#ffd76a" stroke-width="3" stroke-linecap="round" fill="none"><path d="M300 54 q12 -6 18 4"/><path d="M308 66 q10 -4 14 6" opacity=".7"/></g>
+<text x="318" y="98" font-size="22" fill="#fff" opacity=".85">♪</text><text x="62" y="120" font-size="18" fill="#fff" opacity=".6">♫</text><text x="246" y="38" font-size="16" fill="#ffd76a" opacity=".9">♪</text>
+</svg><div class="stats"><div class="stat"><b id="score">0</b><span class="small">Points</span></div><div class="stat"><b id="level">1</b><span class="small">Niveau</span></div><div class="stat"><b id="streak">0</b><span class="small">Série</span></div></div></header>
+<div class="mini hidden" id="mini"><b>TRIAD MASTER 🎸</b><span><b id="mscore">0</b> pts · niv. <b id="mlevel">1</b> · série <b id="mstreak">0</b></span></div>
+<nav class="nav"><button class="active" data-page="home">Accueil</button><button data-page="explore">Explorer</button><button data-page="learn">Cours</button><button data-page="quiz">Quiz</button><button data-page="progress">Progrès</button></nav>
+<section id="home" class="page active">
+<p class="intro">Triad Master t'apprend à lire le manche : trouve tes <b>triades</b>, retiens où vivent les <b>notes</b> et reconnais chaque <b>intervalle</b>. Dix minutes par jour suffisent.</p>
+<div class="menu" data-goto="explore"><div class="mt"><span>🎯</span><b>Explorer</b><span class="go">→</span></div><p>Découvre les triades, les notes et les intervalles directement sur le manche.</p><div class="chips"><button data-goto="explore" data-sub="triads">Triades</button><button data-goto="explore" data-sub="notes">Notes</button><button data-goto="explore" data-sub="intervals">Intervalles</button></div></div>
+<div class="menu" data-goto="learn"><div class="mt"><span>📘</span><b>Cours</b><span class="go">→</span></div><p>Comprends la théorie : triades, astuces pour retenir les notes, intervalles et repères sonores.</p><div class="chips"><button data-goto="learn" data-sub="triads">Triades</button><button data-goto="learn" data-sub="notes">Notes</button><button data-goto="learn" data-sub="intervals">Intervalles</button></div></div>
+<div class="menu" data-goto="quiz"><div class="mt"><span>🎮</span><b>Quiz</b><span class="go">→</span></div><p>Teste-toi sur les triades, les notes et les intervalles et gagne des points.</p><div class="chips"><button data-goto="quiz" data-sub="triads">Triades</button><button data-goto="quiz" data-sub="notes">Notes</button><button data-goto="quiz" data-sub="intervals">Intervalles</button></div></div>
+<div class="menu" data-goto="progress"><div class="mt"><span>📈</span><b>Progrès</b><span class="go">→</span></div><p>Suis ta progression : points, niveau et réussite pour chaque thème.</p></div>
+<div class="card beer"><h3>Une tournée pour le dev ? 🍻</h3><p class="muted">Si Triad Master t'aide à progresser, offre-moi un verre : sans mousse, sans pression, l'appli reste gratuite.</p>
+<div class="row"><button class="bbtn" data-amt="2">🍺 Un galopin<small>2 €</small></button><button class="bbtn" data-amt="3">🍺 Un demi<small>3 €</small></button><button class="bbtn" data-amt="5">🍻 Une pinte<small>5 €</small></button></div>
+<p class="small" id="beerMsg" style="margin:8px 0 0">100 % volontaire · paiement sécurisé via PayPal</p></div>
+</section>
+<section id="explore" class="page">
+<div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button></div>
+<div class="sub" data-sub="triads">
 <h2>Explorateur de triades</h2><p class="muted">Choisis un accord, un jeu de cordes et un renversement.</p>
 <div class="card"><div class="row"><div class="field"><label>Tonalité</label><select id="key"></select></div><div class="field"><label>Type</label><select id="quality"><option value="maj">Majeur</option><option value="min">Mineur</option><option value="dim">Diminué</option></select></div></div><div class="row" style="margin-top:12px"><div class="field"><label>Jeu de cordes</label><select id="strings"><option value="123">Cordes 1–2–3</option><option value="234">Cordes 2–3–4</option><option value="345">Cordes 3–4–5</option></select></div><div class="field"><label>Renversement</label><select id="inversion"><option value="0">Fondamental</option><option value="1">1er</option><option value="2">2e</option></select></div></div><button class="btn" id="find" style="margin-top:14px">Trouver ma triade →</button></div>
 <div class="card"><h3 id="chordTitle">Do majeur</h3><div class="big-notes"><span class="small">LES TROIS NOTES</span><strong id="notes">C – E – G</strong><span class="muted" id="formula">1 – 3 – 5</span></div><div><span class="pill">🟢 Fondamentale</span><span class="pill">🟡 Tierce</span><span class="pill">🔵 Quinte</span></div><div class="board" id="board"></div><p class="nk-hint">↔ Fais défiler le manche · zone verte = position affichée · cordes grisées = non jouées</p><p class="muted" id="shapeInfo"></p><div class="row"><button class="btn secondary" id="prev">↺ Précédente</button><button class="btn secondary" id="next">Position suivante ↻</button></div><p class="small">Accordage standard : Mi–La–Ré–Sol–Si–Mi. Manche complet : 24 frettes, 6 cordes (la corde aiguë en haut).</p></div>
 <div class="card"><h3>Échelle des demi-tons</h3><p class="muted" id="rulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ruler"></div></div></div>
+</div>
+<div class="sub hidden" data-sub="notes"><h2>Les notes sur le manche</h2><p class="muted">Observe le manche et écoute chaque note en la touchant.</p><div style="text-align:right"><button class="btn secondary sndBtn" style="width:auto;padding:7px 12px;font-size:13px">🔊 Son activé</button></div><div class="card"><div class="field"><label>Afficher</label><select id="nFilter"></select></div><div id="nMapBoard"></div><p class="muted" id="nMapInfo" style="text-align:center"></p></div></div>
+<div class="sub hidden" data-sub="intervals"><h2>Explorateur d'intervalles</h2><p class="muted">Touche une case du manche pour choisir ta note de départ, puis choisis l'intervalle : les cases dorées montrent où il se trouve.</p>
+<div class="card"><div class="field"><label>Intervalle</label><select id="ivSel"></select></div><div style="margin-top:10px"><span class="pill">🟢 Note de départ</span><span class="pill">🟡 Intervalle</span></div><div id="ivBoard"></div><p class="muted" id="ivInfo" style="text-align:center"></p><button class="btn secondary" id="ivPlay">🔊 Écouter l'intervalle</button></div>
+<div class="card"><h3>Sur l'échelle des demi-tons</h3><p class="muted" id="ivRulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ivRuler"></div></div></div></div>
 </section>
 <section id="learn" class="page">
+<div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button></div>
+<div class="sub" data-sub="triads">
 <h2>L'école des triades</h2>
 <div class="card"><h3>Triade majeure</h3><strong>1 – 3 – 5</strong><p class="muted">Fondamentale, tierce majeure et quinte juste. Exemple : Do – Mi – Sol.</p></div>
 <div class="card"><h3>Triade mineure</h3><strong>1 – ♭3 – 5</strong><p class="muted">Fondamentale, tierce mineure et quinte juste. Exemple : La – Do – Mi.</p></div>
@@ -28,27 +68,44 @@ main{max-width:760px;margin:auto;padding:14px 14px 30px}.hero{background:linear-
 <div class="card"><h3>Les renversements</h3><p><b>État fondamental :</b> fondamentale à la basse.</p><p><b>Premier :</b> tierce à la basse.</p><p><b>Deuxième :</b> quinte à la basse.</p></div>
 <div class="card"><h3>Échelle des demi-tons</h3><p class="muted">Compare les trois triades sur une même règle chromatique. Les cases pointillées sont les notes « entre » les naturelles (dièses / bémols).</p><div class="field"><label>Tonalité</label><select id="ruleKey"></select></div><div class="ruler-wrap"><div class="ruler" id="rulersAll"></div></div><p class="rlegend">La tierce passe de 4 à 3 demi-tons (♭3) pour passer de majeur à mineur ; la quinte descend de 7 à 6 demi-tons (♭5) pour devenir diminuée.</p></div>
 <div class="card"><h3>Triades dans une gamme majeure</h3><div id="scale" class="row" style="flex-wrap:wrap"></div><p class="muted">I majeur · ii mineur · iii mineur · IV majeur · V majeur · vi mineur · vii diminué.</p></div>
-</section>
-<section id="notes" class="page">
-<h2>Apprendre les notes du manche</h2>
-<p class="muted">Méthode en 3 étapes : <b>observe et écoute</b> (1), <b>reconnais vite</b> (2), puis <b>chasse</b> toutes les occurrences d'une note (3). Commence par les notes naturelles, une corde à la fois.</p>
-<div class="seg" id="nmodes"><button class="active" data-m="map">1 · Repères</button><button data-m="quiz">2 · Quelle note ?</button><button data-m="hunt">3 · Chasse</button></div>
-<div style="text-align:right"><button class="btn secondary" id="nSnd" style="width:auto;padding:7px 12px;font-size:13px">🔊 Son activé</button></div>
-<div id="nm-map"><div class="card"><div class="field"><label>Afficher</label><select id="nFilter"></select></div><div id="nMapBoard"></div><p class="muted" id="nMapInfo" style="text-align:center"></p></div>
+</div>
+<div class="sub hidden" data-sub="notes"><h2>L'école des notes</h2>
+<div class="card"><h3>Une méthode en 3 étapes</h3><p class="muted"><b>1. Repères</b> : observe le manche et écoute chaque note.<br><b>2. Quelle note ?</b> : reconnais-la vite (les cases ratées reviennent plus souvent).<br><b>3. Chasse</b> : trouve toutes les occurrences d'une note.</p><div class="row"><button class="btn secondary" data-goto="explore" data-sub="notes">Voir le manche</button><button class="btn" data-goto="quiz" data-sub="notes">S'entraîner</button></div></div>
 <div class="card"><h3>Les astuces qui font gagner du temps</h3><ul class="tips"><li><b>7 notes naturelles</b> : C D E F G A B (Do Ré Mi Fa Sol La Si).</li><li><b>Entre deux naturelles</b> : 2 frettes (un ton), sauf <b>E–F</b> et <b>B–C</b> : 1 frette (un demi-ton). Les cases pointillées sont les dièses / bémols.</li><li><b>Frette 12</b> = même note que la corde à vide.</li><li><b>Frette 5</b> = la note de la corde à vide juste à côté (sauf sur la corde de Sol : frette 4 pour Si).</li><li><b>Forme d'octave</b> : 2 cordes plus haut et 2 frettes plus loin (3 frettes si le saut passe entre Sol et Si).</li></ul></div></div>
-<div id="nm-quiz" class="hidden"><div class="card"><div class="row"><div class="field"><label>Corde</label><select id="qStr"><option value="all">Toutes</option><option value="0">Mi grave (E)</option><option value="1">La (A)</option><option value="2">Ré (D)</option><option value="3">Sol (G)</option><option value="4">Si (B)</option><option value="5">Mi aigu (e)</option></select></div><div class="field"><label>Notes</label><select id="qNotes"><option value="nat">Naturelles</option><option value="all">Toutes</option></select></div></div>
+<div class="sub hidden" data-sub="intervals"><h2>L'école des intervalles</h2>
+<div class="card"><h3>Qu'est-ce qu'un intervalle ?</h3><p class="muted">C'est la distance entre deux notes, comptée en demi-tons : sur le manche, <b>une frette = un demi-ton</b>. Son nom combine un numéro (seconde, tierce, quarte…) et une qualité : <b>juste</b> (quarte, quinte, octave), <b>majeur / mineur</b> (seconde, tierce, sixte, septième). Mineur = majeur moins un demi-ton.</p></div>
+<div class="card"><h3>Les 12 intervalles</h3><p class="muted">Touche une ligne pour écouter l'intervalle. Les repères sonores sont les premières notes de chaque morceau.</p><div id="ivTable"></div></div>
+<div class="card"><h3>Le lien avec les triades</h3><p class="muted">Une triade empile deux tierces :<br>🟢 <b>Majeure</b> = tierce majeure (4) + tierce mineure (3)<br>🟡 <b>Mineure</b> = tierce mineure (3) + tierce majeure (4)<br>🔵 <b>Diminuée</b> = tierce mineure (3) + tierce mineure (3)</p></div>
+<div class="card"><h3>Astuces sur le manche</h3><ul class="tips"><li><b>Même corde</b> : l'intervalle est n frettes plus loin (une tierce majeure = 4 frettes).</li><li><b>Corde du dessus</b> : enlève 5 frettes (4 entre Sol et Si). Exemple : la quinte juste est 2 frettes plus loin sur la corde du dessus.</li><li><b>Octave</b> : 2 cordes plus haut, 2 frettes plus loin.</li></ul></div></div>
+</section>
+<section id="quiz" class="page">
+<div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button></div>
+<div class="sub" data-sub="triads">
+<h2>Le défi des triades</h2><div class="card"><div class="small" id="qcount">Question 1</div><div class="big-notes"><span class="small">IDENTIFIE CET ACCORD</span><strong id="qnotes">C – E – G</strong></div><p class="muted">Cette triade est-elle majeure, mineure ou diminuée ?</p><div id="choices"><button class="choice" data-answer="maj">Majeure</button><button class="choice" data-answer="min">Mineure</button><button class="choice" data-answer="dim">Diminuée</button></div><div class="feedback hidden" id="feedback" aria-live="polite"></div><button class="btn hidden" id="qnext" style="margin-top:12px">Question suivante →</button></div><div class="row"><div class="stat"><b id="correct">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="total">0</b><span class="small">Questions</span></div><div class="stat"><b id="percent">0%</b><span class="small">Réussite</span></div></div><button class="btn secondary" id="reset" style="margin-top:12px">Recommencer</button></div>
+<div class="sub hidden" data-sub="notes"><h2>Le défi des notes</h2>
+<div class="seg" id="nmodes"><button class="active" data-m="quiz">Quelle note ?</button><button data-m="hunt">Chasse</button></div><div style="text-align:right"><button class="btn secondary sndBtn" style="width:auto;padding:7px 12px;font-size:13px">🔊 Son activé</button></div>
+<div id="nm-quiz"><div class="card"><div class="row"><div class="field"><label>Corde</label><select id="qStr"><option value="all">Toutes</option><option value="0">Mi grave (E)</option><option value="1">La (A)</option><option value="2">Ré (D)</option><option value="3">Sol (G)</option><option value="4">Si (B)</option><option value="5">Mi aigu (e)</option></select></div><div class="field"><label>Notes</label><select id="qNotes"><option value="nat">Naturelles</option><option value="all">Toutes</option></select></div></div>
 <div id="nQBoard"></div><p class="muted" id="nQInfo" style="text-align:center"></p><div id="nAns"></div><div class="feedback hidden" id="nFeed" aria-live="polite"></div><button class="btn hidden" id="nNext" style="margin-top:10px">Note suivante →</button></div>
 <div class="row"><div class="stat"><b id="nqC">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="nqT">0</b><span class="small">Questions</span></div><div class="stat"><b id="nqP">0%</b><span class="small">Réussite</span></div></div><p class="muted">Les cases ratées reviennent plus souvent, comme une vraie révision espacée. +5 points par bonne réponse.</p></div>
 <div id="nm-hunt" class="hidden"><div class="card"><div class="field"><label>Notes</label><select id="hNotes"><option value="nat">Naturelles</option><option value="all">Toutes</option></select></div>
 <div class="big-notes"><span class="small">TROUVE TOUTES LES</span><strong id="hTarget">C</strong><span class="small"><span id="hCount">0 / 0</span> · <span id="hTime">0 s</span></span></div>
-<div id="nHBoard"></div><p class="muted" id="hMsg" style="text-align:center"></p><div class="row"><button class="btn secondary" id="hHint">💡 Indice (−3 pts)</button><button class="btn hidden" id="hNext">Note suivante →</button></div></div></div>
+<div id="nHBoard"></div><p class="muted" id="hMsg" style="text-align:center"></p><div class="row"><button class="btn secondary" id="hHint">💡 Indice (−3 pts)</button><button class="btn hidden" id="hNext">Note suivante →</button></div></div></div></div>
+<div class="sub hidden" data-sub="intervals"><h2>Le défi des intervalles</h2>
+<div class="seg" id="ivmodes"><button class="active" data-m="rec">Reconnaître</button><button data-m="build">Construire</button></div>
+<div class="card"><div class="field"><label>Niveau</label><select id="ivLevel"><option value="common">Courants (2M, 3m, 3M, 4J, 5J, 8J)</option><option value="all">Tous les intervalles</option></select></div>
+<div id="ivQBoard"></div><div class="big-notes"><span class="small" id="ivQLabel"></span><strong id="ivQText"></strong></div><div id="ivAns"></div><div class="feedback hidden" id="ivFeed" aria-live="polite"></div><button class="btn hidden" id="ivNext" style="margin-top:10px">Intervalle suivant →</button></div>
+<div class="row"><div class="stat"><b id="ivC">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="ivT">0</b><span class="small">Questions</span></div><div class="stat"><b id="ivP">0%</b><span class="small">Réussite</span></div></div><p class="muted">+5 points par bonne réponse. Reconnaître : lis la forme sur le manche. Construire : trouve la note.</p></div>
 </section>
-<section id="quiz" class="page">
-<h2>Le défi des triades</h2><div class="card"><div class="small" id="qcount">Question 1</div><div class="big-notes"><span class="small">IDENTIFIE CET ACCORD</span><strong id="qnotes">C – E – G</strong></div><p class="muted">Cette triade est-elle majeure, mineure ou diminuée ?</p><div id="choices"><button class="choice" data-answer="maj">Majeure</button><button class="choice" data-answer="min">Mineure</button><button class="choice" data-answer="dim">Diminuée</button></div><div class="feedback hidden" id="feedback" aria-live="polite"></div><button class="btn hidden" id="qnext" style="margin-top:12px">Question suivante →</button></div><div class="row"><div class="stat"><b id="correct">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="total">0</b><span class="small">Questions</span></div><div class="stat"><b id="percent">0%</b><span class="small">Réussite</span></div></div><button class="btn secondary" id="reset" style="margin-top:12px">Recommencer</button></section>
-<section id="progress" class="page"><h2>Mon évolution</h2><div class="row"><div class="stat"><b id="pscore">0</b><span class="small">Points gagnés</span></div><div class="stat"><b id="plevel">Débutant</b><span class="small">Niveau</span></div></div><div class="card"><div class="row" style="justify-content:space-between"><b>Progression vers 100 points</b><b id="pct">0%</b></div><div class="progress" style="margin-top:12px"><span id="bar" style="width:0%"></span></div></div><div class="card"><h3>Défi du jour</h3><p class="muted">Trouve cinq triades différentes en changeant les renversements et les jeux de cordes.</p><p><b id="exploredCount">0</b> <span class="muted">/ 5 combinaisons explorées</span></p><button class="btn" id="practice">Reprendre l'exploration</button></div><div class="card"><h3>Notes du manche</h3><div class="row"><div class="stat"><b id="pnq">0%</b><span class="small">Réussite « Quelle note ? »</span></div><div class="stat"><b id="pnh">0</b><span class="small">Chasses réussies</span></div></div><button class="btn secondary" id="goNotes" style="margin-top:12px">S'entraîner sur le manche</button></div></section>
+<section id="progress" class="page"><h2>Mon évolution</h2><div class="row"><div class="stat"><b id="pscore">0</b><span class="small">Points gagnés</span></div><div class="stat"><b id="plevel">Débutant</b><span class="small">Niveau</span></div></div><div class="card"><div class="row" style="justify-content:space-between"><b>Progression vers 100 points</b><b id="pct">0%</b></div><div class="progress" style="margin-top:12px"><span id="bar" style="width:0%"></span></div></div>
+<h3 class="th">🎹 Triades</h3><div class="card"><div class="row"><div class="stat"><b id="ptq">0%</b><span class="small">Réussite au quiz</span></div><div class="stat"><b id="exploredCount">0</b><span class="small">Combinaisons explorées (défi : 5)</span></div></div><button class="btn" id="practice" style="margin-top:12px">Reprendre l'exploration</button></div>
+<h3 class="th">🎸 Notes</h3><div class="card"><div class="row"><div class="stat"><b id="pnq">0%</b><span class="small">Réussite « Quelle note ? »</span></div><div class="stat"><b id="pnh">0</b><span class="small">Chasses réussies</span></div></div><button class="btn secondary" id="goNotes" style="margin-top:12px">S'entraîner sur le manche</button></div>
+<h3 class="th">↔ Intervalles</h3><div class="card"><div class="row"><div class="stat"><b id="pii">0%</b><span class="small">Réussite</span></div><div class="stat"><b id="pic">0</b><span class="small">Bonnes réponses</span></div></div><button class="btn secondary" id="goIv" style="margin-top:12px">S'entraîner sur les intervalles</button></div></section>
 <footer>TRIAD MASTER · Apprendre · Jouer · Maîtriser</footer>
 </main>
+
 <script>
+/* ===== À MODIFIER : ton identifiant PayPal.Me (par exemple 'jeandupont') pour activer les boutons bière ===== */
+const PAYPAL_ID='VOTRE_IDENTIFIANT';
 (()=>{
 const $=id=>document.getElementById(id),
 N=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'],
@@ -65,8 +122,8 @@ SNAME=['E','A','D','G','B','e'],
 DEG=['1','♭2','2','♭3','3','4','♭5','5','♭6','6','♭7','7','8'],
 MAXF=24,
 STEPTXT={maj:['tierce majeure','tierce mineure'],min:['tierce mineure','tierce majeure'],dim:['tierce mineure','tierce mineure']};
-let state={key:0,quality:'maj',strings:'123',inversion:0},shapes=[],shapeIndex=0,score=0,streak=0,correct=0,total=0,q=null,answered=false,explored=new Set(),nc=0,nt=0,nh=0,miss={};
-try{let s=JSON.parse(localStorage.getItem('triadMaster'));if(s){score=s.score||0;streak=s.streak||0;correct=s.correct||0;total=s.total||0;explored=new Set(s.explored||[]);nc=s.nc||0;nt=s.nt||0;nh=s.nh||0;miss=s.miss||{}}}catch(e){}
+let state={key:0,quality:'maj',strings:'123',inversion:0},shapes=[],shapeIndex=0,score=0,streak=0,correct=0,total=0,q=null,answered=false,explored=new Set(),nc=0,nt=0,nh=0,miss={},ic=0,it=0;
+try{let s=JSON.parse(localStorage.getItem('triadMaster'));if(s){score=s.score||0;streak=s.streak||0;correct=s.correct||0;total=s.total||0;explored=new Set(s.explored||[]);nc=s.nc||0;nt=s.nt||0;nh=s.nh||0;miss=s.miss||{};ic=s.ic||0;it=s.it||0}}catch(e){}
 N.forEach((n,i)=>{[$('key'),$('ruleKey')].forEach(sel=>{let o=document.createElement('option');o.value=i;o.textContent=n+' · '+FR[i];sel.append(o)})});
 const pc=(s,f)=>(T[s]+f)%12, tri=()=>F[state.quality].map(x=>(state.key+x)%12);
 
@@ -126,11 +183,11 @@ function draw(){
  if(one)$('shapeInfo').textContent+=' · une seule position pour cette combinaison';
  saveExplored();
 }
-function persist(){try{localStorage.setItem('triadMaster',JSON.stringify({score,streak,correct,total,explored:[...explored],nc,nt,nh,miss}))}catch(e){}}
+function persist(){try{localStorage.setItem('triadMaster',JSON.stringify({score,streak,correct,total,explored:[...explored],nc,nt,nh,miss,ic,it}))}catch(e){}}
 function save(){persist();update()}
 function saveExplored(){explored.add([state.key,state.quality,state.strings,state.inversion].join('-'));renderProgress();persist()}
 function renderProgress(){let el=$('exploredCount');if(el)el.textContent=Math.min(explored.size,999)}
-function update(){$('score').textContent=score;$('level').textContent=Math.floor(score/100)+1;$('streak').textContent=streak;$('pscore').textContent=score;$('plevel').textContent=score>=300?'Expert':score>=200?'Confirmé':score>=100?'Intermédiaire':'Débutant';let p=Math.min(100,score);$('pct').textContent=p+'%';$('bar').style.width=p+'%';}
+function update(){$('mscore').textContent=score;$('mlevel').textContent=Math.floor(score/100)+1;$('mstreak').textContent=streak;$('ptq').textContent=total?Math.round(correct/total*100)+'%':'0%';$('score').textContent=score;$('level').textContent=Math.floor(score/100)+1;$('streak').textContent=streak;$('pscore').textContent=score;$('plevel').textContent=score>=300?'Expert':score>=200?'Confirmé':score>=100?'Intermédiaire':'Débutant';let p=Math.min(100,score);$('pct').textContent=p+'%';$('bar').style.width=p+'%';}
 
 /* ---------- Échelle des demi-tons ---------- */
 function rulerHTML(key,quality,withTitle){
@@ -173,15 +230,15 @@ $('next').onclick=()=>{if(shapes.length>1){shapeIndex=(shapeIndex+1)%shapes.leng
 $('prev').onclick=()=>{if(shapes.length>1){shapeIndex=(shapeIndex-1+shapes.length)%shapes.length;draw()}};
 function scale(){let r=+$('key').value,deg=[0,2,4,5,7,9,11],ty=['M','m','m','M','M','m','°'];$('scale').innerHTML=deg.map((d,i)=>'<span class="pill"><b>'+N[(r+d)%12]+'</b> '+ty[i]+'</span>').join('')}
 $('key').addEventListener('change',scale);
-document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===b.dataset.page));stopTimer();if(b.dataset.page==='learn'){scale();drawAllRulers()}if(b.dataset.page==='notes')renderNotes();});
 function newQ(){let r=Math.floor(Math.random()*12),ty=['maj','min','dim'][Math.floor(Math.random()*3)],ns=F[ty].map(x=>(r+x)%12),rot=Math.floor(Math.random()*3);ns=ns.slice(rot).concat(ns.slice(0,rot));q={r,ty,ns};answered=false;$('qnotes').textContent=ns.map(x=>N[x]).join(' – ');$('qcount').textContent='Question '+(total+1);$('feedback').classList.add('hidden');$('qnext').classList.add('hidden');document.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=false;b.className='choice'})}
 $('choices').onclick=e=>{let b=e.target.closest('[data-answer]');if(!b||answered)return;answered=true;total++;let ok=b.dataset.answer===q.ty;if(ok){correct++;score+=10;streak++}else streak=0;document.querySelectorAll('[data-answer]').forEach(x=>{x.disabled=true;if(x.dataset.answer===q.ty)x.classList.add('correct');else if(x===b)x.classList.add('wrong')});$('feedback').classList.remove('hidden');$('feedback').textContent=ok?'✓ Bravo ! +10 points.':'✗ Bonne réponse : '+QN[q.ty]+'. Formule : '+FL[q.ty]+'.';$('qnext').classList.remove('hidden');$('correct').textContent=correct;$('total').textContent=total;$('percent').textContent=Math.round(correct/total*100)+'%';save()};
 $('qnext').onclick=newQ;$('reset').onclick=()=>{correct=0;total=0;streak=0;$('correct').textContent=0;$('total').textContent=0;$('percent').textContent='0%';newQ();save()};$('practice').onclick=()=>document.querySelector('[data-page="explore"]').click();
 
 /* ---------- Apprendre les notes du manche ---------- */
-let nMode='map',snd=true,ac=null,qCur=null,qLast='',qAns=false,hunt=null,huntLast=-1,hTimer=null;
+let nMode='quiz',snd=true,ac=null,qCur=null,qLast='',qAns=false,hunt=null,huntLast=-1,hTimer=null;
 const NAT=[0,2,4,5,7,9,11],pcOf=(s,f)=>(T[s]+f)%12,nm=p=>N[p]+(ACC.includes(p)?'/'+NF[p]:''),ntHTML=(c,t)=>'<span class="nt '+c+'">'+t+'</span>';
-function ping(s,f){if(!snd)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();let t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=440*Math.pow(2,(T[s]+f-69)/12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.35,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+1.2);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+1.25)}catch(e){}}
+function pingMidi(m,force){if(!snd&&!force)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();let t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=440*Math.pow(2,(m-69)/12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.35,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+1.2);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+1.25)}catch(e){}}
+function ping(s,f){pingMidi(T[s]+f)}
 function vneck(cellFn,sm){
  let h='<div class="vn'+(sm?' s':'')+'"><div class="h"></div>';
  for(let s=0;s<6;s++)h+='<div class="h">'+SNAME[s]+'</div>';
@@ -205,7 +262,8 @@ function renderMap(){
 }
 $('nMapBoard').onclick=e=>{let c=e.target.closest('.c');if(!c)return;let s=+c.dataset.s,fr=+c.dataset.f,p=pcOf(s,fr);ping(s,fr);$('nMapInfo').textContent='Corde '+SNAME[s]+' · frette '+fr+' = '+nm(p)+' ('+FR[p]+')';if(!c.querySelector('.nt'))c.innerHTML=ntHTML(ACC.includes(p)?'acc':'nat',N[p])};
 /* 2 · Quelle note ? */
-function ansHTML(){let nat=$('qNotes').value==='nat',h='<div class="agrid n7">'+NAT.map(p=>'<button class="nbtn" data-p="'+p+'">'+N[p]+'<small>'+FR[p]+'</small></button>').join('')+'</div>';if(!nat)h+='<div class="agrid n5">'+[1,3,6,8,10].map(p=>'<button class="nbtn" data-p="'+p+'">'+N[p]+'/'+NF[p]+'<small>'+FR[p]+'</small></button>').join('')+'</div>';return h}
+function ansHTML(){return noteGridHTML($('qNotes').value==='nat')}
+function noteGridHTML(nat){let h='<div class="agrid n7">'+NAT.map(p=>'<button class="nbtn" data-p="'+p+'">'+N[p]+'<small>'+FR[p]+'</small></button>').join('')+'</div>';if(!nat)h+='<div class="agrid n5">'+[1,3,6,8,10].map(p=>'<button class="nbtn" data-p="'+p+'">'+N[p]+'/'+NF[p]+'<small>'+FR[p]+'</small></button>').join('')+'</div>';return h}
 function pickQ(){
  let ss=$('qStr').value==='all'?[0,1,2,3,4,5]:[+$('qStr').value],nat=$('qNotes').value==='nat',cells=[],tot=0;
  for(const s of ss)for(let f=0;f<=12;f++){let p=pcOf(s,f);if(nat&&ACC.includes(p))continue;let k=s+'-'+f;if(k===qLast)continue;let w=1+3*(miss[k]||0);tot+=w;cells.push([s,f,w])}
@@ -266,22 +324,136 @@ $('hNext').onclick=newHunt;$('hNotes').onchange=newHunt;
 /* commun */
 function renderNStats(){
  let pct=nt?Math.round(nc/nt*100)+'%':'0%';
- $('nqC').textContent=nc;$('nqT').textContent=nt;$('nqP').textContent=pct;$('pnq').textContent=pct;$('pnh').textContent=nh;
+ $('nqC').textContent=nc;$('nqT').textContent=nt;$('nqP').textContent=pct;$('pnq').textContent=pct;$('pnh').textContent=nh;let ip=it?Math.round(ic/it*100)+'%':'0%';$('ivC').textContent=ic;$('ivT').textContent=it;$('ivP').textContent=ip;$('pii').textContent=ip;$('pic').textContent=ic;
 }
 function setNMode(m){
  nMode=m;stopTimer();
  document.querySelectorAll('#nmodes button').forEach(b=>b.classList.toggle('active',b.dataset.m===m));
- ['map','quiz','hunt'].forEach(x=>$('nm-'+x).classList.toggle('hidden',x!==m));
- if(m==='map')renderMap();if(m==='quiz')nextNote();if(m==='hunt')newHunt();
+ ['quiz','hunt'].forEach(x=>$('nm-'+x).classList.toggle('hidden',x!==m));
+ if(m==='quiz')nextNote();if(m==='hunt')newHunt();
 }
-function renderNotes(){setNMode(nMode)}
 (()=>{let f=$('nFilter'),add=(v,t)=>{let o=document.createElement('option');o.value=v;o.textContent=t;f.append(o)};add('nat','Notes naturelles');add('all','Toutes les notes');add('none','Masquées (je devine, puis je touche)');N.forEach((n,i)=>add('p'+i,'Seulement : '+n+' · '+FR[i]))})();
 $('nFilter').onchange=renderMap;
 $('qStr').onchange=nextNote;$('qNotes').onchange=nextNote;
 document.querySelectorAll('#nmodes button').forEach(b=>b.onclick=()=>setNMode(b.dataset.m));
-$('nSnd').onclick=()=>{snd=!snd;$('nSnd').textContent=snd?'🔊 Son activé':'🔇 Son coupé'};
-$('goNotes').onclick=()=>document.querySelector('[data-page="notes"]').click();
+document.querySelectorAll('.sndBtn').forEach(b=>b.onclick=()=>{snd=!snd;document.querySelectorAll('.sndBtn').forEach(x=>x.textContent=snd?'🔊 Son activé':'🔇 Son coupé')});
+$('goNotes').onclick=()=>go('quiz','notes');$('goIv').onclick=()=>go('quiz','intervals');
 renderNStats();
+
+/* ---------- Intervalles ---------- */
+const IV=[
+{ab:'1J',nom:'Unisson',song:'Deux fois la même note'},
+{ab:'2m',nom:'Seconde mineure',short:'Seconde min.',song:'« Les Dents de la mer »'},
+{ab:'2M',nom:'Seconde majeure',short:'Seconde maj.',song:'« Frère Jacques » (Frè-re)'},
+{ab:'3m',nom:'Tierce mineure',short:'Tierce min.',song:'« Smoke on the Water » (le riff)'},
+{ab:'3M',nom:'Tierce majeure',short:'Tierce maj.',song:'« Oh When the Saints »'},
+{ab:'4J',nom:'Quarte juste',short:'Quarte juste',song:'« Voici la mariée » (Here Comes the Bride)'},
+{ab:'4+',nom:'Triton (quarte augmentée / quinte diminuée)',short:'Triton',song:'Générique des « Simpson »'},
+{ab:'5J',nom:'Quinte juste',short:'Quinte juste',song:'« Ah ! vous dirai-je, maman »'},
+{ab:'6m',nom:'Sixte mineure',short:'Sixte min.',song:'« Love Story » (thème)'},
+{ab:'6M',nom:'Sixte majeure',short:'Sixte maj.',song:'« My Bonnie Lies Over the Ocean »'},
+{ab:'7m',nom:'Septième mineure',short:'Septième min.',song:'« Somewhere » (West Side Story)'},
+{ab:'7M',nom:'Septième majeure',short:'Septième maj.',song:"Octave moins un demi-ton : très tendu, il « tire » vers la note d'arrivée"},
+{ab:'8J',nom:'Octave',short:'Octave',song:'« Over the Rainbow » (Some-where)'}];
+const DT=n=>n+' demi-ton'+(n>1?'s':'');
+let ivRoot={s:1,f:3},ivN=4,ivMode='rec',ivQ=null,ivAns=false;
+function ivCands(s,f,n){let out=[];for(let s2=0;s2<6;s2++){let tf=T[s]+f+n-T[s2];if(tf<0||tf>12)continue;if(s2===s&&tf===f)continue;out.push([s2,tf])}return out}
+function ivRulerHTML(key,n){
+ let h='<div class="rgrid">';
+ for(let i=0;i<=12;i++)h+='<div class="rc"><div class="rdeg'+(i===0||i===n?' hl':'')+'">'+DEG[i]+'</div></div>';
+ h+='</div><div class="rgrid">';
+ for(let i=0;i<=12;i++){let p=(key+i)%12,acc=ACC.includes(p),role=i===0?'root':i===n?'third':'';h+='<div class="rc"><div class="rn'+(acc?' acc':'')+(role?' '+role:'')+'">'+(acc?N[p]+'<br>'+NF[p]:N[p])+'</div></div>'}
+ h+='</div><div class="rgrid">';
+ for(let i=0;i<=12;i++)h+='<div class="rc"><div class="rsemi">'+i+'</div></div>';
+ h+='</div>';
+ if(n>0)h+='<div class="rgrid half"><div class="rstep a" style="grid-column:2/'+(2*n+2)+'">'+DT(n)+'</div></div><div class="rgrid half"><div style="grid-column:2/'+(2*n+2)+';text-align:center;font-size:10.5px;color:#e5b85c">'+IV[n].short+' ('+IV[n].ab+')</div></div>';
+ return h;
+}
+function renderIvExp(){
+ let r=ivRoot,n=ivN,rp=pcOf(r.s,r.f),tp=(rp+n)%12,c=ivCands(r.s,r.f,n).sort((a,b)=>Math.abs(a[0]-r.s)-Math.abs(b[0]-r.s)||a[0]-b[0]);
+ $('ivSel').value=n;
+ $('ivBoard').innerHTML=vneck((s,f)=>{if(s===r.s&&f===r.f)return{html:ntHTML('sel',N[rp])};return c.some(x=>x[0]===s&&x[1]===f)?{html:ntHTML('iv',N[tp])}:{}});
+ $('ivInfo').textContent=IV[n].ab+' de '+nm(rp)+' = '+nm(tp)+' · '+DT(n)+(c.length?' · ex. : '+c.slice(0,3).map(x=>'corde '+SNAME[x[0]]+', frette '+x[1]).join(' ; '):'');
+ $('ivRulerIntro').textContent='De '+nm(rp)+' à '+nm(tp)+' : '+DT(n)+' = '+IV[n].nom.toLowerCase()+' ('+IV[n].ab+').';
+ $('ivRuler').innerHTML=ivRulerHTML(rp,n);
+}
+$('ivBoard').onclick=e=>{let c=e.target.closest('.c');if(!c)return;ivRoot={s:+c.dataset.s,f:+c.dataset.f};ping(ivRoot.s,ivRoot.f);renderIvExp()};
+$('ivSel').onchange=()=>{ivN=+$('ivSel').value;renderIvExp()};
+$('ivPlay').onclick=()=>{let m=T[ivRoot.s]+ivRoot.f;pingMidi(m,true);setTimeout(()=>pingMidi(m+ivN,true),650)};
+(()=>{let sel=$('ivSel');for(let n=1;n<=12;n++){let o=document.createElement('option');o.value=n;o.textContent=IV[n].ab+' · '+IV[n].short+' ('+DT(n)+')';sel.append(o)}sel.value=ivN})();
+function renderIvTable(){
+ $('ivTable').innerHTML=IV.slice(1).map((v,i)=>'<div class="ivrow" data-n="'+(i+1)+'"><div class="ivab">'+v.ab+'</div><div class="ivm"><b>'+v.nom+'</b><span>♪ '+v.song+'</span></div><div class="ivn">'+DT(i+1)+' ▶</div></div>').join('');
+}
+$('ivTable').onclick=e=>{let r=e.target.closest('.ivrow');if(!r)return;let n=+r.dataset.n;pingMidi(57,true);setTimeout(()=>pingMidi(57+n,true),600)};
+/* Quiz intervalles */
+const ivPool=()=>$('ivLevel').value==='common'?[2,3,4,5,7,12]:[1,2,3,4,5,6,7,8,9,10,11,12];
+function ivAnsHTML(){
+ if(ivMode==='build')return noteGridHTML(false);
+ let pool=ivPool();return '<div class="agrid '+(pool.length>6?'n4':'n3')+'">'+pool.map(n=>'<button class="nbtn" data-iv="'+n+'">'+IV[n].ab+'<small>'+IV[n].short+'</small></button>').join('')+'</div>';
+}
+function newIvQ(){
+ let pool=ivPool(),n;
+ do{n=pool[Math.floor(Math.random()*pool.length)]}while(ivQ&&n===ivQ.n&&pool.length>1);
+ ivAns=false;
+ if(ivMode==='rec'){
+  let sel=null;
+  for(let t=0;t<80&&!sel;t++){let s=Math.floor(Math.random()*5),f=Math.floor(Math.random()*10),c=ivCands(s,f,n).filter(x=>Math.abs(x[0]-s)<=2);if(c.length)sel={s,f,t:c[Math.floor(Math.random()*c.length)]}}
+  if(!sel){sel={s:1,f:3,t:ivCands(1,3,n)[0]||[2,3]}}
+  ivQ={n,s:sel.s,f:sel.f,t:sel.t,rp:pcOf(sel.s,sel.f)};
+  $('ivQBoard').innerHTML=vneck((s,f)=>s===ivQ.s&&f===ivQ.f?{html:ntHTML('sel',N[ivQ.rp])}:s===ivQ.t[0]&&f===ivQ.t[1]?{html:ntHTML('q','?')}:{},true);
+  $('ivQLabel').textContent='QUEL EST CET INTERVALLE ? (🟢 départ → 🟡 arrivée)';$('ivQText').textContent='Départ : '+nm(ivQ.rp);
+ }else{
+  let rp=Math.floor(Math.random()*12);ivQ={n,rp};$('ivQBoard').innerHTML='';
+  $('ivQLabel').textContent=IV[n].nom.toUpperCase();$('ivQText').textContent=IV[n].ab+' de '+nm(rp);
+ }
+ $('ivAns').innerHTML=ivAnsHTML();$('ivFeed').classList.add('hidden');$('ivNext').classList.add('hidden');
+}
+$('ivAns').onclick=e=>{
+ let b=e.target.closest('.nbtn');if(!b||ivAns||!ivQ)return;ivAns=true;it++;
+ let n=ivQ.n,ok,qq=ivQ,right;
+ if(ivMode==='rec'){ok=+b.dataset.iv===n;document.querySelectorAll('#ivAns .nbtn').forEach(x=>{x.disabled=true;if(+x.dataset.iv===n)x.classList.add('correct');else if(x===b)x.classList.add('wrong')});
+  let q1=$('ivQBoard').querySelector('.nt.q');if(q1){q1.className='nt iv';q1.textContent=N[(ivQ.rp+n)%12];q1.style.animation='none'}
+  ping(ivQ.t[0],ivQ.t[1]);
+  $('ivFeed').textContent=(ok?'✓ Oui ! ':"✗ C'était ")+IV[n].ab+' · '+IV[n].nom+' ('+DT(n)+')'+(ok?' · +5 points':' · repère : '+IV[n].song);
+ }else{right=(ivQ.rp+n)%12;ok=+b.dataset.p===right;document.querySelectorAll('#ivAns .nbtn').forEach(x=>{x.disabled=true;if(+x.dataset.p===right)x.classList.add('correct');else if(x===b)x.classList.add('wrong')});
+  pingMidi(48+ivQ.rp,true);setTimeout(()=>pingMidi(48+ivQ.rp+n,true),600);
+  $('ivFeed').textContent=(ok?'✓ Oui ! ':"✗ C'était ")+nm(right)+' : '+IV[n].ab+' de '+nm(ivQ.rp)+' = '+DT(n)+(ok?' · +5 points':'');}
+ if(ok){ic++;streak++;score+=5}else streak=0;
+ $('ivFeed').classList.remove('hidden');save();renderNStats();
+ if(ok)setTimeout(()=>{if(ivAns&&ivQ===qq)newIvQ()},1000);else $('ivNext').classList.remove('hidden');
+};
+$('ivNext').onclick=newIvQ;$('ivLevel').onchange=newIvQ;
+document.querySelectorAll('#ivmodes button').forEach(b=>b.onclick=()=>{ivMode=b.dataset.m;document.querySelectorAll('#ivmodes button').forEach(x=>x.classList.toggle('active',x===b));newIvQ()});
+/* ---------- Navigation ---------- */
+const subState={explore:'triads',learn:'triads',quiz:'triads'};
+function go(page,sub){
+ stopTimer();
+ if(sub&&subState[page]!==undefined)subState[page]=sub;
+ document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===page));
+ document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===page));
+ $('hero').classList.toggle('hidden',page!=='home');$('mini').classList.toggle('hidden',page==='home');
+ let sb=subState[page];
+ if(sb!==undefined){
+  document.querySelectorAll('#'+page+' > .subseg button').forEach(b=>b.classList.toggle('active',b.dataset.sub===sb));
+  document.querySelectorAll('#'+page+' > .sub').forEach(d=>d.classList.toggle('hidden',d.dataset.sub!==sb));
+ }
+ if(page==='explore'&&sb==='triads')draw();
+ if(page==='explore'&&sb==='notes')renderMap();
+ if(page==='explore'&&sb==='intervals')renderIvExp();
+ if(page==='learn'&&sb==='triads'){scale();drawAllRulers()}
+ if(page==='quiz'&&sb==='notes')setNMode(nMode);
+ if(page==='quiz'&&sb==='intervals')newIvQ();
+ if(page==='progress')renderNStats();
+ window.scrollTo(0,0);
+}
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>go(b.dataset.page));
+document.querySelectorAll('.subseg button').forEach(b=>b.onclick=()=>go(b.closest('.page').id,b.dataset.sub));
+document.addEventListener('click',e=>{let c=e.target.closest('[data-goto]');if(!c||c.closest('.nav'))return;go(c.dataset.goto,c.dataset.sub)});
+document.querySelectorAll('.bbtn').forEach(b=>b.onclick=()=>{
+ if(PAYPAL_ID==='VOTRE_IDENTIFIANT'){$('beerMsg').textContent='Le bouton PayPal sera bientôt activé 🍻';return}
+ window.open('https://www.paypal.me/'+PAYPAL_ID+'/'+b.dataset.amt+'EUR','_blank','noopener');
+});
+renderIvTable();
 $('key').value='0';find();scale();newQ();update();renderProgress();$('correct').textContent=correct;$('total').textContent=total;$('percent').textContent=total?Math.round(correct/total*100)+'%':'0%';
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 })();

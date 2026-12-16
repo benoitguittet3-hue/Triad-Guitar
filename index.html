@@ -8,12 +8,12 @@
 <style>
 :root{color-scheme:dark;--bg:#101c28;--panel:#192b3a;--panel2:#22394a;--text:#f2f6f8;--muted:#a9bac6;--accent:#38aa87;--line:#344b5c}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px system-ui,-apple-system,Segoe UI,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-main{max-width:760px;margin:auto;padding:14px 14px 30px}.hero{background:linear-gradient(130deg,#142c40,#28635f);padding:20px;border-radius:20px}.eyebrow{font-size:11px;letter-spacing:2px;opacity:.8;font-weight:800}.hero h1{font-size:28px;margin:6px 0}.stats{display:flex;gap:8px;margin-top:16px}.stat{flex:1;background:#ffffff18;padding:10px;border-radius:12px}.stat b{display:block;font-size:22px}.nav{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:14px 0}.nav button{flex:1;border:0;background:none;color:var(--muted);padding:11px 3px;border-radius:9px;font-weight:700;font-size:13px}.nav button.active{background:#245d54;color:white}.page{display:none}.page.active{display:block}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px;margin:12px 0}.row{display:flex;gap:10px}.field{flex:1;min-width:0}.field label{font-size:13px;font-weight:700;display:block;margin-bottom:6px}select{width:100%;padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:white;font:inherit}.btn{border:0;background:var(--accent);color:#08261e;font-weight:800;padding:13px 15px;border-radius:11px;width:100%;font-size:15px}.btn.secondary{background:var(--panel2);color:white;border:1px solid var(--line)}.big-notes{text-align:center;background:var(--panel2);padding:15px;border-radius:12px;margin:12px 0}.big-notes strong{font-size:27px;display:block}.muted{color:var(--muted);font-size:13px}.board{overflow-x:auto;background:#243b49;border-radius:12px;padding:10px 10px 8px;margin-top:10px;-webkit-overflow-scrolling:touch}.neck{--cw:42px;display:grid;grid-template-columns:30px repeat(25,var(--cw));width:max-content}.neck>div{display:flex;align-items:center;justify-content:center;position:relative}.nk-num{height:22px;font-size:11px;color:#d4dce1;font-weight:700}.nk-num.on{color:#fff}.nk-str{font-size:12px;font-weight:800;color:#fff;height:40px}.nk-str.off{color:#6f8593;font-weight:600}.nk-cell{height:40px;border-right:2px solid #71818b}.nk-cell.f0{border-right:5px solid #d9d2c0;background:#1d3140}.nk-cell:after{content:"";position:absolute;left:0;right:0;top:50%;height:var(--th,2px);background:#b9b1a1;transform:translateY(-50%);opacity:.95}.nk-cell.off:after{opacity:.28}.nk-cell.f0:after{left:0}.nk-inlay{height:20px}.nk-inlay i{width:9px;height:9px;border-radius:50%;background:#7e929e;display:block}.nk-inlay i+i{margin-left:7px}.dot{height:30px;width:30px;border-radius:50%;background:#e5b85c;color:#172c3a;font-size:11px;font-weight:900;display:grid;place-items:center;z-index:2;box-shadow:0 1px 4px #0008}.dot.root{background:#56c49a}.dot.fifth{background:#6aa8f0}.nk-zone{background:#38aa8718}.neck>.nk-str,.neck>.nk-corner{position:sticky;left:0;z-index:4;background:#243b49}.row .btn.secondary{padding:13px 8px;white-space:nowrap}.nk-hint{font-size:11px;color:var(--muted);margin:6px 2px 0}.ruler-wrap{overflow-x:auto;margin-top:10px;-webkit-overflow-scrolling:touch}.ruler{min-width:560px}.rgrid{display:grid;grid-template-columns:repeat(13,1fr)}.rgrid.half{grid-template-columns:repeat(26,1fr)}.rc{text-align:center;padding:2px 1px}.rdeg{font-size:11px;font-weight:800;color:var(--muted);height:16px}.rdeg.hl{color:#fff}.rn{margin:2px auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;line-height:1.05;background:var(--panel2);border:1px solid var(--line);color:#e8eef2}.rn.acc{background:#142230;color:#9fb2bf;border-style:dashed;font-size:9.5px}.rn.root{background:#56c49a;color:#08261e;border:0}.rn.third{background:#e5b85c;color:#172c3a;border:0}.rn.fifth{background:#6aa8f0;color:#0d2236;border:0}.rsemi{font-size:10px;color:#8da1ae;height:15px}.rstep{background:#ffffff14;border-radius:8px;text-align:center;font-size:11px;font-weight:800;padding:4px 0;margin:6px 3px 0;border:1px solid var(--line)}.rstep.a{background:#e5b85c22;border-color:#e5b85c88}.rstep.b{background:#6aa8f022;border-color:#6aa8f088}.rlegend{font-size:12px;color:var(--muted);margin:8px 0 0}.rlabel{font-weight:800;font-size:14px;margin:12px 0 0}.labels{display:none}.pill{display:inline-block;background:var(--panel2);padding:5px 9px;border-radius:30px;font-size:11px;margin:3px}.choice{width:100%;text-align:left;padding:14px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:white;margin:5px 0;font:inherit}.choice.correct{border-color:#38aa87;background:#164a3e}.choice.wrong{border-color:#d66;background:#4a252b}.hidden{display:none!important}.feedback{padding:12px;background:var(--panel2);border-radius:10px;margin-top:10px}.progress{height:9px;background:var(--panel2);border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--accent)}h2{font-size:20px;margin:18px 0 5px}h3{margin:3px 0 8px}p{line-height:1.45}.small{font-size:12px;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
+main{max-width:760px;margin:auto;padding:14px 14px 30px}.hero{background:linear-gradient(130deg,#142c40,#28635f);padding:20px;border-radius:20px}.eyebrow{font-size:11px;letter-spacing:2px;opacity:.8;font-weight:800}.hero h1{font-size:28px;margin:6px 0}.stats{display:flex;gap:8px;margin-top:16px}.stat{flex:1;background:#ffffff18;padding:10px;border-radius:12px}.stat b{display:block;font-size:22px}.nav{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:14px 0}.nav button{flex:1;border:0;background:none;color:var(--muted);padding:11px 3px;border-radius:9px;font-weight:700;font-size:13px}.nav button.active{background:#245d54;color:white}.page{display:none}.page.active{display:block}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px;margin:12px 0}.row{display:flex;gap:10px}.field{flex:1;min-width:0}.field label{font-size:13px;font-weight:700;display:block;margin-bottom:6px}select{width:100%;padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:white;font:inherit}.btn{border:0;background:var(--accent);color:#08261e;font-weight:800;padding:13px 15px;border-radius:11px;width:100%;font-size:15px}.btn.secondary{background:var(--panel2);color:white;border:1px solid var(--line)}.big-notes{text-align:center;background:var(--panel2);padding:15px;border-radius:12px;margin:12px 0}.big-notes strong{font-size:27px;display:block}.muted{color:var(--muted);font-size:13px}.board{overflow-x:auto;background:#243b49;border-radius:12px;padding:10px 10px 8px;margin-top:10px;-webkit-overflow-scrolling:touch}.neck{--cw:42px;display:grid;grid-template-columns:30px repeat(25,var(--cw));width:max-content}.neck>div{display:flex;align-items:center;justify-content:center;position:relative}.nk-num{height:22px;font-size:11px;color:#d4dce1;font-weight:700}.nk-num.on{color:#fff}.nk-str{font-size:12px;font-weight:800;color:#fff;height:40px}.nk-str.off{color:#6f8593;font-weight:600}.nk-cell{height:40px;border-right:2px solid #71818b}.nk-cell.f0{border-right:5px solid #d9d2c0;background:#1d3140}.nk-cell:after{content:"";position:absolute;left:0;right:0;top:50%;height:var(--th,2px);background:#b9b1a1;transform:translateY(-50%);opacity:.95}.nk-cell.off:after{opacity:.28}.nk-cell.f0:after{left:0}.nk-inlay{height:20px}.nk-inlay i{width:9px;height:9px;border-radius:50%;background:#7e929e;display:block}.nk-inlay i+i{margin-left:7px}.dot{height:30px;width:30px;border-radius:50%;background:#e5b85c;color:#172c3a;font-size:11px;font-weight:900;display:grid;place-items:center;z-index:2;box-shadow:0 1px 4px #0008}.dot.root{background:#56c49a}.dot.fifth{background:#6aa8f0}.nk-zone{background:#38aa8718}.neck>.nk-str,.neck>.nk-corner{position:sticky;left:0;z-index:4;background:#243b49}.row .btn.secondary{padding:13px 8px;white-space:nowrap}.nk-hint{font-size:11px;color:var(--muted);margin:6px 2px 0}.ruler-wrap{overflow-x:auto;margin-top:10px;-webkit-overflow-scrolling:touch}.ruler{min-width:560px}.rgrid{display:grid;grid-template-columns:repeat(13,1fr)}.rgrid.half{grid-template-columns:repeat(26,1fr)}.rc{text-align:center;padding:2px 1px}.rdeg{font-size:11px;font-weight:800;color:var(--muted);height:16px}.rdeg.hl{color:#fff}.rn{margin:2px auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;line-height:1.05;background:var(--panel2);border:1px solid var(--line);color:#e8eef2}.rn.acc{background:#142230;color:#9fb2bf;border-style:dashed;font-size:9.5px}.rn.root{background:#56c49a;color:#08261e;border:0}.rn.third{background:#e5b85c;color:#172c3a;border:0}.rn.fifth{background:#6aa8f0;color:#0d2236;border:0}.rsemi{font-size:10px;color:#8da1ae;height:15px}.rstep{background:#ffffff14;border-radius:8px;text-align:center;font-size:11px;font-weight:800;padding:4px 0;margin:6px 3px 0;border:1px solid var(--line)}.rstep.a{background:#e5b85c22;border-color:#e5b85c88}.rstep.b{background:#6aa8f022;border-color:#6aa8f088}.rlegend{font-size:12px;color:var(--muted);margin:8px 0 0}.rlabel{font-weight:800;font-size:14px;margin:12px 0 0}.labels{display:none}.seg{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:12px 0}.seg button{flex:1;border:0;background:none;color:var(--muted);padding:10px 2px;border-radius:9px;font-weight:700;font-size:13px}.seg button.active{background:#245d54;color:#fff}.vn{display:grid;grid-template-columns:24px repeat(6,1fr) 20px;max-width:390px;margin:10px auto 0;background:#243b49;border-radius:12px;padding:8px 8px 6px;-webkit-tap-highlight-color:transparent}.vn>div{display:flex;align-items:center;justify-content:center;position:relative;min-height:37px}.vn .h{min-height:26px;font-weight:800;font-size:13px;color:#fff}.vn .fn{font-size:11px;color:#d4dce1;font-weight:700}.vn .c{border-bottom:2px solid #71818b;cursor:pointer}.vn .c.f0{border-bottom:5px solid #d9d2c0;background:#1d3140}.vn .c:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:var(--th,2px);background:#b9b1a1;transform:translateX(-50%);opacity:.85}.vn .in i{width:7px;height:7px;border-radius:50%;background:#7e929e;display:block}.vn .in i+i{margin-left:3px}.nt{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;z-index:2;position:relative;box-shadow:0 1px 3px #0007}.nt.nat{background:#e8eef2;color:#13222e}.nt.acc{background:#142230;color:#aebfcb;border:1px dashed #6f8593}.nt.sel,.nt.ok{background:#56c49a;color:#08261e}.nt.q{background:#e5b85c;color:#172c3a;font-size:16px;animation:pulse 1.2s infinite}.nt.bad{background:#c0505a;color:#fff}.vn .c.hint{background:#e5b85c55;animation:pulse .6s 2}@keyframes pulse{50%{transform:scale(1.1)}}.vn.s>div{min-height:27px}.vn.s .h{min-height:22px}.vn.s .nt{width:24px;height:24px;font-size:11px}.vn.s .nt.q{font-size:14px}#nAns{position:sticky;bottom:6px;background:var(--panel);padding:4px 0 2px;z-index:5}.agrid{display:grid;gap:6px;margin-top:8px}.agrid.n7{grid-template-columns:repeat(7,1fr)}.agrid.n5{grid-template-columns:repeat(5,1fr);padding:0 6%}.nbtn{border:1px solid var(--line);background:var(--panel2);color:#fff;border-radius:10px;padding:9px 0;font-weight:800;font-size:14px;line-height:1.15}.nbtn small{display:block;font-weight:600;font-size:10px;color:var(--muted)}.nbtn.correct{background:#245d54;border-color:#38aa87}.nbtn.wrong{background:#5c2a2f;border-color:#c0505a}ul.tips{padding-left:18px;margin:8px 0 0;color:var(--muted);font-size:14px;line-height:1.55}ul.tips b{color:#fff}.hidden{display:none!important}.pill{display:inline-block;background:var(--panel2);padding:5px 9px;border-radius:30px;font-size:11px;margin:3px}.choice{width:100%;text-align:left;padding:14px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:white;margin:5px 0;font:inherit}.choice.correct{border-color:#38aa87;background:#164a3e}.choice.wrong{border-color:#d66;background:#4a252b}.hidden{display:none!important}.feedback{padding:12px;background:var(--panel2);border-radius:10px;margin-top:10px}.progress{height:9px;background:var(--panel2);border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--accent)}h2{font-size:20px;margin:18px 0 5px}h3{margin:3px 0 8px}p{line-height:1.45}.small{font-size:12px;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
 @media(min-width:600px){main{padding:22px}.hero h1{font-size:34px}}
 </style></head>
 <body><main>
 <header class="hero"><div class="eyebrow">GUITAR TRAINING STUDIO</div><h1>TRIAD MASTER 🎸</h1><div>Le manche devient ton terrain de jeu.</div><div class="stats"><div class="stat"><b id="score">0</b><span class="small">Points</span></div><div class="stat"><b id="level">1</b><span class="small">Niveau</span></div><div class="stat"><b id="streak">0</b><span class="small">Série</span></div></div></header>
-<nav class="nav"><button class="active" data-page="explore">Explorer</button><button data-page="learn">Cours</button><button data-page="quiz">Quiz</button><button data-page="progress">Progrès</button></nav>
+<nav class="nav"><button class="active" data-page="explore">Explorer</button><button data-page="learn">Cours</button><button data-page="notes">Notes</button><button data-page="quiz">Quiz</button><button data-page="progress">Progrès</button></nav>
 <section id="explore" class="page active">
 <h2>Explorateur de triades</h2><p class="muted">Choisis un accord, un jeu de cordes et un renversement.</p>
 <div class="card"><div class="row"><div class="field"><label>Tonalité</label><select id="key"></select></div><div class="field"><label>Type</label><select id="quality"><option value="maj">Majeur</option><option value="min">Mineur</option><option value="dim">Diminué</option></select></div></div><div class="row" style="margin-top:12px"><div class="field"><label>Jeu de cordes</label><select id="strings"><option value="123">Cordes 1–2–3</option><option value="234">Cordes 2–3–4</option><option value="345">Cordes 3–4–5</option></select></div><div class="field"><label>Renversement</label><select id="inversion"><option value="0">Fondamental</option><option value="1">1er</option><option value="2">2e</option></select></div></div><button class="btn" id="find" style="margin-top:14px">Trouver ma triade →</button></div>
@@ -29,9 +29,23 @@ main{max-width:760px;margin:auto;padding:14px 14px 30px}.hero{background:linear-
 <div class="card"><h3>Échelle des demi-tons</h3><p class="muted">Compare les trois triades sur une même règle chromatique. Les cases pointillées sont les notes « entre » les naturelles (dièses / bémols).</p><div class="field"><label>Tonalité</label><select id="ruleKey"></select></div><div class="ruler-wrap"><div class="ruler" id="rulersAll"></div></div><p class="rlegend">La tierce passe de 4 à 3 demi-tons (♭3) pour passer de majeur à mineur ; la quinte descend de 7 à 6 demi-tons (♭5) pour devenir diminuée.</p></div>
 <div class="card"><h3>Triades dans une gamme majeure</h3><div id="scale" class="row" style="flex-wrap:wrap"></div><p class="muted">I majeur · ii mineur · iii mineur · IV majeur · V majeur · vi mineur · vii diminué.</p></div>
 </section>
+<section id="notes" class="page">
+<h2>Apprendre les notes du manche</h2>
+<p class="muted">Méthode en 3 étapes : <b>observe et écoute</b> (1), <b>reconnais vite</b> (2), puis <b>chasse</b> toutes les occurrences d'une note (3). Commence par les notes naturelles, une corde à la fois.</p>
+<div class="seg" id="nmodes"><button class="active" data-m="map">1 · Repères</button><button data-m="quiz">2 · Quelle note ?</button><button data-m="hunt">3 · Chasse</button></div>
+<div style="text-align:right"><button class="btn secondary" id="nSnd" style="width:auto;padding:7px 12px;font-size:13px">🔊 Son activé</button></div>
+<div id="nm-map"><div class="card"><div class="field"><label>Afficher</label><select id="nFilter"></select></div><div id="nMapBoard"></div><p class="muted" id="nMapInfo" style="text-align:center"></p></div>
+<div class="card"><h3>Les astuces qui font gagner du temps</h3><ul class="tips"><li><b>7 notes naturelles</b> : C D E F G A B (Do Ré Mi Fa Sol La Si).</li><li><b>Entre deux naturelles</b> : 2 frettes (un ton), sauf <b>E–F</b> et <b>B–C</b> : 1 frette (un demi-ton). Les cases pointillées sont les dièses / bémols.</li><li><b>Frette 12</b> = même note que la corde à vide.</li><li><b>Frette 5</b> = la note de la corde à vide juste à côté (sauf sur la corde de Sol : frette 4 pour Si).</li><li><b>Forme d'octave</b> : 2 cordes plus haut et 2 frettes plus loin (3 frettes si le saut passe entre Sol et Si).</li></ul></div></div>
+<div id="nm-quiz" class="hidden"><div class="card"><div class="row"><div class="field"><label>Corde</label><select id="qStr"><option value="all">Toutes</option><option value="0">Mi grave (E)</option><option value="1">La (A)</option><option value="2">Ré (D)</option><option value="3">Sol (G)</option><option value="4">Si (B)</option><option value="5">Mi aigu (e)</option></select></div><div class="field"><label>Notes</label><select id="qNotes"><option value="nat">Naturelles</option><option value="all">Toutes</option></select></div></div>
+<div id="nQBoard"></div><p class="muted" id="nQInfo" style="text-align:center"></p><div id="nAns"></div><div class="feedback hidden" id="nFeed" aria-live="polite"></div><button class="btn hidden" id="nNext" style="margin-top:10px">Note suivante →</button></div>
+<div class="row"><div class="stat"><b id="nqC">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="nqT">0</b><span class="small">Questions</span></div><div class="stat"><b id="nqP">0%</b><span class="small">Réussite</span></div></div><p class="muted">Les cases ratées reviennent plus souvent, comme une vraie révision espacée. +5 points par bonne réponse.</p></div>
+<div id="nm-hunt" class="hidden"><div class="card"><div class="field"><label>Notes</label><select id="hNotes"><option value="nat">Naturelles</option><option value="all">Toutes</option></select></div>
+<div class="big-notes"><span class="small">TROUVE TOUTES LES</span><strong id="hTarget">C</strong><span class="small"><span id="hCount">0 / 0</span> · <span id="hTime">0 s</span></span></div>
+<div id="nHBoard"></div><p class="muted" id="hMsg" style="text-align:center"></p><div class="row"><button class="btn secondary" id="hHint">💡 Indice (−3 pts)</button><button class="btn hidden" id="hNext">Note suivante →</button></div></div></div>
+</section>
 <section id="quiz" class="page">
 <h2>Le défi des triades</h2><div class="card"><div class="small" id="qcount">Question 1</div><div class="big-notes"><span class="small">IDENTIFIE CET ACCORD</span><strong id="qnotes">C – E – G</strong></div><p class="muted">Cette triade est-elle majeure, mineure ou diminuée ?</p><div id="choices"><button class="choice" data-answer="maj">Majeure</button><button class="choice" data-answer="min">Mineure</button><button class="choice" data-answer="dim">Diminuée</button></div><div class="feedback hidden" id="feedback" aria-live="polite"></div><button class="btn hidden" id="qnext" style="margin-top:12px">Question suivante →</button></div><div class="row"><div class="stat"><b id="correct">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="total">0</b><span class="small">Questions</span></div><div class="stat"><b id="percent">0%</b><span class="small">Réussite</span></div></div><button class="btn secondary" id="reset" style="margin-top:12px">Recommencer</button></section>
-<section id="progress" class="page"><h2>Mon évolution</h2><div class="row"><div class="stat"><b id="pscore">0</b><span class="small">Points gagnés</span></div><div class="stat"><b id="plevel">Débutant</b><span class="small">Niveau</span></div></div><div class="card"><div class="row" style="justify-content:space-between"><b>Progression vers 100 points</b><b id="pct">0%</b></div><div class="progress" style="margin-top:12px"><span id="bar" style="width:0%"></span></div></div><div class="card"><h3>Défi du jour</h3><p class="muted">Trouve cinq triades différentes en changeant les renversements et les jeux de cordes.</p><p><b id="exploredCount">0</b> <span class="muted">/ 5 combinaisons explorées</span></p><button class="btn" id="practice">Reprendre l'exploration</button></div></section>
+<section id="progress" class="page"><h2>Mon évolution</h2><div class="row"><div class="stat"><b id="pscore">0</b><span class="small">Points gagnés</span></div><div class="stat"><b id="plevel">Débutant</b><span class="small">Niveau</span></div></div><div class="card"><div class="row" style="justify-content:space-between"><b>Progression vers 100 points</b><b id="pct">0%</b></div><div class="progress" style="margin-top:12px"><span id="bar" style="width:0%"></span></div></div><div class="card"><h3>Défi du jour</h3><p class="muted">Trouve cinq triades différentes en changeant les renversements et les jeux de cordes.</p><p><b id="exploredCount">0</b> <span class="muted">/ 5 combinaisons explorées</span></p><button class="btn" id="practice">Reprendre l'exploration</button></div><div class="card"><h3>Notes du manche</h3><div class="row"><div class="stat"><b id="pnq">0%</b><span class="small">Réussite « Quelle note ? »</span></div><div class="stat"><b id="pnh">0</b><span class="small">Chasses réussies</span></div></div><button class="btn secondary" id="goNotes" style="margin-top:12px">S'entraîner sur le manche</button></div></section>
 <footer>TRIAD MASTER · Apprendre · Jouer · Maîtriser</footer>
 </main>
 <script>
@@ -51,8 +65,8 @@ SNAME=['E','A','D','G','B','e'],
 DEG=['1','♭2','2','♭3','3','4','♭5','5','♭6','6','♭7','7','8'],
 MAXF=24,
 STEPTXT={maj:['tierce majeure','tierce mineure'],min:['tierce mineure','tierce majeure'],dim:['tierce mineure','tierce mineure']};
-let state={key:0,quality:'maj',strings:'123',inversion:0},shapes=[],shapeIndex=0,score=0,streak=0,correct=0,total=0,q=null,answered=false,explored=new Set();
-try{let s=JSON.parse(localStorage.getItem('triadMaster'));if(s){score=s.score||0;streak=s.streak||0;correct=s.correct||0;total=s.total||0;explored=new Set(s.explored||[])}}catch(e){}
+let state={key:0,quality:'maj',strings:'123',inversion:0},shapes=[],shapeIndex=0,score=0,streak=0,correct=0,total=0,q=null,answered=false,explored=new Set(),nc=0,nt=0,nh=0,miss={};
+try{let s=JSON.parse(localStorage.getItem('triadMaster'));if(s){score=s.score||0;streak=s.streak||0;correct=s.correct||0;total=s.total||0;explored=new Set(s.explored||[]);nc=s.nc||0;nt=s.nt||0;nh=s.nh||0;miss=s.miss||{}}}catch(e){}
 N.forEach((n,i)=>{[$('key'),$('ruleKey')].forEach(sel=>{let o=document.createElement('option');o.value=i;o.textContent=n+' · '+FR[i];sel.append(o)})});
 const pc=(s,f)=>(T[s]+f)%12, tri=()=>F[state.quality].map(x=>(state.key+x)%12);
 
@@ -112,8 +126,9 @@ function draw(){
  if(one)$('shapeInfo').textContent+=' · une seule position pour cette combinaison';
  saveExplored();
 }
-function save(){try{localStorage.setItem('triadMaster',JSON.stringify({score,streak,correct,total,explored:[...explored]}))}catch(e){}update()}
-function saveExplored(){explored.add([state.key,state.quality,state.strings,state.inversion].join('-'));renderProgress();try{localStorage.setItem('triadMaster',JSON.stringify({score,streak,correct,total,explored:[...explored]}))}catch(e){}}
+function persist(){try{localStorage.setItem('triadMaster',JSON.stringify({score,streak,correct,total,explored:[...explored],nc,nt,nh,miss}))}catch(e){}}
+function save(){persist();update()}
+function saveExplored(){explored.add([state.key,state.quality,state.strings,state.inversion].join('-'));renderProgress();persist()}
 function renderProgress(){let el=$('exploredCount');if(el)el.textContent=Math.min(explored.size,999)}
 function update(){$('score').textContent=score;$('level').textContent=Math.floor(score/100)+1;$('streak').textContent=streak;$('pscore').textContent=score;$('plevel').textContent=score>=300?'Expert':score>=200?'Confirmé':score>=100?'Intermédiaire':'Débutant';let p=Math.min(100,score);$('pct').textContent=p+'%';$('bar').style.width=p+'%';}
 
@@ -158,10 +173,115 @@ $('next').onclick=()=>{if(shapes.length>1){shapeIndex=(shapeIndex+1)%shapes.leng
 $('prev').onclick=()=>{if(shapes.length>1){shapeIndex=(shapeIndex-1+shapes.length)%shapes.length;draw()}};
 function scale(){let r=+$('key').value,deg=[0,2,4,5,7,9,11],ty=['M','m','m','M','M','m','°'];$('scale').innerHTML=deg.map((d,i)=>'<span class="pill"><b>'+N[(r+d)%12]+'</b> '+ty[i]+'</span>').join('')}
 $('key').addEventListener('change',scale);
-document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===b.dataset.page));if(b.dataset.page==='learn'){scale();drawAllRulers()}});
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===b.dataset.page));stopTimer();if(b.dataset.page==='learn'){scale();drawAllRulers()}if(b.dataset.page==='notes')renderNotes();});
 function newQ(){let r=Math.floor(Math.random()*12),ty=['maj','min','dim'][Math.floor(Math.random()*3)],ns=F[ty].map(x=>(r+x)%12),rot=Math.floor(Math.random()*3);ns=ns.slice(rot).concat(ns.slice(0,rot));q={r,ty,ns};answered=false;$('qnotes').textContent=ns.map(x=>N[x]).join(' – ');$('qcount').textContent='Question '+(total+1);$('feedback').classList.add('hidden');$('qnext').classList.add('hidden');document.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=false;b.className='choice'})}
 $('choices').onclick=e=>{let b=e.target.closest('[data-answer]');if(!b||answered)return;answered=true;total++;let ok=b.dataset.answer===q.ty;if(ok){correct++;score+=10;streak++}else streak=0;document.querySelectorAll('[data-answer]').forEach(x=>{x.disabled=true;if(x.dataset.answer===q.ty)x.classList.add('correct');else if(x===b)x.classList.add('wrong')});$('feedback').classList.remove('hidden');$('feedback').textContent=ok?'✓ Bravo ! +10 points.':'✗ Bonne réponse : '+QN[q.ty]+'. Formule : '+FL[q.ty]+'.';$('qnext').classList.remove('hidden');$('correct').textContent=correct;$('total').textContent=total;$('percent').textContent=Math.round(correct/total*100)+'%';save()};
 $('qnext').onclick=newQ;$('reset').onclick=()=>{correct=0;total=0;streak=0;$('correct').textContent=0;$('total').textContent=0;$('percent').textContent='0%';newQ();save()};$('practice').onclick=()=>document.querySelector('[data-page="explore"]').click();
+
+/* ---------- Apprendre les notes du manche ---------- */
+let nMode='map',snd=true,ac=null,qCur=null,qLast='',qAns=false,hunt=null,huntLast=-1,hTimer=null;
+const NAT=[0,2,4,5,7,9,11],pcOf=(s,f)=>(T[s]+f)%12,nm=p=>N[p]+(ACC.includes(p)?'/'+NF[p]:''),ntHTML=(c,t)=>'<span class="nt '+c+'">'+t+'</span>';
+function ping(s,f){if(!snd)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();let t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=440*Math.pow(2,(T[s]+f-69)/12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.35,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+1.2);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+1.25)}catch(e){}}
+function vneck(cellFn,sm){
+ let h='<div class="vn'+(sm?' s':'')+'"><div class="h"></div>';
+ for(let s=0;s<6;s++)h+='<div class="h">'+SNAME[s]+'</div>';
+ h+='<div class="h"></div>';
+ for(let f=0;f<=12;f++){
+  h+='<div class="fn">'+f+'</div>';
+  for(let s=0;s<6;s++){let r=cellFn(s,f)||{};h+='<div class="c'+(f===0?' f0':'')+'" data-s="'+s+'" data-f="'+f+'" style="--th:'+(1+(5-s)*.5).toFixed(1)+'px">'+(r.html||'')+'</div>'}
+  h+='<div class="in">'+([3,5,7,9].includes(f)?'<i></i>':f===12?'<i></i><i></i>':'')+'</div>';
+ }
+ return h+'</div>';
+}
+/* 1 · Repères */
+function renderMap(){
+ let f=$('nFilter').value;
+ $('nMapBoard').innerHTML=vneck((s,fr)=>{let p=pcOf(s,fr),acc=ACC.includes(p);
+  if(f==='none')return{};
+  if(f==='nat')return acc?{}:{html:ntHTML('nat',N[p])};
+  if(f==='all')return{html:ntHTML(acc?'acc':'nat',N[p])};
+  return p===+f.slice(1)?{html:ntHTML('sel',N[p])}:{}});
+ $('nMapInfo').textContent=f==='none'?'Devine la note, puis touche la case pour vérifier.':'Touche une case pour entendre la note.';
+}
+$('nMapBoard').onclick=e=>{let c=e.target.closest('.c');if(!c)return;let s=+c.dataset.s,fr=+c.dataset.f,p=pcOf(s,fr);ping(s,fr);$('nMapInfo').textContent='Corde '+SNAME[s]+' · frette '+fr+' = '+nm(p)+' ('+FR[p]+')';if(!c.querySelector('.nt'))c.innerHTML=ntHTML(ACC.includes(p)?'acc':'nat',N[p])};
+/* 2 · Quelle note ? */
+function ansHTML(){let nat=$('qNotes').value==='nat',h='<div class="agrid n7">'+NAT.map(p=>'<button class="nbtn" data-p="'+p+'">'+N[p]+'<small>'+FR[p]+'</small></button>').join('')+'</div>';if(!nat)h+='<div class="agrid n5">'+[1,3,6,8,10].map(p=>'<button class="nbtn" data-p="'+p+'">'+N[p]+'/'+NF[p]+'<small>'+FR[p]+'</small></button>').join('')+'</div>';return h}
+function pickQ(){
+ let ss=$('qStr').value==='all'?[0,1,2,3,4,5]:[+$('qStr').value],nat=$('qNotes').value==='nat',cells=[],tot=0;
+ for(const s of ss)for(let f=0;f<=12;f++){let p=pcOf(s,f);if(nat&&ACC.includes(p))continue;let k=s+'-'+f;if(k===qLast)continue;let w=1+3*(miss[k]||0);tot+=w;cells.push([s,f,w])}
+ let r=Math.random()*tot;for(const c of cells){r-=c[2];if(r<=0)return c}return cells[cells.length-1];
+}
+function nextNote(){
+ qCur=pickQ();qLast=qCur[0]+'-'+qCur[1];qAns=false;
+ $('nQBoard').innerHTML=vneck((s,f)=>s===qCur[0]&&f===qCur[1]?{html:ntHTML('q','?')}:{},true);
+ $('nQInfo').textContent='Corde '+SNAME[qCur[0]]+' · frette '+qCur[1];
+ $('nAns').innerHTML=ansHTML();$('nFeed').classList.add('hidden');$('nNext').classList.add('hidden');
+}
+$('nAns').onclick=e=>{
+ let b=e.target.closest('.nbtn');if(!b||qAns)return;qAns=true;nt++;
+ let p=+b.dataset.p,right=pcOf(qCur[0],qCur[1]),k=qLast,ok=p===right;
+ document.querySelectorAll('#nAns .nbtn').forEach(x=>{x.disabled=true;if(+x.dataset.p===right)x.classList.add('correct');else if(x===b)x.classList.add('wrong')});
+ let q1=$('nQBoard').querySelector('.nt');if(q1){q1.className='nt '+(ACC.includes(right)?'acc':'nat');q1.textContent=N[right];q1.style.animation='none'}
+ ping(qCur[0],qCur[1]);
+ if(ok){nc++;streak++;score+=5;if(miss[k]){miss[k]--;if(!miss[k])delete miss[k]}}else{streak=0;miss[k]=Math.min(5,(miss[k]||0)+1)}
+ $('nFeed').classList.remove('hidden');$('nFeed').textContent=ok?'✓ Oui ! '+nm(right)+' ('+FR[right]+') · +5 points':"✗ C'était "+nm(right)+' ('+FR[right]+')';
+ save();renderNStats();
+ if(ok)setTimeout(()=>{if(nMode==='quiz'&&qAns)nextNote()},900);else $('nNext').classList.remove('hidden');
+};
+$('nNext').onclick=nextNote;
+/* 3 · Chasse */
+function updHunt(){$('hCount').textContent=hunt.found.size+' / '+hunt.pos.length+' · erreurs : '+hunt.errors}
+function renderHunt(){$('nHBoard').innerHTML=vneck((s,f)=>hunt.found.has(s+'-'+f)?{html:ntHTML('ok',N[hunt.p])}:{},true);updHunt()}
+function stopTimer(){if(hTimer){clearInterval(hTimer);hTimer=null}}
+function newHunt(){
+ stopTimer();
+ let pool=$('hNotes').value==='nat'?NAT:[0,1,2,3,4,5,6,7,8,9,10,11],p;
+ do{p=pool[Math.floor(Math.random()*pool.length)]}while(p===huntLast&&pool.length>1);huntLast=p;
+ let pos=[];for(let s=0;s<6;s++)for(let f=0;f<=12;f++)if(pcOf(s,f)===p)pos.push(s+'-'+f);
+ hunt={p,pos,found:new Set(),errors:0,t0:Date.now(),done:false};
+ $('hTarget').textContent=nm(p)+' · '+FR[p];$('hMsg').textContent='';$('hNext').classList.add('hidden');$('hHint').classList.remove('hidden');$('hTime').textContent='0 s';
+ renderHunt();
+ hTimer=setInterval(()=>{if(hunt&&!hunt.done)$('hTime').textContent=Math.floor((Date.now()-hunt.t0)/1000)+' s'},500);
+}
+function finishHunt(){
+ hunt.done=true;stopTimer();
+ let sec=Math.round((Date.now()-hunt.t0)/1000),pts=Math.max(5,25-3*hunt.errors-Math.floor(sec/15));
+ score+=pts;nh++;
+ $('hMsg').textContent='🎉 Toutes les '+nm(hunt.p)+' trouvées en '+sec+' s, '+hunt.errors+' erreur(s) · +'+pts+' points';
+ $('hNext').classList.remove('hidden');$('hHint').classList.add('hidden');save();renderNStats();
+}
+$('nHBoard').onclick=e=>{
+ let c=e.target.closest('.c');if(!c||!hunt||hunt.done)return;
+ let s=+c.dataset.s,f=+c.dataset.f,k=s+'-'+f;if(hunt.found.has(k))return;
+ let p=pcOf(s,f);ping(s,f);
+ if(p===hunt.p){hunt.found.add(k);renderHunt();if(hunt.found.size===hunt.pos.length)finishHunt()}
+ else{hunt.errors++;updHunt();c.insertAdjacentHTML('beforeend',ntHTML('bad',N[p]));setTimeout(()=>{let x=c.querySelector('.bad');if(x)x.remove()},800)}
+};
+$('hHint').onclick=()=>{
+ if(!hunt||hunt.done)return;let k=hunt.pos.find(x=>!hunt.found.has(x));if(!k)return;
+ hunt.errors++;updHunt();let[s,f]=k.split('-'),c=document.querySelector('#nHBoard .c[data-s="'+s+'"][data-f="'+f+'"]');
+ if(c){c.classList.add('hint');setTimeout(()=>c.classList.remove('hint'),1600)}
+};
+$('hNext').onclick=newHunt;$('hNotes').onchange=newHunt;
+/* commun */
+function renderNStats(){
+ let pct=nt?Math.round(nc/nt*100)+'%':'0%';
+ $('nqC').textContent=nc;$('nqT').textContent=nt;$('nqP').textContent=pct;$('pnq').textContent=pct;$('pnh').textContent=nh;
+}
+function setNMode(m){
+ nMode=m;stopTimer();
+ document.querySelectorAll('#nmodes button').forEach(b=>b.classList.toggle('active',b.dataset.m===m));
+ ['map','quiz','hunt'].forEach(x=>$('nm-'+x).classList.toggle('hidden',x!==m));
+ if(m==='map')renderMap();if(m==='quiz')nextNote();if(m==='hunt')newHunt();
+}
+function renderNotes(){setNMode(nMode)}
+(()=>{let f=$('nFilter'),add=(v,t)=>{let o=document.createElement('option');o.value=v;o.textContent=t;f.append(o)};add('nat','Notes naturelles');add('all','Toutes les notes');add('none','Masquées (je devine, puis je touche)');N.forEach((n,i)=>add('p'+i,'Seulement : '+n+' · '+FR[i]))})();
+$('nFilter').onchange=renderMap;
+$('qStr').onchange=nextNote;$('qNotes').onchange=nextNote;
+document.querySelectorAll('#nmodes button').forEach(b=>b.onclick=()=>setNMode(b.dataset.m));
+$('nSnd').onclick=()=>{snd=!snd;$('nSnd').textContent=snd?'🔊 Son activé':'🔇 Son coupé'};
+$('goNotes').onclick=()=>document.querySelector('[data-page="notes"]').click();
+renderNStats();
 $('key').value='0';find();scale();newQ();update();renderProgress();$('correct').textContent=correct;$('total').textContent=total;$('percent').textContent=total?Math.round(correct/total*100)+'%':'0%';
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 })();

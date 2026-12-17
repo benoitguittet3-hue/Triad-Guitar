@@ -1,35 +1,106 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-p="home">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b0b0b"><meta name="description" content="Apprends les triades à la guitare avec Triad Master.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Triad Master</title>
 <style>
-:root{color-scheme:dark;--bg:#0b0b0b;--panel:#161616;--panel2:#262626;--text:#f7f7f7;--muted:#b0b0b0;--accent:#ffffff;--line:#3d3d3d}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px system-ui,-apple-system,Segoe UI,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-main{max-width:760px;margin:auto;padding:14px 14px 30px}.hero{background:linear-gradient(135deg,#050505,#232323 55%,#5c5c5c);padding:20px;border-radius:20px}.eyebrow{font-size:11px;letter-spacing:2px;opacity:.8;font-weight:800}.hero h1{font-size:28px;margin:6px 0}.stats{display:flex;gap:8px;margin-top:16px}.stat{flex:1;background:#ffffff18;padding:10px;border-radius:12px}.stat b{display:block;font-size:22px}.nav{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:14px 0}.nav button{flex:1;border:0;background:none;color:var(--muted);padding:11px 3px;border-radius:9px;font-weight:700;font-size:13px}.nav button.active{background:linear-gradient(135deg,#ffffff,#b8b8b8);color:#0b0b0b}.page{display:none}.page.active{display:block}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px;margin:12px 0}.row{display:flex;gap:10px}.field{flex:1;min-width:0}.field label{font-size:13px;font-weight:700;display:block;margin-bottom:6px}select{width:100%;padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:white;font:inherit}.btn{border:0;background:linear-gradient(135deg,#ffffff,#b8b8b8);color:#0b0b0b;font-weight:800;padding:13px 15px;border-radius:11px;width:100%;font-size:15px}.btn.secondary{background:var(--panel2);color:white;border:1px solid var(--line)}.big-notes{text-align:center;background:var(--panel2);padding:15px;border-radius:12px;margin:12px 0}.big-notes strong{font-size:27px;display:block}.muted{color:var(--muted);font-size:13px}.board{overflow-x:auto;background:#1c1c1c;border-radius:12px;padding:10px 10px 8px;margin-top:10px;-webkit-overflow-scrolling:touch}.neck{--cw:42px;display:grid;grid-template-columns:30px repeat(25,var(--cw));width:max-content}.neck>div{display:flex;align-items:center;justify-content:center;position:relative}.nk-num{height:22px;font-size:11px;color:#e0e0e0;font-weight:700}.nk-num.on{color:#fff}.nk-str{font-size:12px;font-weight:800;color:#fff;height:40px}.nk-str.off{color:#6f6f6f;font-weight:600}.nk-cell{height:40px;border-right:2px solid #6a6a6a}.nk-cell.f0{border-right:5px solid #e8e8e8;background:#0e0e0e}.nk-cell:after{content:"";position:absolute;left:0;right:0;top:50%;height:var(--th,2px);background:#d9d9d9;transform:translateY(-50%);opacity:.95}.nk-cell.off:after{opacity:.28}.nk-cell.f0:after{left:0}.nk-inlay{height:20px}.nk-inlay i{width:9px;height:9px;border-radius:50%;background:#8a8a8a;display:block}.nk-inlay i+i{margin-left:7px}.dot{height:30px;width:30px;border-radius:50%;background:#9e9e9e;color:#0b0b0b;font-size:11px;font-weight:900;display:grid;place-items:center;z-index:2;box-shadow:0 1px 4px #0008}.dot.root{background:#fff}.dot.fifth{background:#0b0b0b;color:#fff;border:2px solid #fff}.nk-zone{background:#ffffff14}.neck>.nk-str,.neck>.nk-corner{position:sticky;left:0;z-index:4;background:#1c1c1c}.row .btn.secondary{padding:13px 8px;white-space:nowrap}.nk-hint{font-size:11px;color:var(--muted);margin:6px 2px 0}.ruler-wrap{overflow-x:auto;margin-top:10px;-webkit-overflow-scrolling:touch}.ruler{min-width:560px}.rgrid{display:grid;grid-template-columns:repeat(13,1fr)}.rgrid.half{grid-template-columns:repeat(26,1fr)}.rc{text-align:center;padding:2px 1px}.rdeg{font-size:11px;font-weight:800;color:var(--muted);height:16px}.rdeg.hl{color:#fff}.rn{margin:2px auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;line-height:1.05;background:var(--panel2);border:1px solid var(--line);color:#f2f2f2}.rn.acc{background:#101010;color:#b5b5b5;border-style:dashed;font-size:9.5px}.rn.root{background:#fff;color:#0b0b0b;border:0}.rn.third{background:#9e9e9e;color:#0b0b0b;border:0}.rn.fifth{background:#0b0b0b;color:#fff;border:2px solid #fff}.rsemi{font-size:10px;color:#9a9a9a;height:15px}.rstep{background:#ffffff14;border-radius:8px;text-align:center;font-size:11px;font-weight:800;padding:4px 0;margin:6px 3px 0;border:1px solid var(--line)}.rstep.a{background:#9e9e9e33;border-color:#9e9e9e99}.rstep.b{background:#ffffff18;border-color:#ffffff88}.rlegend{font-size:12px;color:var(--muted);margin:8px 0 0}.rlabel{font-weight:800;font-size:14px;margin:12px 0 0}.labels{display:none}.seg{display:flex;gap:5px;background:var(--panel);padding:5px;border-radius:13px;margin:12px 0}.seg button{flex:1;border:0;background:none;color:var(--muted);padding:10px 2px;border-radius:9px;font-weight:700;font-size:13px}.seg button.active{background:linear-gradient(135deg,#ffffff,#b8b8b8);color:#0b0b0b}.vn{display:grid;grid-template-columns:24px repeat(6,1fr) 20px;max-width:390px;margin:10px auto 0;background:#1c1c1c;border-radius:12px;padding:8px 8px 6px;-webkit-tap-highlight-color:transparent}.vn>div{display:flex;align-items:center;justify-content:center;position:relative;min-height:37px}.vn .h{min-height:26px;font-weight:800;font-size:13px;color:#fff}.vn .fn{font-size:11px;color:#e0e0e0;font-weight:700}.vn .c{border-bottom:2px solid #6a6a6a;cursor:pointer}.vn .c.f0{border-bottom:5px solid #e8e8e8;background:#0e0e0e}.vn .c:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:var(--th,2px);background:#d9d9d9;transform:translateX(-50%);opacity:.85}.vn .in i{width:7px;height:7px;border-radius:50%;background:#8a8a8a;display:block}.vn .in i+i{margin-left:3px}.nt{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;z-index:2;position:relative;box-shadow:0 1px 3px #0007}.nt.nat{background:#f2f2f2;color:#0b0b0b}.nt.acc{background:#101010;color:#c8c8c8;border:1px dashed #6f6f6f}.nt.sel{background:#fff;color:#0b0b0b}.nt.ok{background:#fff;color:#0b0b0b}.nt.q{background:#e6e6e6;color:#0b0b0b;font-size:16px;animation:pulse 1.2s infinite}.nt.bad{background:#0b0b0b;border:2px dashed #bdbdbd;color:#bdbdbd}.vn .c.hint{background:#9e9e9e55;animation:pulse .6s 2}@keyframes pulse{50%{transform:scale(1.1)}}.vn.s>div{min-height:27px}.vn.s .h{min-height:22px}.vn.s .nt{width:24px;height:24px;font-size:11px}.vn.s .nt.q{font-size:14px}#nAns{position:sticky;bottom:6px;background:var(--panel);padding:4px 0 2px;z-index:5}.agrid{display:grid;gap:6px;margin-top:8px}.agrid.n7{grid-template-columns:repeat(7,1fr)}.agrid.n5{grid-template-columns:repeat(5,1fr);padding:0 6%}.nbtn{border:1px solid var(--line);background:var(--panel2);color:#fff;border-radius:10px;padding:9px 0;font-weight:800;font-size:14px;line-height:1.15}.nbtn small{display:block;font-weight:600;font-size:10px;color:var(--muted)}.nbtn.correct{background:#f2f2f2;color:#0b0b0b;border-color:#fff}.nbtn.correct small{color:#333}.nbtn.wrong{background:#0b0b0b;border:1px dashed #8a8a8a;color:#8a8a8a;text-decoration:line-through}ul.tips{padding-left:18px;margin:8px 0 0;color:var(--muted);font-size:14px;line-height:1.55}ul.tips b{color:#fff}.hidden{display:none!important}.hero svg{display:block;width:100%;height:auto;max-height:175px;margin:8px 0 0}.mini{display:flex;justify-content:space-between;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:13px;margin-bottom:8px}.intro{color:var(--muted);line-height:1.5;margin:4px 2px 8px}.intro b{color:#fff}.menu{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:13px 14px;margin:10px 0;cursor:pointer}.mt{display:flex;align-items:center;gap:10px;font-size:17px}.mt .go{margin-left:auto;color:var(--accent);font-weight:800}.menu p{margin:6px 0 10px;color:var(--muted);font-size:14px;line-height:1.4}.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{border:1px solid var(--line);background:var(--panel2);color:#fff;border-radius:30px;padding:6px 12px;font-size:12px;font-weight:700}.beer{background:linear-gradient(130deg,#161616,#2c2c2c);border-color:#6b6b6b}.beer h3{margin-top:0}.bbtn{flex:1;border:0;border-radius:11px;padding:9px 4px;background:linear-gradient(135deg,#ffffff,#bdbdbd);color:#0b0b0b;font-weight:800;font-size:13px;line-height:1.25}.bbtn small{display:block;font-weight:700;font-size:11px;opacity:.8}.th{margin:20px 2px 0}.ivrow{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}.ivrow:first-child{border-top:0}.ivab{min-width:46px;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:6px 0;font-weight:800}.ivm{flex:1;min-width:0}.ivm b{display:block;font-size:14px}.ivm span{font-size:12px;color:var(--muted)}.ivn{font-size:12px;color:#9e9e9e;font-weight:800;white-space:nowrap}.nt.iv{background:#9e9e9e;color:#0b0b0b}.agrid.n3{grid-template-columns:repeat(3,1fr)}.agrid.n4{grid-template-columns:repeat(4,1fr)}.pill{display:inline-block;background:var(--panel2);padding:5px 9px;border-radius:30px;font-size:11px;margin:3px}.choice{width:100%;text-align:left;padding:14px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:white;margin:5px 0;font:inherit}.choice.correct{border-color:#fff;background:#f2f2f2;color:#0b0b0b}.choice.wrong{border:1px dashed #8a8a8a;background:#0b0b0b;color:#8a8a8a}.hidden{display:none!important}.feedback{padding:12px;background:var(--panel2);border-radius:10px;margin-top:10px}.progress{height:9px;background:var(--panel2);border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--accent)}h2{font-size:20px;margin:18px 0 5px}h3{margin:3px 0 8px}p{line-height:1.45}.small{font-size:12px;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
-@media(min-width:600px){main{padding:22px}.hero h1{font-size:34px}}
-html{background:#0b0b0b}body{min-height:100vh;background:radial-gradient(ellipse at 50% -5%,#3a3a3a 0%,rgba(11,11,11,0) 65%);filter:grayscale(1)}.progress span{background:linear-gradient(90deg,#ffffff,#8f8f8f)}.card{box-shadow:0 2px 10px #0004}i.g1,i.g2,i.g3{font-style:normal;font-weight:900}i.g1,i.g3{color:#fff}i.g2{color:#9e9e9e}.hero-img{display:block;width:min(62%,235px);height:auto;margin:14px auto 6px;border-radius:24%;box-shadow:0 12px 34px #000b}.hero{text-align:left}.hero-fig{position:relative;width:min(62%,235px);margin:14px auto 6px}.hero-fig .hero-img{width:100%;margin:0}.sig{position:absolute;right:11%;bottom:6%;color:#fff;font-style:italic;font-size:9.5px;font-weight:500;letter-spacing:.02em;text-shadow:0 1px 3px #000;pointer-events:none}.beer{background:none;border:1px dashed #333;border-radius:12px;padding:9px 10px;text-align:center;margin:20px 0 4px}.beer .bt{display:block;font-size:12px;color:var(--muted)}.beer .bb{display:flex;gap:6px;justify-content:center;margin-top:7px}.beer .bbtn{flex:none;background:transparent;color:#bdbdbd;border:1px solid #444;border-radius:20px;padding:5px 11px;font-size:11px;font-weight:600}.beer .bs{display:block;font-size:10px;color:#777;margin-top:6px}</style></head>
+:root{--root:#56c49a;--third:#e5b85c;--fifth:#6aa8f0;--bg:#0b0b0b;--panel:#161616;--panel2:#262626;--line:#3d3d3d;--text:#f7f7f7;--muted:#b0b0b0;--a1:#ffffff;--a2:#b8b8b8;--ink:#0b0b0b;--glow:#3a3a3a;color-scheme:dark}
+html[data-p=explore]{--bg:#cfeee0;--panel:#f1fbf6;--panel2:#dcf3e7;--line:#a9d9c1;--text:#16322a;--muted:#4f6e61;--a1:#7fd1ae;--a2:#a9e4c8;--ink:#0d2a20;--glow:#e6f9ef;color-scheme:light}
+html[data-p=learn]{--bg:#e0d8f5;--panel:#f6f2fd;--panel2:#e8e0f8;--line:#c8bbe8;--text:#2a2145;--muted:#625a82;--a1:#b3a0ea;--a2:#cfc2f3;--ink:#1d1538;--glow:#f1ecff;color-scheme:light}
+html[data-p=quiz]{--bg:#fbdcc6;--panel:#fff5ec;--panel2:#fde7d6;--line:#efc3a0;--text:#41271a;--muted:#80614f;--a1:#f4a981;--a2:#f9c7a8;--ink:#3a1f10;--glow:#fff0e3;color-scheme:light}
+html[data-p=progress]{--bg:#cfe3f6;--panel:#f1f7fd;--panel2:#dcebf8;--line:#a8c8e6;--text:#173148;--muted:#546f87;--a1:#86b9e8;--a2:#add2f3;--ink:#0f2740;--glow:#e6f2fd;color-scheme:light}
+*{box-sizing:border-box}html{background:var(--bg)}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -5%,var(--glow) 0%,transparent 65%);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:760px;margin:auto;padding:8px 12px 10px}
+.hero{background:linear-gradient(135deg,#050505,#232323 55%,#5c5c5c);color:#f7f7f7;padding:12px 14px;border-radius:18px}.eyebrow{font-size:10px;letter-spacing:2px;opacity:.8;font-weight:800}.hero h1{font-size:24px;margin:2px 0;filter:grayscale(1)}.hero>div:not(.stats):not(.hero-fig):not(.eyebrow){font-size:13px;opacity:.9}
+.hero-fig{position:relative;width:max(200px,min(84%,310px,calc(100vh - 560px)));margin:10px auto 8px}.hero-img{display:block;width:100%;height:auto;border-radius:24%;box-shadow:0 12px 34px #000b}.sig{position:absolute;right:11%;bottom:6%;color:#fff;font-style:italic;font-size:8.5px;font-weight:500;letter-spacing:.02em;text-shadow:0 1px 3px #000;pointer-events:none}
+.stats{display:flex;gap:6px}.stats .stat{background:#ffffff18;padding:5px 8px;border-radius:10px;color:#f7f7f7;display:flex;align-items:baseline;justify-content:center;gap:6px}.stats .stat b{display:inline;font-size:16px}.stats .stat .small{color:#c8c8c8;font-size:10.5px}
+.stat{flex:1;background:var(--panel2);padding:7px 9px;border-radius:10px}.stat b{display:block;font-size:18px}
+.nav,.seg{display:flex;gap:4px;background:var(--panel);padding:4px;border-radius:12px;margin:8px 0;border:1px solid var(--line)}.nav button,.seg button{flex:1;border:0;background:none;color:var(--muted);padding:8px 2px;border-radius:9px;font-weight:700;font-size:12.5px}.seg{margin:6px 0;padding:3px}.seg button{padding:6px 2px}.nav button.active,.seg button.active{background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--ink)}
+.page{display:none}.page.active{display:block}.hidden{display:none!important}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0;box-shadow:0 2px 8px #0002}
+.row{display:flex;gap:8px}.field{flex:1;min-width:0}.field label{font-size:11.5px;font-weight:700;display:block;margin-bottom:3px}
+select{width:100%;padding:8px 10px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;color:var(--text);font:inherit;font-size:14px}
+.btn{border:0;background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--ink);font-weight:800;padding:10px 12px;border-radius:10px;width:100%;font-size:14px}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}.row .btn.secondary{padding:9px 6px;white-space:nowrap}#find{display:none}
+.sndBtn{width:auto!important;padding:4px 10px!important;font-size:12px!important;white-space:nowrap}
+.big-notes{text-align:center;background:var(--panel2);padding:7px;border-radius:10px;margin:8px 0}.big-notes strong{font-size:22px;display:block;line-height:1.2}
+h2{font-size:17px;margin:6px 0 2px}h3{font-size:15px;margin:2px 0 6px}.th{margin:10px 2px 0;font-size:14px}.hrow{display:flex;align-items:center;justify-content:space-between;gap:8px}p{line-height:1.4;margin:6px 0}.page h2+p.muted{margin:0 0 6px}
+.muted{color:var(--muted);font-size:12.5px}.small{font-size:11px;color:var(--muted)}.intro{color:var(--muted);font-size:13.5px;line-height:1.45;margin:6px 2px}.intro b{color:var(--text)}
+.pill{display:inline-block;background:var(--panel2);padding:3px 8px;border-radius:30px;font-size:11px;margin:2px}
+i.g1,i.g2,i.g3{font-style:normal;font-weight:900}i.g1{color:var(--root)}i.g2{color:var(--third)}i.g3{color:var(--fifth)}
+.board{overflow-x:auto;background:#1c1c1c;border-radius:10px;padding:6px 8px 4px;margin-top:6px;-webkit-overflow-scrolling:touch}
+.neck{--cw:40px;display:grid;grid-template-columns:28px repeat(25,var(--cw));width:max-content}.neck>div{display:flex;align-items:center;justify-content:center;position:relative}
+.nk-num{height:16px;font-size:10px;color:#e0e0e0;font-weight:700}.nk-num.on{color:#fff}.nk-str{font-size:11px;font-weight:800;color:#fff;height:28px}.nk-str.off{color:#6f6f6f;font-weight:600}
+.nk-cell{height:28px;border-right:2px solid #6a6a6a}.nk-cell.f0{border-right:5px solid #e8e8e8;background:#0e0e0e}.nk-cell:after{content:"";position:absolute;left:0;right:0;top:50%;height:var(--th,2px);background:#d9d9d9;transform:translateY(-50%);opacity:.95}.nk-cell.off:after{opacity:.28}
+.nk-inlay{height:12px}.nk-inlay i{width:7px;height:7px;border-radius:50%;background:#8a8a8a;display:block}.nk-inlay i+i{margin-left:5px}
+.dot{height:23px;width:23px;border-radius:50%;background:var(--third);color:#10202b;font-size:10px;font-weight:900;display:grid;place-items:center;z-index:2;box-shadow:0 1px 4px #0008}.dot.root{background:var(--root)}.dot.fifth{background:var(--fifth)}
+.nk-zone{background:#ffffff14}.neck>.nk-str,.neck>.nk-corner{position:sticky;left:0;z-index:4;background:#1c1c1c}.nk-hint{font-size:10.5px;color:var(--muted);margin:4px 2px 0}
+.ruler-wrap{--panel2:#262626;--line:#3d3d3d;--muted:#b0b0b0;--text:#f7f7f7;overflow-x:auto;margin-top:6px;background:#1c1c1c;color:#f7f7f7;border-radius:10px;padding:6px 6px 4px;-webkit-overflow-scrolling:touch}.ruler{min-width:540px}
+.rgrid{display:grid;grid-template-columns:repeat(13,1fr)}.rgrid.half{grid-template-columns:repeat(26,1fr)}.rc{text-align:center;padding:1px}
+.rdeg{font-size:10.5px;font-weight:800;color:var(--muted);height:14px}.rdeg.hl{color:#fff}.rn{margin:1px auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;font-weight:800;line-height:1.05;background:var(--panel2);border:1px solid var(--line);color:#f2f2f2}.rn.acc{background:#101010;color:#b5b5b5;border-style:dashed;font-size:9px}
+.rn.root{background:var(--root);color:#0b1f17;border:0}.rn.third{background:var(--third);color:#2a1d05;border:0}.rn.fifth{background:var(--fifth);color:#0b1d33;border:0}
+.rsemi{font-size:9.5px;color:#9a9a9a;height:13px}.rstep{background:#ffffff14;border-radius:8px;text-align:center;font-size:11px;font-weight:800;padding:3px 0;margin:4px 3px 0;border:1px solid var(--line)}.rstep.a{background:#e5b85c26;border-color:#e5b85c88}.rstep.b{background:#6aa8f026;border-color:#6aa8f088}
+.rlegend{font-size:11.5px;color:var(--muted);margin:6px 0 0}.rlabel{font-weight:800;font-size:13px;margin:8px 0 0}
+.vn{display:grid;grid-template-columns:22px repeat(6,1fr) 18px;max-width:380px;margin:6px auto 0;background:#1c1c1c;border-radius:10px;padding:6px 6px 4px;-webkit-tap-highlight-color:transparent}
+.vn>div{display:flex;align-items:center;justify-content:center;position:relative;min-height:27px}.vn .h{min-height:20px;font-weight:800;font-size:12px;color:#fff}.vn .fn{font-size:10.5px;color:#e0e0e0;font-weight:700}
+.vn .c{border-bottom:2px solid #6a6a6a;cursor:pointer}.vn .c.f0{border-bottom:5px solid #e8e8e8;background:#0e0e0e}.vn .c:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:var(--th,2px);background:#d9d9d9;transform:translateX(-50%);opacity:.85}
+.vn .in i{width:6px;height:6px;border-radius:50%;background:#8a8a8a;display:block}.vn .in i+i{margin-left:3px}
+.vn.s>div{min-height:23px}.vn.s .h{min-height:19px}
+.nt{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;z-index:2;position:relative;box-shadow:0 1px 3px #0007}.vn.s .nt{width:20px;height:20px;font-size:10px}
+.nt.nat{background:#f2f2f2;color:#0b0b0b}.nt.acc{background:#101010;color:#c8c8c8;border:1px dashed #6f6f6f}.nt.sel,.nt.ok{background:var(--root);color:#0b1f17}.nt.iv,.nt.q{background:var(--third);color:#2a1d05}.nt.q{font-size:14px;animation:pulse 1.2s infinite}
+.nt.bad{background:#2a1212;border:2px dashed #e07b7b;color:#f5a8a8}.vn .c.hint{background:#e5b85c55;animation:pulse .6s 2}@keyframes pulse{50%{transform:scale(1.1)}}
+#nAns{position:sticky;bottom:6px;background:var(--panel);padding:4px 0 2px;z-index:5}.agrid{display:grid;gap:5px;margin-top:6px}.agrid.n7{grid-template-columns:repeat(7,1fr)}.agrid.n5{grid-template-columns:repeat(5,1fr);padding:0 6%}.agrid.n3{grid-template-columns:repeat(3,1fr)}.agrid.n4{grid-template-columns:repeat(4,1fr)}
+.nbtn{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:9px;padding:6px 0;font-weight:800;font-size:13.5px;line-height:1.15}.nbtn small{display:block;font-weight:600;font-size:9.5px;color:var(--muted)}
+.nbtn.correct,.choice.correct{background:#8fdcb4;color:#0d2a1c;border-color:#4dbf8a}.nbtn.correct small{color:#1b4a34}.nbtn.wrong,.choice.wrong{background:#f5a8a8;color:#4a1414;border-color:#e07b7b;text-decoration:line-through}
+.choice{width:100%;text-align:left;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--text);margin:4px 0;font:inherit}
+.feedback{padding:9px 10px;background:var(--panel2);border-radius:9px;margin-top:8px;font-size:14px}
+ul.tips{padding-left:18px;margin:6px 0 0;color:var(--muted);font-size:13.5px;line-height:1.5}ul.tips b{color:var(--text)}
+.mini{display:flex;justify-content:space-between;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 10px;font-size:12.5px;margin-bottom:6px}
+.ivrow{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line);cursor:pointer}.ivrow:first-child{border-top:0}.ivab{min-width:44px;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:5px 0;font-weight:800}.ivm{flex:1;min-width:0}.ivm b{display:block;font-size:13.5px}.ivm span{font-size:12px;color:var(--muted)}.ivn{font-size:12px;color:var(--muted);font-weight:800;white-space:nowrap}
+.progress{height:8px;background:var(--panel2);border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.beer{background:none;border:1px dashed #444;border-radius:12px;padding:8px 10px;text-align:center;margin:10px 0 2px;color:#d0d0d0}.beer .bt{display:block;font-size:12px;font-weight:700;filter:grayscale(1)}.beer .bd{display:block;font-size:11px;color:#9a9a9a;margin-top:3px;line-height:1.35}.beer .bb{display:flex;gap:6px;justify-content:center;margin-top:6px}.beer .bbtn{background:transparent;color:#bdbdbd;border:1px solid #444;border-radius:20px;padding:4px 11px;font-size:11px;font-weight:600}.beer .bs{display:block;font-size:9.5px;color:#777;margin-top:5px}
+footer{text-align:center;color:var(--muted);font-size:10.5px;padding:8px}
+
+#explore .sub>h2,#quiz .sub>h2,#explore .sub>h2+p.muted{display:none}
+#explore .big-notes{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;padding:5px 8px;margin:6px 0}#explore .big-notes .small{display:none}#explore .big-notes strong{display:inline;font-size:19px}
+.hrow h2{margin:2px 0;font-size:15px}
+.legend{margin:2px 0 0}.legend .pill{margin:1px 2px}
+#chordTitle{margin:0 0 2px}
+#rulerIntro,#ivRulerIntro{display:none}
+.card .btn{margin-top:0}.row .btn.secondary{padding:7px 6px}
+#shapeInfo{font-size:11.5px;margin:4px 0}
+.card.acc>h3{cursor:pointer;display:flex;justify-content:space-between;align-items:center;margin:0;padding:2px 0}.card.acc>h3:after{content:"▾";font-size:14px;color:var(--muted);transition:transform .2s}.card.acc.open>h3:after{transform:rotate(180deg)}.card.acc>.cb{display:none;margin-top:6px}.card.acc.open>.cb{display:block}
+.card.acc{padding:8px 12px}
+.page h2{margin:4px 0 2px}
+
+#explore .card>.row .field select,#explore .card>.row select{padding:6px 4px;font-size:13px}#explore .card>.row .field label{font-size:10.5px}#explore .card>.row{gap:6px}
+#quiz .row>.stat{padding:4px 6px;display:flex;align-items:baseline;justify-content:center;gap:5px;flex-wrap:wrap}#quiz .row>.stat b{display:inline;font-size:15px}#quiz .row>.stat .small{font-size:10.5px}
+#quiz .sub p.muted{font-size:11px;margin:4px 2px}#quiz .big-notes{padding:5px 8px;margin:6px 0}#quiz .big-notes strong{font-size:22px}
+.vn.s>div{min-height:21px}.vn.s .h{min-height:18px}.vn.s .nt{width:19px;height:19px;font-size:9.5px}
+#quiz .card{padding:8px 10px}#quiz .field label{font-size:10.5px;margin-bottom:2px}#quiz select{padding:6px 8px;font-size:13px}
+@media(min-width:600px){main{padding:18px}.hero h1{font-size:30px}}
+</style></head>
 <body><main>
-<header class="hero" id="hero"><div class="eyebrow">GUITAR TRAINING STUDIO</div><h1>TRIAD MASTER 🎸</h1><div>Le manche devient ton terrain de jeu.</div><div class="hero-fig"><img class="hero-img" src="hero.webp" alt="Guitariste en noir et blanc" width="320" height="320"><span class="sig">BenoitG/Développement</span></div><div class="stats"><div class="stat"><b id="score">0</b><span class="small">Points</span></div><div class="stat"><b id="level">1</b><span class="small">Niveau</span></div><div class="stat"><b id="streak">0</b><span class="small">Série</span></div></div></header>
+<header class="hero" id="hero"><div class="eyebrow">GUITAR TRAINING STUDIO</div><h1>TRIAD MASTER 🎸</h1><div>Le manche devient ton terrain de jeu.</div><div class="hero-fig"><img class="hero-img" src="hero.webp" alt="Guitariste en noir et blanc" width="320" height="320"><span class="sig">BG/Développement</span></div><div class="stats"><div class="stat"><b id="score">0</b><span class="small">Points</span></div><div class="stat"><b id="level">1</b><span class="small">Niveau</span></div><div class="stat"><b id="streak">0</b><span class="small">Série</span></div></div></header>
 <div class="mini hidden" id="mini"><b>TRIAD MASTER 🎸</b><span><b id="mscore">0</b> pts · niv. <b id="mlevel">1</b> · série <b id="mstreak">0</b></span></div>
 <nav class="nav"><button class="active" data-page="home">Accueil</button><button data-page="explore">Explorer</button><button data-page="learn">Cours</button><button data-page="quiz">Quiz</button><button data-page="progress">Progrès</button></nav>
 <section id="home" class="page active">
 <p class="intro">Triad Master t'apprend à lire le manche : trouve tes <b>triades</b>, retiens où vivent les <b>notes</b> et reconnais chaque <b>intervalle</b>. Dix minutes par jour suffisent.</p>
-<div class="beer"><span class="bt">🍻 Une tournée pour le dev ?</span><div class="bb"><button class="bbtn" data-amt="2">galopin · 2 €</button><button class="bbtn" data-amt="3">demi · 3 €</button><button class="bbtn" data-amt="5">pinte · 5 €</button></div><span class="bs" id="beerMsg">facultatif · via PayPal</span></div>
+<div class="beer"><span class="bt">🍻 Une tournée pour le dev ?</span><span class="bd">Si Triad Master t'aide à progresser, offre-moi un verre : sans mousse, sans pression, l'appli reste gratuite.</span><div class="bb"><button class="bbtn" data-amt="2">galopin · 2 €</button><button class="bbtn" data-amt="3">demi · 3 €</button><button class="bbtn" data-amt="5">pinte · 5 €</button></div><span class="bs" id="beerMsg">100 % volontaire · paiement sécurisé via PayPal</span></div>
 </section>
 <section id="explore" class="page">
 <div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button></div>
 <div class="sub" data-sub="triads">
 <h2>Explorateur de triades</h2><p class="muted">Choisis un accord, un jeu de cordes et un renversement.</p>
-<div class="card"><div class="row"><div class="field"><label>Tonalité</label><select id="key"></select></div><div class="field"><label>Type</label><select id="quality"><option value="maj">Majeur</option><option value="min">Mineur</option><option value="dim">Diminué</option></select></div></div><div class="row" style="margin-top:12px"><div class="field"><label>Jeu de cordes</label><select id="strings"><option value="123">Cordes 1–2–3</option><option value="234">Cordes 2–3–4</option><option value="345">Cordes 3–4–5</option></select></div><div class="field"><label>Renversement</label><select id="inversion"><option value="0">Fondamental</option><option value="1">1er</option><option value="2">2e</option></select></div></div><button class="btn" id="find" style="margin-top:14px">Trouver ma triade →</button></div>
-<div class="card"><h3 id="chordTitle">Do majeur</h3><div class="big-notes"><span class="small">LES TROIS NOTES</span><strong id="notes">C – E – G</strong><span class="muted" id="formula">1 – 3 – 5</span></div><div><span class="pill"><i class="g1">●</i> Fondamentale</span><span class="pill"><i class="g2">●</i> Tierce</span><span class="pill"><i class="g3">○</i> Quinte</span></div><div class="board" id="board"></div><p class="nk-hint">↔ Fais défiler le manche · zone colorée = position affichée · cordes grisées = non jouées</p><p class="muted" id="shapeInfo"></p><div class="row"><button class="btn secondary" id="prev">↺ Précédente</button><button class="btn secondary" id="next">Position suivante ↻</button></div><p class="small">Accordage standard : Mi–La–Ré–Sol–Si–Mi. Manche complet : 24 frettes, 6 cordes (la corde aiguë en haut).</p></div>
-<div class="card"><h3>Échelle des demi-tons</h3><p class="muted" id="rulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ruler"></div></div></div>
+<div class="card"><div class="row"><div class="field"><label>Tonalité</label><select id="key"></select></div><div class="field"><label>Type</label><select id="quality"><option value="maj">Majeur</option><option value="min">Mineur</option><option value="dim">Diminué</option></select></div><div class="field"><label>Cordes</label><select id="strings"><option value="123">1–2–3</option><option value="234">2–3–4</option><option value="345">3–4–5</option></select></div><div class="field"><label>Renvers.</label><select id="inversion"><option value="0">Fond.</option><option value="1">1er</option><option value="2">2e</option></select></div></div><button class="btn" id="find" style="margin-top:14px">Trouver ma triade →</button></div>
+<div class="card"><h3 id="chordTitle">Do majeur</h3><div class="big-notes"><span class="small">LES TROIS NOTES</span><strong id="notes">C – E – G</strong><span class="muted" id="formula">1 – 3 – 5</span></div><div class="legend"><span class="pill"><i class="g1">●</i> Fondamentale</span><span class="pill"><i class="g2">●</i> Tierce</span><span class="pill"><i class="g3">●</i> Quinte</span></div><div class="board" id="board"></div><p class="nk-hint">↔ Défile le manche (24 frettes) · cordes grisées = non jouées</p><p class="muted" id="shapeInfo"></p><div class="row"><button class="btn secondary" id="prev">↺ Précédente</button><button class="btn secondary" id="next">Position suivante ↻</button></div></div>
+<div class="card"><h3>Échelle des demi-tons <span class="small">· pointillés = ♯ / ♭</span></h3><p class="muted" id="rulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ruler"></div></div></div>
 </div>
-<div class="sub hidden" data-sub="notes"><h2>Les notes sur le manche</h2><p class="muted">Observe le manche et écoute chaque note en la touchant.</p><div style="text-align:right"><button class="btn secondary sndBtn" style="width:auto;padding:7px 12px;font-size:13px">🔊 Son activé</button></div><div class="card"><div class="field"><label>Afficher</label><select id="nFilter"></select></div><div id="nMapBoard"></div><p class="muted" id="nMapInfo" style="text-align:center"></p></div></div>
+<div class="sub hidden" data-sub="notes"><div class="hrow"><h2>Les notes sur le manche</h2><button class="btn secondary sndBtn">🔊 Son activé</button></div><p class="muted">Observe le manche et écoute chaque note en la touchant.</p><div class="card"><div class="field"><label>Afficher</label><select id="nFilter"></select></div><div id="nMapBoard"></div><p class="muted" id="nMapInfo" style="text-align:center"></p></div></div>
 <div class="sub hidden" data-sub="intervals"><h2>Explorateur d'intervalles</h2><p class="muted">Touche une case du manche pour choisir ta note de départ, puis choisis l'intervalle : les cases dorées montrent où il se trouve.</p>
-<div class="card"><div class="field"><label>Intervalle</label><select id="ivSel"></select></div><div style="margin-top:10px"><span class="pill"><i class="g1">●</i> Note de départ</span><span class="pill"><i class="g2">●</i> Intervalle</span></div><div id="ivBoard"></div><p class="muted" id="ivInfo" style="text-align:center"></p><button class="btn secondary" id="ivPlay">🔊 Écouter l'intervalle</button></div>
+<div class="card"><div class="row" style="align-items:flex-end"><div class="field"><label>Intervalle</label><select id="ivSel"></select></div><button class="btn secondary" id="ivPlay" style="width:auto;padding:8px 12px">🔊 Écouter</button></div><div style="margin-top:4px"><span class="pill"><i class="g1">●</i> Note de départ</span><span class="pill"><i class="g2">●</i> Intervalle</span></div><div id="ivBoard"></div><p class="muted" id="ivInfo" style="text-align:center"></p></div>
 <div class="card"><h3>Sur l'échelle des demi-tons</h3><p class="muted" id="ivRulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ivRuler"></div></div></div></div>
 </section>
 <section id="learn" class="page">
@@ -56,8 +127,8 @@ html{background:#0b0b0b}body{min-height:100vh;background:radial-gradient(ellipse
 <div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button></div>
 <div class="sub" data-sub="triads">
 <h2>Le défi des triades</h2><div class="card"><div class="small" id="qcount">Question 1</div><div class="big-notes"><span class="small">IDENTIFIE CET ACCORD</span><strong id="qnotes">C – E – G</strong></div><p class="muted">Cette triade est-elle majeure, mineure ou diminuée ?</p><div id="choices"><button class="choice" data-answer="maj">Majeure</button><button class="choice" data-answer="min">Mineure</button><button class="choice" data-answer="dim">Diminuée</button></div><div class="feedback hidden" id="feedback" aria-live="polite"></div><button class="btn hidden" id="qnext" style="margin-top:12px">Question suivante →</button></div><div class="row"><div class="stat"><b id="correct">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="total">0</b><span class="small">Questions</span></div><div class="stat"><b id="percent">0%</b><span class="small">Réussite</span></div></div><button class="btn secondary" id="reset" style="margin-top:12px">Recommencer</button></div>
-<div class="sub hidden" data-sub="notes"><h2>Le défi des notes</h2>
-<div class="seg" id="nmodes"><button class="active" data-m="quiz">Quelle note ?</button><button data-m="hunt">Chasse</button></div><div style="text-align:right"><button class="btn secondary sndBtn" style="width:auto;padding:7px 12px;font-size:13px">🔊 Son activé</button></div>
+<div class="sub hidden" data-sub="notes"><div class="hrow"><h2>Le défi des notes</h2><button class="btn secondary sndBtn">🔊 Son activé</button></div>
+<div class="seg" id="nmodes"><button class="active" data-m="quiz">Quelle note ?</button><button data-m="hunt">Chasse</button></div>
 <div id="nm-quiz"><div class="card"><div class="row"><div class="field"><label>Corde</label><select id="qStr"><option value="all">Toutes</option><option value="0">Mi grave (E)</option><option value="1">La (A)</option><option value="2">Ré (D)</option><option value="3">Sol (G)</option><option value="4">Si (B)</option><option value="5">Mi aigu (e)</option></select></div><div class="field"><label>Notes</label><select id="qNotes"><option value="nat">Naturelles</option><option value="all">Toutes</option></select></div></div>
 <div id="nQBoard"></div><p class="muted" id="nQInfo" style="text-align:center"></p><div id="nAns"></div><div class="feedback hidden" id="nFeed" aria-live="polite"></div><button class="btn hidden" id="nNext" style="margin-top:10px">Note suivante →</button></div>
 <div class="row"><div class="stat"><b id="nqC">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="nqT">0</b><span class="small">Questions</span></div><div class="stat"><b id="nqP">0%</b><span class="small">Réussite</span></div></div><p class="muted">Les cases ratées reviennent plus souvent, comme une vraie révision espacée. +5 points par bonne réponse.</p></div>
@@ -150,7 +221,7 @@ function draw(){
  html+='</div>';
  $('board').innerHTML=html;
  // centre la position affichée dans la zone visible
- let cw=42,x=30+((sh.lo+sh.hi)/2+0.5)*cw-$('board').clientWidth/2;
+ let cw=40,x=28+((sh.lo+sh.hi)/2+0.5)*cw-$('board').clientWidth/2;
  $('board').scrollTo({left:Math.max(0,x),behavior:'smooth'});
  $('shapeInfo').textContent='Position '+(shapeIndex+1)+' sur '+shapes.length+' · Frettes : '+sh.fs.join(' – ')+' (cordes '+ss.map(s=>SNAME[s]).reverse().join('–')+')';
  let one=shapes.length<2;$('next').disabled=one;$('prev').disabled=one;
@@ -182,13 +253,13 @@ function rulerHTML(key,quality,withTitle){
  // barres entre les notes de l'accord (grille en demi-colonnes)
  let col=i=>2*i+2;
  h+='<div class="rgrid half"><div class="rstep a" style="grid-column:'+col(ints[0])+'/'+col(ints[1])+'">'+(ints[1]-ints[0])+' demi-tons</div><div class="rstep b" style="grid-column:'+col(ints[1])+'/'+col(ints[2])+'">'+(ints[2]-ints[1])+' demi-tons</div></div>';
- h+='<div class="rgrid half"><div style="grid-column:'+col(ints[0])+'/'+col(ints[1])+';text-align:center;font-size:10.5px;color:#9e9e9e">'+STEPTXT[quality][0]+'</div><div style="grid-column:'+col(ints[1])+'/'+col(ints[2])+';text-align:center;font-size:10.5px;color:#ffffff">'+STEPTXT[quality][1]+'</div></div>';
+ h+='<div class="rgrid half"><div style="grid-column:'+col(ints[0])+'/'+col(ints[1])+';text-align:center;font-size:10.5px;color:#e5b85c">'+STEPTXT[quality][0]+'</div><div style="grid-column:'+col(ints[1])+'/'+col(ints[2])+';text-align:center;font-size:10.5px;color:#6aa8f0">'+STEPTXT[quality][1]+'</div></div>';
  return h;
 }
 function drawRuler(){
  $('ruler').innerHTML=rulerHTML(state.key,state.quality,false);
  let t={maj:'Majeur : 4 demi-tons (tierce majeure) puis 3 demi-tons.',min:'Mineur : 3 demi-tons (tierce ♭3) puis 4 demi-tons.',dim:'Diminué : 3 demi-tons puis 3 demi-tons (tierce ♭3 et quinte ♭5).'}[state.quality];
- $('rulerIntro').innerHTML=t+' <i class="g1">●</i> fondamentale · <i class="g2">●</i> tierce · <i class="g3">○</i> quinte. Les cases pointillées sont les notes dièses / bémols.';
+ $('rulerIntro').innerHTML=t+' <i class="g1">●</i> fondamentale · <i class="g2">●</i> tierce · <i class="g3">●</i> quinte. Les cases pointillées sont les notes dièses / bémols.';
  drawAllRulers();
 }
 function drawAllRulers(){
@@ -211,7 +282,29 @@ $('qnext').onclick=newQ;$('reset').onclick=()=>{correct=0;total=0;streak=0;$('co
 /* ---------- Apprendre les notes du manche ---------- */
 let nMode='quiz',snd=true,ac=null,qCur=null,qLast='',qAns=false,hunt=null,huntLast=-1,hTimer=null;
 const NAT=[0,2,4,5,7,9,11],pcOf=(s,f)=>(T[s]+f)%12,nm=p=>N[p]+(ACC.includes(p)?'/'+NF[p]:''),ntHTML=(c,t)=>'<span class="nt '+c+'">'+t+'</span>';
-function pingMidi(m,force){if(!snd&&!force)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();let t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=440*Math.pow(2,(m-69)/12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.35,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+1.2);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+1.25)}catch(e){}}
+const ksCache={},distCurve=(()=>{let c=new Float32Array(1024);for(let i=0;i<1024;i++){let x=i/512-1;c[i]=Math.tanh(3.2*x)/Math.tanh(3.2)}return c})();
+function ksBuffer(m){
+ let sr=ac.sampleRate,key=m+'@'+sr;if(ksCache[key])return ksCache[key];
+ let f=440*Math.pow(2,(m-69)/12),N=Math.max(2,Math.round(sr/f-0.5)),len=Math.floor(sr*2),d=new Float32Array(len),g=Math.exp(-1/(f*0.55)),prev=0;
+ for(let i=0;i<N;i++){prev=prev*0.45+(Math.random()*2-1)*0.55;d[i]=prev}
+ for(let i=N;i<len;i++)d[i]=g*0.5*(d[i-N]+(i>N?d[i-N-1]:d[i-N]));
+ let fade=Math.floor(sr*0.25),mx=0;for(let i=0;i<len;i++){if(i>=len-fade)d[i]*=(len-i)/fade;mx=Math.max(mx,Math.abs(d[i]))}
+ for(let i=0;i<len;i++)d[i]*=0.8/(mx||1);
+ let b=ac.createBuffer(1,len,sr);b.copyToChannel(d,0);ksCache[key]=b;return b;
+}
+function pingMidi(m,force){
+ if(!snd&&!force)return;
+ try{
+  ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+  let src=ac.createBufferSource();src.buffer=ksBuffer(m);
+  let pre=ac.createGain();pre.gain.value=2.2;
+  let ws=ac.createWaveShaper();ws.curve=distCurve;ws.oversample='2x';
+  let pk=ac.createBiquadFilter();pk.type='peaking';pk.frequency.value=1800;pk.gain.value=4;pk.Q.value=0.9;
+  let lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=3800;lp.Q.value=0.7;
+  let out=ac.createGain();out.gain.value=0.45;
+  src.connect(pre);pre.connect(ws);ws.connect(pk);pk.connect(lp);lp.connect(out);out.connect(ac.destination);src.start();
+ }catch(e){}
+}
 function ping(s,f){pingMidi(T[s]+f)}
 function vneck(cellFn,sm){
  let h='<div class="vn'+(sm?' s':'')+'"><div class="h"></div>';
@@ -340,13 +433,13 @@ function ivRulerHTML(key,n){
  h+='</div><div class="rgrid">';
  for(let i=0;i<=12;i++)h+='<div class="rc"><div class="rsemi">'+i+'</div></div>';
  h+='</div>';
- if(n>0)h+='<div class="rgrid half"><div class="rstep a" style="grid-column:2/'+(2*n+2)+'">'+DT(n)+'</div></div><div class="rgrid half"><div style="grid-column:2/'+(2*n+2)+';text-align:center;font-size:10.5px;color:#9e9e9e">'+IV[n].short+' ('+IV[n].ab+')</div></div>';
+ if(n>0)h+='<div class="rgrid half"><div class="rstep a" style="grid-column:2/'+(2*n+2)+'">'+DT(n)+'</div></div><div class="rgrid half"><div style="grid-column:2/'+(2*n+2)+';text-align:center;font-size:10.5px;color:#e5b85c">'+IV[n].short+' ('+IV[n].ab+')</div></div>';
  return h;
 }
 function renderIvExp(){
  let r=ivRoot,n=ivN,rp=pcOf(r.s,r.f),tp=(rp+n)%12,c=ivCands(r.s,r.f,n).sort((a,b)=>Math.abs(a[0]-r.s)-Math.abs(b[0]-r.s)||a[0]-b[0]);
  $('ivSel').value=n;
- $('ivBoard').innerHTML=vneck((s,f)=>{if(s===r.s&&f===r.f)return{html:ntHTML('sel',N[rp])};return c.some(x=>x[0]===s&&x[1]===f)?{html:ntHTML('iv',N[tp])}:{}});
+ $('ivBoard').innerHTML=vneck((s,f)=>{if(s===r.s&&f===r.f)return{html:ntHTML('sel',N[rp])};return c.some(x=>x[0]===s&&x[1]===f)?{html:ntHTML('iv',N[tp])}:{}},true);
  $('ivInfo').textContent=IV[n].ab+' de '+nm(rp)+' = '+nm(tp)+' · '+DT(n)+(c.length?' · ex. : '+c.slice(0,3).map(x=>'corde '+SNAME[x[0]]+', frette '+x[1]).join(' ; '):'');
  $('ivRulerIntro').textContent='De '+nm(rp)+' à '+nm(tp)+' : '+DT(n)+' = '+IV[n].nom.toLowerCase()+' ('+IV[n].ab+').';
  $('ivRuler').innerHTML=ivRulerHTML(rp,n);
@@ -401,7 +494,7 @@ document.querySelectorAll('#ivmodes button').forEach(b=>b.onclick=()=>{ivMode=b.
 /* ---------- Navigation ---------- */
 const subState={explore:'triads',learn:'triads',quiz:'triads'};
 function go(page,sub){
- stopTimer();
+ stopTimer();document.documentElement.dataset.p=page;
  if(sub&&subState[page]!==undefined)subState[page]=sub;
  document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===page));
  document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===page));
@@ -428,6 +521,20 @@ document.querySelectorAll('.bbtn').forEach(b=>b.onclick=()=>{
  window.open('https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business='+encodeURIComponent(PAYPAL_EMAIL)+'&amount='+b.dataset.amt+'&currency_code=EUR&item_name='+encodeURIComponent('Une tournée pour le dev (Triad Master)'),'_blank','noopener');
 });
 renderIvTable();
+
+/* ---------- Cours : cartes repliables ---------- */
+document.querySelectorAll('#learn .sub > .card').forEach((c,i,all)=>{
+ let h=c.querySelector(':scope > h3');if(!h)return;
+ let cb=document.createElement('div');cb.className='cb';
+ while(h.nextSibling)cb.appendChild(h.nextSibling);
+ c.appendChild(cb);c.classList.add('acc');
+ h.addEventListener('click',()=>{
+  let was=c.classList.contains('open');
+  c.parentElement.querySelectorAll(':scope > .card.acc').forEach(x=>x.classList.remove('open'));
+  if(!was){c.classList.add('open');if(c.querySelector('#scale'))scale();if(c.querySelector('#rulersAll'))drawAllRulers()}
+ });
+});
+document.querySelectorAll('#learn .sub').forEach(sb=>{let f=sb.querySelector(':scope > .card.acc');if(f)f.classList.add('open')});
 $('key').value='0';find();scale();newQ();update();renderProgress();$('correct').textContent=correct;$('total').textContent=total;$('percent').textContent=total?Math.round(correct/total*100)+'%':'0%';
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 })();

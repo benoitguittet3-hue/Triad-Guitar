@@ -15,4 +15,4 @@ INSTALLATION SUR ANDROID
 IMPORTANT : ce ZIP est une application web installable (PWA), pas un fichier APK. Android exige une adresse HTTPS pour installer une PWA. Ce paquet ne s'installe pas en ouvrant directement index.html depuis le gestionnaire de fichiers.
 
 BOUTONS PAYPAL (accueil)
-L'adresse PayPal qui reçoit les dons se règle dans index.html : cherchez PAYPAL_EMAIL. Les montants (2, 3 et 5 euros) se règlent dans les boutons de la page d'accueil (data-amt).
+Le lien de paiement est dans index.html (variable PP_CODE, encodée). Les montants (2, 3 et 5 euros) se règlent dans les boutons de la page d'accueil (data-amt).

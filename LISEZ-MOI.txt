@@ -4,7 +4,7 @@ Contenu :
 - index.html : application complète
 - manifest.webmanifest : configuration installable
 - sw.js : cache hors connexion
-- icon.svg : icône
+- icon-512.png : icône
 
 INSTALLATION SUR ANDROID
 1. Hébergez le contenu de ce dossier sur un site HTTPS (par exemple GitHub Pages ou Netlify).

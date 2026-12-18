@@ -7,7 +7,6 @@
 <title>Triad Master</title>
 <style>
 :root{--root:#56c49a;--third:#e5b85c;--fifth:#6aa8f0;--bg:#0b0b0b;--panel:#161616;--panel2:#262626;--line:#3d3d3d;--text:#f7f7f7;--muted:#b0b0b0;--a1:#ffffff;--a2:#b8b8b8;--ink:#0b0b0b;--glow:#3a3a3a;color-scheme:dark}
-html[data-p=explore]{--bg:#cfeee0;--panel:#f1fbf6;--panel2:#dcf3e7;--line:#a9d9c1;--text:#16322a;--muted:#4f6e61;--a1:#7fd1ae;--a2:#a9e4c8;--ink:#0d2a20;--glow:#e6f9ef;color-scheme:light}
 
 html[data-p=learn]{--bg:#faf8fe;--panel:#ffffff;--panel2:#ffffff;--line:#e9e1f6;--text:#2a2145;--muted:#6a628a;--a1:#e0d6f7;--a2:#f1ecfc;--ink:#2a2145;--glow:#fdfcff;color-scheme:light}
 html[data-p=quiz]{--bg:#fffaf5;--panel:#ffffff;--panel2:#ffffff;--line:#f7e6d8;--text:#41271a;--muted:#86685a;--a1:#fbd9c3;--a2:#feeadc;--ink:#41271a;--glow:#fffdfb;color-scheme:light}
@@ -67,8 +66,8 @@ ul.tips{padding-left:18px;margin:6px 0 0;color:var(--muted);font-size:13.5px;lin
 .beer{background:none;border:1px dashed #444;border-radius:12px;padding:8px 10px;text-align:center;margin:10px 0 2px;color:#d0d0d0}.beer .bt{display:block;font-size:12px;font-weight:700;filter:grayscale(1)}.beer .bd{display:block;font-size:11px;color:#9a9a9a;margin-top:3px;line-height:1.35}.beer .bb{display:flex;gap:6px;justify-content:center;margin-top:6px}.beer .bbtn{background:transparent;color:#bdbdbd;border:1px solid #444;border-radius:20px;padding:4px 11px;font-size:11px;font-weight:600}.beer .bs{display:block;font-size:9.5px;color:#777;margin-top:5px}
 footer{text-align:center;color:var(--muted);font-size:10.5px;padding:8px}
 
-#explore .sub>h2,#quiz .sub>h2,#explore .sub>h2+p.muted{display:none}
-#explore .big-notes{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;padding:5px 8px;margin:6px 0}#explore .big-notes .small{display:none}#explore .big-notes strong{display:inline;font-size:19px}
+#quiz .sub>h2{display:none}
+.explorer .big-notes{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;padding:5px 8px;margin:6px 0}.explorer .big-notes .small{display:none}.explorer .big-notes strong{display:inline;font-size:19px}
 .hrow h2{margin:2px 0;font-size:15px}
 .legend{margin:2px 0 0}.legend .pill{margin:1px 2px}
 #chordTitle{margin:0 0 2px}
@@ -79,7 +78,7 @@ footer{text-align:center;color:var(--muted);font-size:10.5px;padding:8px}
 .card.acc{padding:8px 12px}
 .page h2{margin:4px 0 2px}
 
-#explore .card>.row .field select,#explore .card>.row select{padding:6px 4px;font-size:13px}#explore .card>.row .field label{font-size:10.5px}#explore .card>.row{gap:6px}
+.explorer .card>.row .field select,.explorer .card>.row select{padding:6px 4px;font-size:13px}.explorer .card>.row .field label{font-size:10.5px}.explorer .card>.row{gap:6px}
 #quiz .row>.stat{padding:4px 6px;display:flex;align-items:baseline;justify-content:center;gap:5px;flex-wrap:wrap}#quiz .row>.stat b{display:inline;font-size:15px}#quiz .row>.stat .small{font-size:10.5px}
 #quiz .sub p.muted{font-size:11px;margin:4px 2px}#quiz .big-notes{padding:5px 8px;margin:6px 0}#quiz .big-notes strong{font-size:22px}
 .vn.s>div{min-height:21px}.vn.s .h{min-height:18px}.vn.s .nt{width:19px;height:19px;font-size:9.5px}
@@ -97,32 +96,45 @@ html[data-p=home] .intro{margin:2px 2px 4px}
 html[data-p=home] .beer{border-color:#555;color:#e6e6e6;margin:8px 0 2px}html[data-p=home] .beer .bd{color:#c8c8c8}html[data-p=home] .beer .bs{color:#9a9a9a}html[data-p=home] .beer .bbtn{color:#eee;border-color:#666}
 html[data-p=home] footer{color:#cfcfcf;padding:6px 8px 4px}
 @media(min-width:600px){main{padding:18px}.hero h1{font-size:30px}}
+
+html[data-p=transpose]{--bg:#f4fbf7;--panel:#fff;--panel2:#fff;--line:#dcefe4;--text:#173a2c;--muted:#58796a;--a1:#cdebd9;--a2:#e4f5ec;--ink:#173a2c;--glow:#f9fdfb;color-scheme:light}
+html[data-p=mynotes]{--bg:#fffdf3;--panel:#fff;--panel2:#fff;--line:#f1e9c6;--text:#3a3216;--muted:#7a6f45;--a1:#f6e9b0;--a2:#fbf3d0;--ink:#3a3216;--glow:#fffef8;color-scheme:light}
+html[data-p=transpose] .card,html[data-p=mynotes] .card{box-shadow:0 1px 6px #0000000d}
+html[data-p=transpose] select,html[data-p=mynotes] select,html[data-p=transpose] .btn.secondary,html[data-p=mynotes] .btn.secondary{background:#fff}
+.nav button{flex:1 1 auto;padding:8px 3px;font-size:11.5px}.seg button{flex:1 1 auto;font-size:12px}
+#learn .cb .card{border:0;box-shadow:none;padding:0;background:none;margin:6px 0}
+#learn .cb .card>h3{font-size:13px;margin:6px 0 2px}
+.fs-wrap{max-width:330px;margin:4px auto 0}.fs-wrap svg{width:100%;height:auto;display:block;-webkit-tap-highlight-color:transparent}
+.fs-sec{fill:#fff;stroke:#d9cdf0;stroke-width:1;cursor:pointer}.fs-sec.in{fill:#f1ecfc}.fs-sec.sel{fill:#c9b8f2}
+.fs-r,.fs-t,.fs-c,.fs-ctr,.fs-ctr2{text-anchor:middle;dominant-baseline:central;pointer-events:none;fill:#2a2145}
+.fs-t{font-size:15px;font-weight:800}.fs-t.m{font-size:12px;font-weight:700}.fs-r{font-size:8.5px;fill:#6a628a;font-weight:700}.fs-c{font-size:8.5px;fill:#6a628a}.fs-ctr{font-size:22px;font-weight:900}.fs-ctr2{font-size:10px;fill:#6a628a}
+.fs-h{margin:4px 0 2px;font-size:14px}.fs-chs{display:flex;gap:4px;margin:6px 0 2px}.fs-ch{flex:1;border:1px solid var(--line);background:#fff;color:var(--text);border-radius:9px;padding:4px 0;line-height:1.15}.fs-ch small{display:block;font-size:9.5px;color:var(--muted);font-weight:700}.fs-ch b{font-size:13px;font-weight:600}.fs-ch.main{background:var(--a2);border-color:var(--a1)}.fs-ch.main b{font-weight:900}
+.nk-lbl{height:18px;font-size:10px}.cgp{font-size:10px;font-weight:900;color:#111;border-radius:6px;padding:1px 6px}
+#cgBoard{padding-bottom:6px}#cgSeg{margin:8px 0 4px}#cgInfo{font-size:12px;margin:6px 0 0}#cgInfo code{background:#ececec;color:#222;border-radius:5px;padding:0 4px}
+textarea,.mn-in{width:100%;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:9px;color:var(--text);font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;resize:vertical;display:block}
+.tp-l{font-size:11.5px;font-weight:700;display:block;margin-bottom:3px}
+.tp-step{display:flex;align-items:center;justify-content:center;gap:14px;margin:8px 0}.tp-step .btn{width:46px;font-size:20px;padding:4px 0;line-height:1.1}.tp-step b{min-width:110px;text-align:center;font-size:15px}
+.tp-out{white-space:pre;overflow-x:auto;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;margin:0;min-height:56px;max-height:34vh;overflow-y:auto}.tp-out b.ch{color:#0b7a4f;font-weight:800}
+#transpose .card{padding:8px 10px}#transpose .field label{font-size:10.5px}#transpose select{padding:6px 4px;font-size:13px}#transpose .row{gap:6px}
+.mn-priv{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:12px;color:var(--muted);margin:4px 0 8px}.mn-warn{background:#fff3f0;border:1px solid #f1c4b8;border-radius:10px;padding:6px 10px;font-size:12px;color:#8a3a22;margin:6px 0}
+.mn-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0;cursor:pointer}.mn-item p{margin:2px 0 0;font-size:12.5px;color:var(--muted);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.mn-top{display:flex;justify-content:space-between;gap:8px}
+.mn-in{font:700 15px system-ui,sans-serif;margin-bottom:6px}.mn-ta{min-height:46vh}
 </style></head>
 <body><main>
 <header class="hero" id="hero"><div class="eyebrow">GUITAR TRAINING STUDIO</div><h1>TRIAD MASTER 🎸</h1><div>Le manche devient ton terrain de jeu.</div><div class="hero-fig"><img class="hero-img" src="hero.webp" alt="Guitariste en noir et blanc" width="630" height="840"><span class="sig"><svg viewBox="0 0 160 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Benoît"><g transform="translate(14 0) skewX(-18)"><path d="M8 50 C9.0 47.7 11.7 41.7 14 36 C16.3 30.3 19.5 21.5 22 16 C24.5 10.5 26.7 5.3 29 3 C31.3 0.7 34.5 1.0 36 2 C37.5 3.0 38.8 6.2 38 9 C37.2 11.8 34.2 16.2 31 19 C27.8 21.8 19.7 25.0 19 26 C18.3 27.0 23.7 24.3 27 25 C30.3 25.7 36.8 27.5 39 30 C41.2 32.5 41.8 37.2 40 40 C38.2 42.8 32.3 45.7 28 47 C23.7 48.3 17.8 48.2 14 48 C10.2 47.8 6.5 46.3 5 46" stroke-width="2.5"/><path d="M26 44 C27.3 42.7 31.5 38.2 34 36 C36.5 33.8 39.3 31.2 41 31 C42.7 30.8 44.5 33.5 44 35 C43.5 36.5 37.7 39.0 38 40 C38.3 41.0 43.7 42.2 46 41 C48.3 39.8 50.5 33.2 52 33 C53.5 32.8 54.2 40.0 55 40 C55.8 40.0 55.7 34.3 57 33 C58.3 31.7 61.5 30.8 63 32 C64.5 33.2 65.0 39.7 66 40 C67.0 40.3 67.5 35.5 69 34 C70.5 32.5 73.2 30.8 75 31 C76.8 31.2 79.7 33.3 80 35 C80.3 36.7 78.0 40.7 77 41 C76.0 41.3 73.7 38.5 74 37 C74.3 35.5 77.2 32.8 79 32 C80.8 31.2 83.5 30.7 85 32 C86.5 33.3 86.8 39.7 88 40 C89.2 40.3 91.3 35.0 92 34" stroke-width="2.1"/><path d="M92 34 C92.2 35.0 92.3 38.5 93 40 C93.7 41.5 94.8 43.3 96 43 C97.2 42.7 99.3 38.8 100 38" stroke-width="2.0"/><path d="M90 25 C90.8 24.5 94.2 22.5 95 22" stroke-width="1.8"/><path d="M108 14 C107.8 16.0 107.3 22.0 107 26 C106.7 30.0 105.7 35.2 106 38 C106.3 40.8 107.5 42.7 109 43 C110.5 43.3 114.0 40.5 115 40" stroke-width="2.2"/><path d="M96 29 C98.0 28.8 103.3 28.7 108 28 C112.7 27.3 117.7 26.0 124 25 C130.3 24.0 142.3 22.5 146 22" stroke-width="2.0"/><path d="M124 34 C126.3 33.5 133.3 31.7 138 31 C142.7 30.3 149.7 30.2 152 30" stroke-width="1.4"/></g></svg></span></div><div class="stats"><div class="stat"><b id="score">0</b><span class="small">Points</span></div><div class="stat"><b id="level">1</b><span class="small">Niveau</span></div><div class="stat"><b id="streak">0</b><span class="small">Série</span></div></div></header>
 <div class="mini hidden" id="mini"><b>TRIAD MASTER 🎸</b><span><b id="mscore">0</b> pts · niv. <b id="mlevel">1</b> · série <b id="mstreak">0</b></span></div>
-<nav class="nav"><button class="active" data-page="home">Accueil</button><button data-page="explore">Explorer</button><button data-page="learn">Cours</button><button data-page="quiz">Quiz</button><button data-page="progress">Progrès</button></nav>
+<nav class="nav"><button class="active" data-page="home">Accueil</button><button data-page="learn">Cours</button><button data-page="quiz">Quiz</button><button data-page="transpose">Transposer</button><button data-page="mynotes">Notes</button><button data-page="progress">Progrès</button></nav>
 <section id="home" class="page active">
-<p class="intro">Triad Master t'apprend à lire le manche : trouve tes <b>triades</b>, retiens où vivent les <b>notes</b> et reconnais chaque <b>intervalle</b>. Dix minutes par jour suffisent.</p>
+<p class="intro">Triad Master t'apprend à lire le manche : trouve tes <b>triades</b>, retiens où vivent les <b>notes</b> et reconnais chaque <b>intervalle</b>. Découvre aussi le <b>cercle des quintes</b>, la méthode <b>CAGED</b>, et <b>transpose</b> tes chansons.</p>
 <div class="beer"><span class="bt">🍻 Une tournée pour le dev ?</span><span class="bd">Si Triad Master t'aide à progresser, offre-moi un verre : sans mousse, sans pression, l'appli reste gratuite.</span><div class="bb"><button class="bbtn" data-amt="2">galopin · 2 €</button><button class="bbtn" data-amt="3">demi · 3 €</button><button class="bbtn" data-amt="5">pinte · 5 €</button></div><span class="bs" id="beerMsg">100 % volontaire · paiement sécurisé via PayPal</span></div>
 </section>
-<section id="explore" class="page">
-<div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button></div>
-<div class="sub" data-sub="triads">
-<h2>Explorateur de triades</h2><p class="muted">Choisis un accord, un jeu de cordes et un renversement.</p>
-<div class="card"><div class="row"><div class="field"><label>Tonalité</label><select id="key"></select></div><div class="field"><label>Type</label><select id="quality"><option value="maj">Majeur</option><option value="min">Mineur</option><option value="dim">Diminué</option></select></div><div class="field"><label>Cordes</label><select id="strings"><option value="123">1–2–3</option><option value="234">2–3–4</option><option value="345">3–4–5</option></select></div><div class="field"><label>Renvers.</label><select id="inversion"><option value="0">Fond.</option><option value="1">1er</option><option value="2">2e</option></select></div></div><button class="btn" id="find" style="margin-top:14px">Trouver ma triade →</button></div>
-<div class="card"><h3 id="chordTitle">Do majeur</h3><div class="big-notes"><span class="small">LES TROIS NOTES</span><strong id="notes">C – E – G</strong><span class="muted" id="formula">1 – 3 – 5</span></div><div class="legend"><span class="pill"><i class="g1">●</i> Fondamentale</span><span class="pill"><i class="g2">●</i> Tierce</span><span class="pill"><i class="g3">●</i> Quinte</span></div><div class="board" id="board"></div><p class="nk-hint">↔ Défile le manche (24 frettes) · cordes grisées = non jouées</p><p class="muted" id="shapeInfo"></p><div class="row"><button class="btn secondary" id="prev">↺ Précédente</button><button class="btn secondary" id="next">Position suivante ↻</button></div></div>
-<div class="card"><h3>Échelle des demi-tons <span class="small">· pointillés = ♯ / ♭</span></h3><p class="muted" id="rulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ruler"></div></div></div>
-</div>
-<div class="sub hidden" data-sub="notes"><div class="hrow"><h2>Les notes sur le manche</h2><button class="btn secondary sndBtn">🔊 Son activé</button></div><p class="muted">Observe le manche et écoute chaque note en la touchant.</p><div class="card"><div class="field"><label>Afficher</label><select id="nFilter"></select></div><div id="nMapBoard"></div><p class="muted" id="nMapInfo" style="text-align:center"></p></div></div>
-<div class="sub hidden" data-sub="intervals"><h2>Explorateur d'intervalles</h2><p class="muted">Touche une case du manche pour choisir ta note de départ, puis choisis l'intervalle : les cases dorées montrent où il se trouve.</p>
-<div class="card"><div class="row" style="align-items:flex-end"><div class="field"><label>Intervalle</label><select id="ivSel"></select></div><button class="btn secondary" id="ivPlay" style="width:auto;padding:8px 12px">🔊 Écouter</button></div><div style="margin-top:4px"><span class="pill"><i class="g1">●</i> Note de départ</span><span class="pill"><i class="g2">●</i> Intervalle</span></div><div id="ivBoard"></div><p class="muted" id="ivInfo" style="text-align:center"></p></div>
-<div class="card"><h3>Sur l'échelle des demi-tons</h3><p class="muted" id="ivRulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ivRuler"></div></div></div></div>
-</section>
 <section id="learn" class="page">
-<div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button></div>
+<div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button><button data-sub="fifths">Quintes</button><button data-sub="caged">CAGED</button></div>
 <div class="sub" data-sub="triads">
 <h2>L'école des triades</h2>
+<div class="card explorer"><h3>🎯 Explorer sur le manche</h3><div class="card"><div class="row"><div class="field"><label>Tonalité</label><select id="key"></select></div><div class="field"><label>Type</label><select id="quality"><option value="maj">Majeur</option><option value="min">Mineur</option><option value="dim">Diminué</option></select></div><div class="field"><label>Cordes</label><select id="strings"><option value="123">1–2–3</option><option value="234">2–3–4</option><option value="345">3–4–5</option></select></div><div class="field"><label>Renvers.</label><select id="inversion"><option value="0">Fond.</option><option value="1">1er</option><option value="2">2e</option></select></div></div><button class="btn" id="find" style="margin-top:14px">Trouver ma triade →</button></div>
+<div class="card"><h3 id="chordTitle">Do majeur</h3><div class="big-notes"><span class="small">LES TROIS NOTES</span><strong id="notes">C – E – G</strong><span class="muted" id="formula">1 – 3 – 5</span></div><div class="legend"><span class="pill"><i class="g1">●</i> Fondamentale</span><span class="pill"><i class="g2">●</i> Tierce</span><span class="pill"><i class="g3">●</i> Quinte</span></div><div class="board" id="board"></div><p class="nk-hint">↔ Défile le manche (24 frettes) · cordes grisées = non jouées</p><p class="muted" id="shapeInfo"></p><div class="row"><button class="btn secondary" id="prev">↺ Précédente</button><button class="btn secondary" id="next">Position suivante ↻</button></div></div>
+<div class="card"><h3>Échelle des demi-tons <span class="small">· pointillés = ♯ / ♭</span></h3><p class="muted" id="rulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ruler"></div></div></div></div>
 <div class="card"><h3>Triade majeure</h3><strong>1 – 3 – 5</strong><p class="muted">Fondamentale, tierce majeure et quinte juste. Exemple : Do – Mi – Sol.</p></div>
 <div class="card"><h3>Triade mineure</h3><strong>1 – ♭3 – 5</strong><p class="muted">Fondamentale, tierce mineure et quinte juste. Exemple : La – Do – Mi.</p></div>
 <div class="card"><h3>Triade diminuée</h3><strong>1 – ♭3 – ♭5</strong><p class="muted">Fondamentale, tierce mineure et quinte diminuée. Exemple : Si – Ré – Fa.</p></div>
@@ -131,13 +143,28 @@ html[data-p=home] footer{color:#cfcfcf;padding:6px 8px 4px}
 <div class="card"><h3>Triades dans une gamme majeure</h3><div id="scale" class="row" style="flex-wrap:wrap"></div><p class="muted">I majeur · ii mineur · iii mineur · IV majeur · V majeur · vi mineur · vii diminué.</p></div>
 </div>
 <div class="sub hidden" data-sub="notes"><h2>L'école des notes</h2>
-<div class="card"><h3>Une méthode en 3 étapes</h3><p class="muted"><b>1. Repères</b> : observe le manche et écoute chaque note.<br><b>2. Quelle note ?</b> : reconnais-la vite (les cases ratées reviennent plus souvent).<br><b>3. Chasse</b> : trouve toutes les occurrences d'une note.</p><div class="row"><button class="btn secondary" data-goto="explore" data-sub="notes">Voir le manche</button><button class="btn" data-goto="quiz" data-sub="notes">S'entraîner</button></div></div>
+<div class="card explorer"><h3>🎯 Explorer sur le manche</h3><div class="hrow" style="margin:0 0 4px"><span class="muted">Touche une note pour l'entendre.</span><button class="btn secondary sndBtn">🔊 Son activé</button></div><div class="card"><div class="field"><label>Afficher</label><select id="nFilter"></select></div><div id="nMapBoard"></div><p class="muted" id="nMapInfo" style="text-align:center"></p></div></div>
+<div class="card"><h3>Une méthode en 3 étapes</h3><p class="muted"><b>1. Repères</b> : observe le manche et écoute chaque note.<br><b>2. Quelle note ?</b> : reconnais-la vite (les cases ratées reviennent plus souvent).<br><b>3. Chasse</b> : trouve toutes les occurrences d'une note.</p><div class="row"><button class="btn" data-goto="quiz" data-sub="notes">S'entraîner</button></div></div>
 <div class="card"><h3>Les astuces qui font gagner du temps</h3><ul class="tips"><li><b>7 notes naturelles</b> : C D E F G A B (Do Ré Mi Fa Sol La Si).</li><li><b>Entre deux naturelles</b> : 2 frettes (un ton), sauf <b>E–F</b> et <b>B–C</b> : 1 frette (un demi-ton). Les cases pointillées sont les dièses / bémols.</li><li><b>Frette 12</b> = même note que la corde à vide.</li><li><b>Frette 5</b> = la note de la corde à vide juste à côté (sauf sur la corde de Sol : frette 4 pour Si).</li><li><b>Forme d'octave</b> : 2 cordes plus haut et 2 frettes plus loin (3 frettes si le saut passe entre Sol et Si).</li></ul></div></div>
 <div class="sub hidden" data-sub="intervals"><h2>L'école des intervalles</h2>
+<div class="card explorer"><h3>🎯 Explorer sur le manche</h3><div class="card"><div class="row" style="align-items:flex-end"><div class="field"><label>Intervalle</label><select id="ivSel"></select></div><button class="btn secondary" id="ivPlay" style="width:auto;padding:8px 12px">🔊 Écouter</button></div><div style="margin-top:4px"><span class="pill"><i class="g1">●</i> Note de départ</span><span class="pill"><i class="g2">●</i> Intervalle</span></div><div id="ivBoard"></div><p class="muted" id="ivInfo" style="text-align:center"></p></div>
+<div class="card"><h3>Sur l'échelle des demi-tons</h3><p class="muted" id="ivRulerIntro"></p><div class="ruler-wrap"><div class="ruler" id="ivRuler"></div></div></div></div>
 <div class="card"><h3>Qu'est-ce qu'un intervalle ?</h3><p class="muted">C'est la distance entre deux notes, comptée en demi-tons : sur le manche, <b>une frette = un demi-ton</b>. Son nom combine un numéro (seconde, tierce, quarte…) et une qualité : <b>juste</b> (quarte, quinte, octave), <b>majeur / mineur</b> (seconde, tierce, sixte, septième). Mineur = majeur moins un demi-ton.</p></div>
 <div class="card"><h3>Les 12 intervalles</h3><p class="muted">Touche une ligne pour écouter l'intervalle. Les repères sonores sont les premières notes de chaque morceau.</p><div id="ivTable"></div></div>
 <div class="card"><h3>Le lien avec les triades</h3><p class="muted">Une triade empile deux tierces :<br>▸ <b>Majeure</b> = tierce majeure (4) + tierce mineure (3)<br>▸ <b>Mineure</b> = tierce mineure (3) + tierce majeure (4)<br>▸ <b>Diminuée</b> = tierce mineure (3) + tierce mineure (3)</p></div>
 <div class="card"><h3>Astuces sur le manche</h3><ul class="tips"><li><b>Même corde</b> : l'intervalle est n frettes plus loin (une tierce majeure = 4 frettes).</li><li><b>Corde du dessus</b> : enlève 5 frettes (4 entre Sol et Si). Exemple : la quinte juste est 2 frettes plus loin sur la corde du dessus.</li><li><b>Octave</b> : 2 cordes plus haut, 2 frettes plus loin.</li></ul></div></div>
+<div class="sub hidden" data-sub="fifths"><h2>Le cercle des quintes</h2>
+<div class="card explorer"><h3>🎯 Le cercle interactif</h3><p class="muted" style="margin:0 0 2px">Touche une tonalité : le cercle montre ses voisines, ses accords et son armature.</p><div class="fs-wrap"><svg id="fsSvg" viewBox="0 0 320 320" role="img" aria-label="Cercle des quintes"></svg></div><div id="fsInfo"></div></div>
+<div class="card"><h3>Comment lire le cercle</h3><p class="muted">Chaque case est une tonalité majeure ; <b>en montant d'un cran vers la droite, on monte d'une quinte</b> (7 demi-tons) : Do → Sol → Ré → La… Chaque cran vers la droite ajoute <b>un dièse</b> à l'armature ; chaque cran vers la gauche ajoute <b>un bémol</b>. En bas, Fa♯ et Sol♭ sont la même touche du manche.</p></div>
+<div class="card"><h3>L'anneau intérieur : les relatifs mineurs</h3><p class="muted">Sous chaque majeur se trouve son <b>relatif mineur</b> : mêmes notes, mais on part de la 6e note de la gamme. Do majeur et La mineur n'ont aucune altération ; Sol majeur et Mi mineur ont un seul dièse…</p></div>
+<div class="card"><h3>La règle des 3 voisines</h3><p class="muted">Une tonalité et ses deux voisines (à gauche : le <b>IV</b>, à droite : le <b>V</b>) forment la base de la plupart des chansons. En Do : <b>Do (I) · Fa (IV) · Sol (V)</b>. Leurs relatifs mineurs donnent les accords <b>vi</b>, <b>ii</b> et <b>iii</b>.</p></div>
+<div class="card"><h3>Retenir les armatures</h3><ul class="tips"><li><b>Ordre des dièses</b> : Fa Do Sol Ré La Mi Si.</li><li><b>Ordre des bémols</b> : Si Mi La Ré Sol Do Fa (l'inverse).</li><li><b>Astuce dièses</b> : la tonalité est un demi-ton au-dessus du dernier dièse (Sol : Fa♯ → Sol).</li><li><b>Astuce bémols</b> : la tonalité est l'avant-dernier bémol (Si♭ Mi♭ → Si♭ majeur).</li></ul></div></div>
+<div class="sub hidden" data-sub="caged"><h2>La méthode CAGED</h2>
+<div class="card explorer"><h3>🎯 Les 5 formes sur le manche</h3><div class="row" style="align-items:flex-end"><div class="field"><label>Accord majeur</label><select id="cgKey"></select></div><button class="btn secondary" id="cgPlay" style="width:auto;padding:8px 12px">🔊 Écouter</button></div><div class="seg" id="cgSeg"><button data-s="all" class="active">Tout</button><button data-s="C">C</button><button data-s="A">A</button><button data-s="G">G</button><button data-s="E">E</button><button data-s="D">D</button></div><div class="board" id="cgBoard"></div><p class="nk-hint">↔ Défile le manche · couleurs = zone de chaque forme · ● vert = fondamentale</p><p class="muted" id="cgInfo"></p></div>
+<div class="card"><h3>C'est quoi, CAGED ?</h3><p class="muted">Cinq accords ouverts (<b>C, A, G, E, D</b>) que l'on peut <b>déplacer le long du manche</b> en les barrant : chacun devient un accord majeur dans n'importe quelle tonalité. Mis bout à bout, ils couvrent tout le manche et s'enchaînent toujours dans le même ordre : <b>C → A → G → E → D</b>, puis on repart plus haut.</p></div>
+<div class="card"><h3>Comment s'en servir</h3><ul class="tips"><li><b>Choisis une tonalité</b> et regarde les 5 zones : tu y vois où trouver l'accord, partout sur le manche.</li><li><b>Repère la fondamentale</b> (point vert) dans chaque forme : c'est ton point d'appui pour improviser ou changer de position.</li><li><b>Passe d'une forme à la suivante</b> : même accord, mais plus aigu ou plus grave, sans changer de tonalité.</li><li><b>Une forme décalée</b> se joue en barré : la frette de décalage est celle du barré.</li></ul></div>
+<div class="card"><h3>Où est la fondamentale ?</h3><ul class="tips"><li><b>Forme de C</b> : sur la corde de La (5e).</li><li><b>Forme de A</b> : sur la corde de La (5e).</li><li><b>Forme de G</b> : sur le Mi grave (6e).</li><li><b>Forme de E</b> : sur le Mi grave (6e).</li><li><b>Forme de D</b> : sur la corde de Ré (4e).</li></ul></div>
+<div class="card"><h3>Les barrés que tu connais déjà</h3><p class="muted">Les deux formes les plus utilisées : le <b>barré en forme de E</b> (fondamentale sur le Mi grave, ex. Fa majeur = frette 1) et le <b>barré en forme de A</b> (fondamentale sur la corde de La, ex. Si♭ majeur = frette 1). Les trois autres formes sont des variantes plus aiguës du même accord.</p></div></div>
 </section>
 <section id="quiz" class="page">
 <div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button></div>
@@ -156,6 +183,20 @@ html[data-p=home] footer{color:#cfcfcf;padding:6px 8px 4px}
 <div class="card"><div class="field"><label>Niveau</label><select id="ivLevel"><option value="common">Courants (2M, 3m, 3M, 4J, 5J, 8J)</option><option value="all">Tous les intervalles</option></select></div>
 <div id="ivQBoard"></div><div class="big-notes"><span class="small" id="ivQLabel"></span><strong id="ivQText"></strong></div><div id="ivAns"></div><div class="feedback hidden" id="ivFeed" aria-live="polite"></div><button class="btn hidden" id="ivNext" style="margin-top:10px">Intervalle suivant →</button></div>
 <div class="row"><div class="stat"><b id="ivC">0</b><span class="small">Bonnes réponses</span></div><div class="stat"><b id="ivT">0</b><span class="small">Questions</span></div><div class="stat"><b id="ivP">0%</b><span class="small">Réussite</span></div></div><p class="muted">+5 points par bonne réponse. Reconnaître : lis la forme sur le manche. Construire : trouve la note.</p></div>
+</section>
+<section id="transpose" class="page">
+<h2>Transposer une chanson</h2><p class="muted">Colle les accords (avec ou sans paroles) et choisis la nouvelle tonalité.</p>
+<div class="card"><label class="tp-l" for="tpIn">Accords de la chanson</label><textarea id="tpIn" rows="7" spellcheck="false" placeholder="C        G       Am     F&#10;Colle ici tes paroles et tes accords…"></textarea><div class="row" style="margin-top:6px"><button class="btn secondary" id="tpEx">Exemple</button></div></div>
+<div class="card"><div class="row"><div class="field"><label>Départ</label><select id="tpFrom"></select></div><div class="field"><label>Arrivée</label><select id="tpTo"></select></div></div>
+<div class="tp-step"><button class="btn secondary" id="tpMinus" aria-label="Un demi-ton plus bas">−</button><b id="tpSemi">0 demi-ton</b><button class="btn secondary" id="tpPlus" aria-label="Un demi-ton plus haut">+</button></div>
+<div class="row"><div class="field"><label>Notation</label><select id="tpNot"><option value="same">Idem saisie</option><option value="en">C D E</option><option value="fr">Do Ré Mi</option></select></div><div class="field"><label>Altérations</label><select id="tpAcc"><option value="auto">Auto</option><option value="sharp">Dièses ♯</option><option value="flat">Bémols ♭</option></select></div><div class="field"><label>Capo</label><select id="tpCapo"></select></div></div></div>
+<div class="card"><h3 id="tpTitle">Résultat</h3><pre id="tpOut" class="tp-out"></pre><p class="muted" id="tpHint"></p><div class="row"><button class="btn secondary" id="tpCopy">Copier</button><button class="btn secondary" id="tpSave">Enregistrer dans mes notes</button></div></div>
+</section>
+<section id="mynotes" class="page">
+<h2>Mes notes</h2><p class="mn-priv">🔒 Tes notes restent sur cet appareil : elles ne sont ni envoyées ni partagées avec les autres utilisateurs.</p>
+<div id="mnWarn" class="mn-warn hidden">⚠️ Le stockage de l'appareil est bloqué : tes notes seront perdues à la fermeture de l'appli.</div>
+<div id="mnListV"><div class="row"><button class="btn" id="mnNew">＋ Nouvelle note</button><button class="btn secondary hidden" id="mnExport" style="width:auto">Exporter .txt</button></div><div id="mnList"></div></div>
+<div id="mnEdV" class="hidden"><div class="card"><input id="mnTitle" class="mn-in" type="text" maxlength="80" placeholder="Titre" autocomplete="off"><textarea id="mnText" class="mn-ta" rows="11" spellcheck="false" placeholder="Accords, positions, objectifs, idées…"></textarea><div class="row" style="margin-top:6px"><button class="btn secondary" id="mnBack">← Liste</button><button class="btn secondary" id="mnCopy">Copier</button><button class="btn secondary" id="mnDel">Supprimer</button></div></div></div>
 </section>
 <section id="progress" class="page"><h2>Mon évolution</h2><div class="row"><div class="stat"><b id="pscore">0</b><span class="small">Points gagnés</span></div><div class="stat"><b id="plevel">Débutant</b><span class="small">Niveau</span></div></div><div class="card"><div class="row" style="justify-content:space-between"><b>Progression vers 100 points</b><b id="pct">0%</b></div><div class="progress" style="margin-top:12px"><span id="bar" style="width:0%"></span></div></div>
 <h3 class="th">🎹 Triades</h3><div class="card"><div class="row"><div class="stat"><b id="ptq">0%</b><span class="small">Réussite au quiz</span></div><div class="stat"><b id="exploredCount">0</b><span class="small">Combinaisons explorées (défi : 5)</span></div></div><button class="btn" id="practice" style="margin-top:12px">Reprendre l'exploration</button></div>
@@ -292,7 +333,7 @@ function scale(){let r=+$('key').value,deg=[0,2,4,5,7,9,11],ty=['M','m','m','M',
 $('key').addEventListener('change',scale);
 function newQ(){let r=Math.floor(Math.random()*12),ty=['maj','min','dim'][Math.floor(Math.random()*3)],ns=F[ty].map(x=>(r+x)%12),rot=Math.floor(Math.random()*3);ns=ns.slice(rot).concat(ns.slice(0,rot));q={r,ty,ns};answered=false;$('qnotes').textContent=ns.map(x=>N[x]).join(' – ');$('qcount').textContent='Question '+(total+1);$('feedback').classList.add('hidden');$('qnext').classList.add('hidden');document.querySelectorAll('[data-answer]').forEach(b=>{b.disabled=false;b.className='choice'})}
 $('choices').onclick=e=>{let b=e.target.closest('[data-answer]');if(!b||answered)return;answered=true;total++;let ok=b.dataset.answer===q.ty;if(ok){correct++;score+=10;streak++}else streak=0;document.querySelectorAll('[data-answer]').forEach(x=>{x.disabled=true;if(x.dataset.answer===q.ty)x.classList.add('correct');else if(x===b)x.classList.add('wrong')});$('feedback').classList.remove('hidden');$('feedback').textContent=ok?'✓ Bravo ! +10 points.':'✗ Bonne réponse : '+QN[q.ty]+'. Formule : '+FL[q.ty]+'.';$('qnext').classList.remove('hidden');$('correct').textContent=correct;$('total').textContent=total;$('percent').textContent=Math.round(correct/total*100)+'%';save()};
-$('qnext').onclick=newQ;$('reset').onclick=()=>{correct=0;total=0;streak=0;$('correct').textContent=0;$('total').textContent=0;$('percent').textContent='0%';newQ();save()};$('practice').onclick=()=>document.querySelector('[data-page="explore"]').click();
+$('qnext').onclick=newQ;$('reset').onclick=()=>{correct=0;total=0;streak=0;$('correct').textContent=0;$('total').textContent=0;$('percent').textContent='0%';newQ();save()};$('practice').onclick=()=>go('learn','triads');
 
 /* ---------- Apprendre les notes du manche ---------- */
 let nMode='quiz',snd=true,ac=null,qCur=null,qLast='',qAns=false,hunt=null,huntLast=-1,hTimer=null;
@@ -507,7 +548,7 @@ $('ivAns').onclick=e=>{
 $('ivNext').onclick=newIvQ;$('ivLevel').onchange=newIvQ;
 document.querySelectorAll('#ivmodes button').forEach(b=>b.onclick=()=>{ivMode=b.dataset.m;document.querySelectorAll('#ivmodes button').forEach(x=>x.classList.toggle('active',x===b));newIvQ()});
 /* ---------- Navigation ---------- */
-const subState={explore:'triads',learn:'triads',quiz:'triads'};
+const subState={learn:'triads',quiz:'triads'};
 function go(page,sub){
  stopTimer();document.documentElement.dataset.p=page;
  if(sub&&subState[page]!==undefined)subState[page]=sub;
@@ -519,10 +560,13 @@ function go(page,sub){
   document.querySelectorAll('#'+page+' > .subseg button').forEach(b=>b.classList.toggle('active',b.dataset.sub===sb));
   document.querySelectorAll('#'+page+' > .sub').forEach(d=>d.classList.toggle('hidden',d.dataset.sub!==sb));
  }
- if(page==='explore'&&sb==='triads')draw();
- if(page==='explore'&&sb==='notes')renderMap();
- if(page==='explore'&&sb==='intervals')renderIvExp();
- if(page==='learn'&&sb==='triads'){scale();drawAllRulers()}
+ if(page==='learn'&&sb==='triads'){draw();scale();drawAllRulers()}
+ if(page==='learn'&&sb==='notes')renderMap();
+ if(page==='learn'&&sb==='intervals')renderIvExp();
+ if(page==='learn'&&sb==='fifths')renderFifths();
+ if(page==='learn'&&sb==='caged')renderCaged();
+ if(page==='transpose')tpUpdate();
+ if(page==='mynotes'){mnCur=null;mnList();mnShow('list')}
  if(page==='quiz'&&sb==='notes')setNMode(nMode);
  if(page==='quiz'&&sb==='intervals')newIvQ();
  if(page==='progress')renderNStats();
@@ -547,10 +591,229 @@ document.querySelectorAll('#learn .sub > .card').forEach((c,i,all)=>{
  h.addEventListener('click',()=>{
   let was=c.classList.contains('open');
   c.parentElement.querySelectorAll(':scope > .card.acc').forEach(x=>x.classList.remove('open'));
-  if(!was){c.classList.add('open');if(c.querySelector('#scale'))scale();if(c.querySelector('#rulersAll'))drawAllRulers()}
+  if(!was){c.classList.add('open');if(c.querySelector('#scale'))scale();if(c.querySelector('#rulersAll'))drawAllRulers();if(c.querySelector('#board'))draw();if(c.querySelector('#nMapBoard'))renderMap();if(c.querySelector('#ivBoard'))renderIvExp();if(c.querySelector('#cgBoard'))renderCaged()}
  });
 });
 document.querySelectorAll('#learn .sub').forEach(sb=>{let f=sb.querySelector(':scope > .card.acc');if(f)f.classList.add('open')});
+
+/* ===================== Cercle des quintes ===================== */
+const FSL='CDEFGAB',FSP=[0,2,4,5,7,9,11],FSF=['Do','Ré','Mi','Fa','Sol','La','Si'],FSM=[0,2,4,5,7,9,11];
+const fsAcc=n=>n>0?'♯'.repeat(n):n<0?'♭'.repeat(-n):'';
+const fsSp=(li,pc)=>{pc=((pc%12)+12)%12;let d=(((pc-FSP[li])%12)+12)%12;if(d>6)d-=12;return{li,acc:d,pc}};
+const fsEn=n=>FSL[n.li]+fsAcc(n.acc),fsFr=n=>FSF[n.li]+fsAcc(n.acc);
+const FSK=[[0,0],[4,7],[1,2],[5,9],[2,4],[6,11],[3,6],[1,1],[5,8],[2,3],[6,10],[3,5]];
+const FSC=['0','1♯','2♯','3♯','4♯','5♯','6♯/6♭','5♭','4♭','3♭','2♭','1♭'];
+const FSR=['I','ii','iii','IV','V','vi','vii°'],FSQ=['','m','m','','','m','°'],FSI={'':[0,4,7],m:[0,3,7],'°':[0,3,6]};
+const fsScale=k=>FSM.map((iv,i)=>fsSp((FSK[k][0]+i)%7,FSK[k][1]+iv));
+let fsKey=0;
+function fsPlay(pc,q){let base=45+((pc-9+12)%12);FSI[q].forEach((iv,i)=>setTimeout(()=>pingMidi(base+iv),i*120))}
+function fsPath(i,r0,r1){
+ let a0=(-90+30*i-15)*Math.PI/180,a1=(-90+30*i+15)*Math.PI/180,P=(r,a)=>(160+r*Math.cos(a)).toFixed(1)+' '+(160+r*Math.sin(a)).toFixed(1);
+ return 'M'+P(r1,a0)+'A'+r1+' '+r1+' 0 0 1 '+P(r1,a1)+'L'+P(r0,a1)+'A'+r0+' '+r0+' 0 0 0 '+P(r0,a0)+'Z';
+}
+function renderFifths(){
+ let k=fsKey,sc=fsScale(k),h='';
+ for(let i=0;i<12;i++){
+  let th=(-90+30*i)*Math.PI/180,d=(i-k+12)%12,inK=d===0||d===1||d===11,s=fsScale(i);
+  let mx=160+126*Math.cos(th),my=160+126*Math.sin(th),nx=160+79*Math.cos(th),ny=160+79*Math.sin(th);
+  let rm=d===0?'I':d===1?'V':d===11?'IV':'',rn=d===0?'vi':d===1?'iii':d===11?'ii':'';
+  h+='<path class="fs-sec'+(i===k?' sel':inK?' in':'')+'" data-k="'+i+'" d="'+fsPath(i,100,152)+'"/>';
+  h+='<path class="fs-sec'+(inK?' in':'')+'" data-k="'+i+'" data-m="1" d="'+fsPath(i,58,100)+'"/>';
+  h+='<text class="fs-r" x="'+mx.toFixed(1)+'" y="'+(my-13).toFixed(1)+'">'+rm+'</text>';
+  h+='<text class="fs-t" x="'+mx.toFixed(1)+'" y="'+my.toFixed(1)+'">'+fsEn(s[0])+'</text>';
+  h+='<text class="fs-c" x="'+mx.toFixed(1)+'" y="'+(my+13).toFixed(1)+'">'+FSC[i]+'</text>';
+  h+='<text class="fs-t m" x="'+nx.toFixed(1)+'" y="'+(ny-4).toFixed(1)+'">'+fsEn(s[5])+'m</text>';
+  h+='<text class="fs-r" x="'+nx.toFixed(1)+'" y="'+(ny+9).toFixed(1)+'">'+rn+'</text>';
+ }
+ h+='<text class="fs-ctr" x="160" y="150">'+fsEn(sc[0])+'</text><text class="fs-ctr2" x="160" y="169">majeur</text><text class="fs-ctr2" x="160" y="183">= '+fsEn(sc[5])+'m</text>';
+ $('fsSvg').innerHTML=h;
+ let sig=k===0?'aucune altération':k<=6?k+' dièse'+(k>1?'s':'')+' : '+'FCGDAEB'.slice(0,k).split('').map(x=>x+'♯').join(' '):(12-k)+' bémol'+(12-k>1?'s':'')+' : '+'BEADGCF'.slice(0,12-k).split('').map(x=>x+'♭').join(' ');
+ if(k===6)sig+=' (ou G♭ majeur : 6 bémols, mêmes touches du manche)';
+ let chips=sc.map((n,i)=>'<button class="fs-ch'+(i===0||i===3||i===4?' main':'')+'" data-i="'+i+'"><small>'+FSR[i]+'</small><b>'+fsEn(n)+FSQ[i]+'</b></button>').join('');
+ $('fsInfo').innerHTML='<p class="fs-h"><b>'+fsEn(sc[0])+' majeur</b> <span class="muted">('+fsFr(sc[0])+')</span> · relatif : <b>'+fsEn(sc[5])+'m</b> <span class="muted">('+fsFr(sc[5])+' mineur)</span></p>'
+  +'<p class="muted"><b>Armature</b> : '+sig+'</p><p class="muted"><b>Notes</b> : '+sc.map(fsEn).join(' ')+'</p><div class="fs-chs">'+chips+'</div>'
+  +'<p class="small">Touche un accord pour l\'entendre. I, IV et V (en gras) sont les plus utilisés : c\'est la case choisie et ses deux voisines.</p>';
+}
+$('fsSvg').onclick=e=>{let p=e.target.closest('[data-k]');if(!p)return;fsKey=+p.dataset.k;renderFifths();let sc=fsScale(fsKey);if(p.dataset.m)fsPlay(sc[5].pc,'m');else fsPlay(sc[0].pc,'')};
+$('fsInfo').onclick=e=>{let b=e.target.closest('.fs-ch');if(!b)return;let i=+b.dataset.i;fsPlay(fsScale(fsKey)[i].pc,FSQ[i])};
+
+/* ===================== Méthode CAGED ===================== */
+const CG=[
+ {n:'C',r:0,f:[-1,3,2,0,1,0],c:'#ff8f8f',s:'corde de La (5e)'},
+ {n:'A',r:9,f:[-1,0,2,2,2,0],c:'#ffd166',s:'corde de La (5e)'},
+ {n:'G',r:7,f:[3,2,0,0,0,3],c:'#7fe0a8',s:'Mi grave (6e)'},
+ {n:'E',r:4,f:[0,2,2,1,0,0],c:'#6ab7ff',s:'Mi grave (6e)'},
+ {n:'D',r:2,f:[-1,-1,0,2,3,2],c:'#c9a0ff',s:'corde de Ré (4e)'}];
+let cgKey=0,cgSel='all';
+function cgShapes(K){
+ return CG.map(s=>{let off=((K-s.r)%12+12)%12,fr=s.f.map(x=>x<0?-1:x+off),u=fr.filter(x=>x>=0);return Object.assign({},s,{off,fr,lo:Math.min(...u),hi:Math.max(...u)})}).sort((a,b)=>a.lo-b.lo||a.hi-b.hi);
+}
+const cgTxt=fr=>fr.map(x=>x<0?'x':x).join(' ');
+function renderCaged(){
+ let K=cgKey,sh=cgShapes(K),MX=15,all=cgSel==='all',cur=all?null:sh.find(s=>s.n===cgSel);
+ let zoneOf=f=>{if(all){let best=null,bd=99;sh.forEach(s=>{if(f>=s.lo&&f<=s.hi){let d=Math.abs((s.lo+s.hi)/2-f);if(d<bd){bd=d;best=s}}});return best}return cur&&f>=cur.lo&&f<=cur.hi?cur:null};
+ let h='<div class="neck" style="--cw:34px;grid-template-columns:28px repeat('+(MX+1)+',var(--cw))">';
+ h+='<div class="nk-lbl nk-corner"></div>';
+ for(let f=0;f<=MX;f++){let s=(all?sh:cur?[cur]:[]).find(x=>Math.round((x.lo+x.hi)/2)===f);h+='<div class="nk-lbl">'+(s?'<span class="cgp" style="background:'+s.c+'">'+s.n+'</span>':'')+'</div>'}
+ h+='<div class="nk-num nk-corner"></div>';
+ for(let f=0;f<=MX;f++){let on=cur&&f>=cur.lo&&f<=cur.hi;h+='<div class="nk-num'+(on?' on':'')+'">'+f+'</div>'}
+ for(let s=5;s>=0;s--){
+  let muted=cur&&cur.fr[s]<0;
+  h+='<div class="nk-str'+(muted?' off':'')+'">'+SNAME[s]+(muted?'×':'')+'</div>';
+  for(let f=0;f<=MX;f++){
+   let z=zoneOf(f),p=(T[s]+f)%12,rel=((p-K)%12+12)%12,dot='';
+   if(all?(rel===0||rel===4||rel===7):(cur&&cur.fr[s]===f))dot='<span class="dot'+(rel===0?' root':rel===7?' fifth':'')+'">'+N[p]+'</span>';
+   h+='<div class="nk-cell'+(f===0?' f0':'')+(muted?' off':'')+'"'+(z?' style="background:'+z.c+'30"':'')+'>'+dot+'</div>';
+  }
+ }
+ h+='<div class="nk-inlay nk-corner"></div>';
+ for(let f=0;f<=MX;f++)h+='<div class="nk-inlay">'+([3,5,7,9,15].includes(f)?'<i></i>':f===12?'<i></i><i></i>':'')+'</div>';
+ h+='</div>';
+ $('cgBoard').innerHTML=h;
+ document.querySelectorAll('#cgSeg button').forEach(b=>b.classList.toggle('active',b.dataset.s===cgSel));
+ let name=nm(K)+' majeur';
+ if(all)$('cgInfo').innerHTML='<b>'+name+'</b> : 5 façons de le jouer. Ordre sur le manche : '+sh.map(s=>'<b style="color:inherit">'+s.n+'</b> <span class="muted">('+s.lo+'–'+s.hi+')</span>').join(' → ');
+ else $('cgInfo').innerHTML='<b>Forme de '+cur.n+'</b> pour '+name+' : <code>'+cgTxt(cur.f)+'</code>'+(cur.off?' → déplacée de '+cur.off+' fret'+(cur.off>1?'tes':'te')+' : <code>'+cgTxt(cur.fr)+'</code> (barré frette '+cur.off+')':' → accord ouvert')+'<br><span class="muted">La fondamentale est sur la '+cur.s+'.</span>';
+ $('cgBoard').scrollTo({left:0});
+}
+function cgStrum(fr,t0){for(let s=0;s<6;s++)if(fr[s]>=0)setTimeout(()=>pingMidi(T[s]+fr[s]),t0+s*60)}
+$('cgPlay').onclick=()=>{let sh=cgShapes(cgKey);if(cgSel==='all')sh.forEach((s,i)=>cgStrum(s.fr,i*1500));else{let c=sh.find(s=>s.n===cgSel);if(c)cgStrum(c.fr,0)}};
+$('cgSeg').onclick=e=>{let b=e.target.closest('button');if(!b)return;cgSel=b.dataset.s;renderCaged()};
+$('cgKey').onchange=()=>{cgKey=+$('cgKey').value;renderCaged()};
+N.forEach((n,i)=>{let o=document.createElement('option');o.value=i;o.textContent=nm(i)+' · '+FR[i];$('cgKey').append(o)});
+
+/* ===================== Transposer ===================== */
+const TPE=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],TPEF=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'];
+const TPF=['Do','Do#','Ré','Ré#','Mi','Fa','Fa#','Sol','Sol#','La','La#','Si'],TPFF=['Do','Réb','Ré','Mib','Mi','Fa','Solb','Sol','Lab','La','Sib','Si'];
+const TPR={C:0,D:2,E:4,F:5,G:7,A:9,B:11,Do:0,'Ré':2,Re:2,Mi:4,Fa:5,Sol:7,La:9,Si:11};
+const TPCH=/^(Sol|Do|Ré|Re|Mi|Fa|La|Si|[A-G])([#♯b♭]?)(.*)$/,TPSUF=/^(?:m|min|M|maj|dim|aug|sus|add|\+|°|ø|-|\d|[#♯b♭]|\(|\)|,|\.)*$/,TPFR=/^(Sol|Do|Ré|Re|Mi|Fa|La|Si)$/;
+const tpAcc=a=>a==='#'||a==='♯'?1:(a==='b'||a==='♭'?-1:0);
+const escH=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function tpParse(t){
+ let m=t.match(TPCH);if(!m)return null;
+ let rest=m[3],bass=null,si=rest.indexOf('/');
+ if(si>=0){let bm=rest.slice(si+1).match(/^(Sol|Do|Ré|Re|Mi|Fa|La|Si|[A-G])([#♯b♭]?)$/);if(!bm)return null;bass=bm;rest=rest.slice(0,si)}
+ if(!TPSUF.test(rest))return null;
+ let a=tpAcc(m[2]);
+ return{pc:((TPR[m[1]]+a)%12+12)%12,fr:TPFR.test(m[1]),acc:a,suf:rest,bass:bass?((TPR[bass[1]]+tpAcc(bass[2]))%12+12)%12:null,bfr:bass?TPFR.test(bass[1]):false,minor:/^(m(?!aj)|min|-)/.test(rest)};
+}
+function tpN(pc,fr,flat,uni){let n=(fr?(flat?TPFF:TPF):(flat?TPEF:TPE))[((pc%12)+12)%12];return uni?n.replace(/#$/,'♯').replace(/b$/,'♭'):n}
+function tpName(c,sem,flat,nota,uni){
+ let fr=nota==='same'?c.fr:nota==='fr',s=tpN(c.pc+sem,fr,flat,uni)+c.suf;
+ if(c.bass!=null){let bf=nota==='same'?c.bfr:nota==='fr';s+='/'+tpN(c.bass+sem,bf,flat,uni)}
+ return s;
+}
+const TPSEP=/^(?:\||\|\||\/|-|–|—|%|x\d+|\(x\d+\)|×\d+|N\.?C\.?|:|\.{2,}|…|:\||\|:|\*|→|>|~)$/i,TPLAB=/^[A-Za-zÀ-ÿ0-9 ._-]+:$/;
+const tpSplit=t=>{let m=t.match(/^([|(\[]*)(.*?)([|)\]:,.;]*)$/);return{pre:m[1],core:m[2],post:m[3]}};
+function tpIsChordLine(line){
+ let toks=line.trim().split(/\s+/).filter(Boolean),n=0;
+ if(!toks.length)return false;
+ for(const t of toks){let c=tpSplit(t).core;if(c&&tpParse(c)){n++;continue}if(TPSEP.test(t)||TPLAB.test(t))continue;return false}
+ return n>0;
+}
+function tpDetect(text){
+ let first=null,count=0,fl=0,sh=0;
+ const see=c=>{count++;if(!first)first=c;if(c.acc<0)fl++;if(c.acc>0)sh++};
+ text.split(/\r?\n/).forEach(l=>{
+  if(tpIsChordLine(l))l.trim().split(/\s+/).forEach(t=>{let c=tpSplit(t).core,p=c&&tpParse(c);if(p)see(p)});
+  else(l.match(/\[([^\]]+)\]/g)||[]).forEach(b=>{let p=tpParse(b.slice(1,-1).trim());if(p)see(p)});
+ });
+ return{first,count,flats:fl,sharps:sh,uni:/[♯♭]/.test(text)};
+}
+function tpTransposeText(text,sem,flat,nota,uni){
+ let P=[],H=[];
+ text.split(/\r?\n/).forEach(l=>{
+  if(tpIsChordLine(l)){
+   let op='',oh='',col=0,first=true,re=/\S+/g,m;
+   while((m=re.exec(l))){
+    let sp=tpSplit(m[0]),c=sp.core&&tpParse(sp.core),t,h;
+    if(c){let nn=tpName(c,sem,flat,nota,uni);t=sp.pre+nn+sp.post;h=escH(sp.pre)+'<b class="ch">'+escH(nn)+'</b>'+escH(sp.post)}else{t=m[0];h=escH(m[0])}
+    let need=first?m.index-col:Math.max(1,m.index-col);if(need<0)need=0;
+    op+=' '.repeat(need);oh+=' '.repeat(need);col+=need;op+=t;oh+=h;col+=t.length;first=false;
+   }
+   P.push(op);H.push(oh);
+  }else{
+   let rep=x=>{let c=tpParse(x.trim());return c?tpName(c,sem,flat,nota,uni):null};
+   P.push(l.replace(/\[([^\]]+)\]/g,(m,x)=>{let r=rep(x);return r?'['+r+']':m}));
+   H.push(escH(l).replace(/\[([^\]]+)\]/g,(m,x)=>{let r=rep(x.replace(/&amp;/g,'&'));return r?'[<b class="ch">'+escH(r)+'</b>]':m}));
+  }
+ });
+ return{plain:P.join('\n'),html:H.join('\n')};
+}
+let tpSemi=0,tpPlain='';
+const tpFlatFor=(pc,minor)=>(minor?[2,7,0,5,10,3]:[5,10,3,8,1]).includes(pc);
+function tpUpdate(){
+ let text=$('tpIn').value;try{localStorage.setItem('triadMasterTpDraft',text)}catch(e){}
+ let d=tpDetect(text),fs=$('tpFrom').value,from=fs==='auto'?(d.first?d.first.pc:0):+fs,minor=d.first?d.first.minor:false;
+ $('tpFrom').options[0].textContent='Auto : '+(d.first?tpN(from,false,d.flats>d.sharps,true)+(minor?'m':''):'—');
+ let target=((from+tpSemi)%12+12)%12;$('tpTo').value=target;
+ let capo=+$('tpCapo').value,eff=tpSemi-capo,pref=$('tpAcc').value,disp=((from+eff)%12+12)%12,flat;
+ if(pref==='flat')flat=true;else if(pref==='sharp')flat=false;else if(((eff%12)+12)%12===0)flat=d.flats>d.sharps;else flat=tpFlatFor(disp,minor);
+ $('tpSemi').textContent=(tpSemi>0?'+':tpSemi<0?'−':'')+Math.abs(tpSemi)+' demi-ton'+(Math.abs(tpSemi)>1?'s':'');
+ let r=tpTransposeText(text,eff,flat,$('tpNot').value,d.uni);tpPlain=r.plain;
+ let tf=pref==='flat'?true:pref==='sharp'?false:tpFlatFor(target,minor),tn=tpN(target,false,tf,true)+(minor?'m':''),fn=d.first?tpN(from,false,d.flats>d.sharps,true)+(minor?'m':''):tpN(from,false,false,true);
+ $('tpTitle').textContent='Résultat'+(d.count?' · '+fn+' → '+tn:'');
+ if(!d.count){$('tpHint').textContent=text.trim()?'Aucun accord reconnu. Écris-les comme C, Am, F#m7, Sol, Ré mineur (Rém)…':'Colle tes accords ci-dessus : le résultat apparaît ici.';$('tpOut').innerHTML=escH(text);return}
+ $('tpHint').textContent=d.count+' accord'+(d.count>1?'s':'')+' transposé'+(d.count>1?'s':'')+(capo?' · capo frette '+capo+' : tu joues les formes de '+tpN(disp,false,flat,true)+(minor?'m':'')+' et ça sonne en '+tn:'');
+ $('tpOut').innerHTML=r.html;
+}
+(()=>{
+ let f=$('tpFrom'),t=$('tpTo'),add=(s,v,l)=>{let o=document.createElement('option');o.value=v;o.textContent=l;s.append(o)};
+ add(f,'auto','Auto');for(let i=0;i<12;i++){let l=nm(i)+' · '+FR[i];add(f,i,l);add(t,i,l)}
+ let c=$('tpCapo');add(c,0,'Sans');for(let i=1;i<=9;i++)add(c,i,'Frette '+i);
+})();
+$('tpIn').oninput=tpUpdate;
+['tpFrom','tpNot','tpAcc','tpCapo'].forEach(id=>$(id).onchange=tpUpdate);
+$('tpTo').onchange=()=>{let d=tpDetect($('tpIn').value),fs=$('tpFrom').value,from=fs==='auto'?(d.first?d.first.pc:0):+fs,x=((+$('tpTo').value-from)%12+12)%12;tpSemi=x>6?x-12:x;tpUpdate()};
+$('tpMinus').onclick=()=>{tpSemi=Math.max(-11,tpSemi-1);tpUpdate()};
+$('tpPlus').onclick=()=>{tpSemi=Math.min(11,tpSemi+1);tpUpdate()};
+$('tpEx').onclick=()=>{$('tpIn').value='Intro: C   G   Am   F\n\nC              G\nVoici une ligne de paroles\nAm             F\nAvec les accords au-dessus\n\n[C]Ou en [G]format [Am]ChordPro [F]aussi\n';tpSemi=2;tpUpdate()};
+function tpCopy(text,btn){
+ let done=()=>{if(!btn)return;let o=btn.dataset.o||btn.textContent;btn.dataset.o=o;btn.textContent='Copié ✓';setTimeout(()=>btn.textContent=o,1400)};
+ let fb=()=>{let t=document.createElement('textarea');t.value=text;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){}t.remove()};
+ try{if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done,fb);else fb()}catch(e){fb()}
+}
+$('tpCopy').onclick=()=>tpCopy(tpPlain,$('tpCopy'));
+$('tpSave').onclick=()=>{
+ if(!tpPlain.trim())return;
+ mnNewNote($('tpTitle').textContent.replace('Résultat','Transposition').replace(' · ',' : '),tpPlain);
+ let b=$('tpSave'),o=b.dataset.o||b.textContent;b.dataset.o=o;b.textContent='Ajouté ✓';setTimeout(()=>b.textContent=o,1400);
+};
+try{let dr=localStorage.getItem('triadMasterTpDraft');if(dr)$('tpIn').value=dr}catch(e){}
+
+/* ===================== Notes personnelles (restent sur l'appareil) ===================== */
+const MNK='triadMasterNotes';let mn=[],mnCur=null,mnArm=false,mnOK=true;
+try{let v=JSON.parse(localStorage.getItem(MNK)||'[]');if(Array.isArray(v))mn=v}catch(e){}
+try{localStorage.setItem('triadMasterT','1');localStorage.removeItem('triadMasterT')}catch(e){mnOK=false}
+function mnSave(){try{localStorage.setItem(MNK,JSON.stringify(mn));mnOK=true}catch(e){mnOK=false}$('mnWarn').classList.toggle('hidden',mnOK)}
+const mnFmt=ts=>{try{return new Date(ts).toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}catch(e){return ''}};
+function mnNewNote(title,text){let n={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),title:title||'',text:text||'',ts:Date.now()};mn.unshift(n);mnSave();return n}
+function mnList(){
+ let L=mn.slice().sort((a,b)=>b.ts-a.ts);
+ $('mnList').innerHTML=L.length?L.map(n=>'<div class="mn-item" data-id="'+n.id+'"><div class="mn-top"><b>'+escH(n.title||'Sans titre')+'</b><span class="small">'+mnFmt(n.ts)+'</span></div><p>'+escH((n.text||'').replace(/\s+/g,' ').slice(0,90)||'Note vide')+'</p></div>').join(''):'<p class="muted" style="text-align:center;margin:18px 6px">Aucune note pour l\'instant.<br>Touche « ＋ Nouvelle » pour noter tes accords, positions ou objectifs.</p>';
+ $('mnExport').classList.toggle('hidden',!L.length);$('mnWarn').classList.toggle('hidden',mnOK);
+}
+function mnShow(v){$('mnListV').classList.toggle('hidden',v!=='list');$('mnEdV').classList.toggle('hidden',v!=='edit')}
+function mnOpen(id){mnCur=mn.find(n=>n.id===id);if(!mnCur)return;$('mnTitle').value=mnCur.title;$('mnText').value=mnCur.text;mnArm=false;$('mnDel').textContent='Supprimer';mnShow('edit')}
+function mnBackToList(){if(mnCur&&!mnCur.title.trim()&&!mnCur.text.trim()){mn=mn.filter(n=>n!==mnCur);mnSave()}mnCur=null;mnList();mnShow('list')}
+$('mnNew').onclick=()=>{let n=mnNewNote();mnOpen(n.id);$('mnTitle').focus()};
+$('mnList').onclick=e=>{let it=e.target.closest('.mn-item');if(it)mnOpen(it.dataset.id)};
+$('mnTitle').oninput=$('mnText').oninput=()=>{if(!mnCur)return;mnCur.title=$('mnTitle').value;mnCur.text=$('mnText').value;mnCur.ts=Date.now();mnSave()};
+$('mnBack').onclick=mnBackToList;
+$('mnDel').onclick=()=>{
+ if(!mnCur)return;
+ if(!mnArm){mnArm=true;$('mnDel').textContent='Confirmer ?';setTimeout(()=>{mnArm=false;$('mnDel').textContent='Supprimer'},3000);return}
+ mn=mn.filter(n=>n!==mnCur);mnSave();mnCur=null;mnList();mnShow('list');
+};
+$('mnCopy').onclick=()=>{if(mnCur)tpCopy((mnCur.title?mnCur.title+'\n\n':'')+mnCur.text,$('mnCopy'))};
+$('mnExport').onclick=()=>{
+ if(!mn.length)return;
+ let txt=mn.slice().sort((a,b)=>b.ts-a.ts).map(n=>(n.title||'Sans titre')+' ('+mnFmt(n.ts)+')\n'+n.text).join('\n\n----------\n\n');
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain;charset=utf-8'}));a.download='mes-notes-triad-master.txt';
+ document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},600);
+};
+
+renderFifths();renderCaged();tpUpdate();mnList();
 $('key').value='0';find();scale();newQ();update();renderProgress();$('correct').textContent=correct;$('total').textContent=total;$('percent').textContent=total?Math.round(correct/total*100)+'%':'0%';
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 })();

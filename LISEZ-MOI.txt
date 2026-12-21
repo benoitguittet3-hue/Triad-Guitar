@@ -1,10 +1,10 @@
 TRIAD MASTER – VERSION ANDROID (PWA)
 
 NOUVEAUTES (v13)
-- Cours > Gammes : 12 gammes (majeure, mineure, pentatoniques, blues, harmonique, melodique, modes) avec schemas, usages et differences ; Quiz > Gammes.
+- Theorie > Gammes : 12 gammes (majeure, mineure, pentatoniques, blues, harmonique, melodique, modes) avec schemas, usages et differences ; Quiz > Gammes.
 
 NOUVEAUTES (v12)
-- Cours regroupe tout : Triades, Notes, Intervalles (avec leurs explorateurs sur le manche), Quintes (cercle des quintes) et CAGED.
+- Theorie regroupe tout : Triades, Notes, Intervalles (avec leurs explorateurs sur le manche), Quintes (cercle des quintes) et CAGED.
 - Onglet Transposer : colle les accords d'une chanson, choisis la tonalite ou le capo, copie le resultat.
 - Onglet Memo : memo personnel, stockees uniquement sur l'appareil de l'utilisateur (jamais dans les fichiers ni partage).
 

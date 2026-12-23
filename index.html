@@ -4,6 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b0b0b"><meta name="description" content="Apprends les triades à la guitare avec Triad Master.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Triad Master"><meta property="og:title" content="Triad Master 🎸 Apprends la guitare"><meta property="og:description" content="Triades, gammes, CAGED, cercle des quintes, intervalles, quiz et transposition d'accords. Gratuit, sur ton téléphone."><meta property="og:url" content="https://benoitguittet3-hue.github.io/Triad-Guitar/"><meta property="og:image" content="https://benoitguittet3-hue.github.io/Triad-Guitar/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image">
 <title>Triad Master</title>
 <style>
 :root{--root:#56c49a;--third:#e5b85c;--fifth:#6aa8f0;--bg:#0b0b0b;--panel:#161616;--panel2:#262626;--line:#3d3d3d;--text:#f7f7f7;--muted:#b0b0b0;--a1:#ffffff;--a2:#b8b8b8;--ink:#0b0b0b;--glow:#3a3a3a;color-scheme:dark}
@@ -63,7 +64,6 @@ ul.tips{padding-left:18px;margin:6px 0 0;color:var(--muted);font-size:13.5px;lin
 .mini{display:flex;justify-content:space-between;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 10px;font-size:12.5px;margin-bottom:6px}
 .ivrow{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line);cursor:pointer}.ivrow:first-child{border-top:0}.ivab{min-width:44px;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:5px 0;font-weight:800}.ivm{flex:1;min-width:0}.ivm b{display:block;font-size:13.5px}.ivm span{font-size:12px;color:var(--muted)}.ivn{font-size:12px;color:var(--muted);font-weight:800;white-space:nowrap}
 .progress{height:8px;background:var(--panel2);border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--a1),var(--a2))}
-.beer{background:none;border:1px dashed #444;border-radius:12px;padding:8px 10px;text-align:center;margin:10px 0 2px;color:#d0d0d0}.beer .bt{display:block;font-size:12px;font-weight:700;filter:grayscale(1)}.beer .bd{display:block;font-size:11px;color:#9a9a9a;margin-top:3px;line-height:1.35}.beer .bb{display:flex;gap:6px;justify-content:center;margin-top:6px}.beer .bbtn{background:transparent;color:#bdbdbd;border:1px solid #444;border-radius:20px;padding:4px 11px;font-size:11px;font-weight:600}.beer .bs{display:block;font-size:9.5px;color:#777;margin-top:5px}
 footer{text-align:center;color:var(--muted);font-size:10.5px;padding:8px}
 
 #quiz .sub>h2{display:none}
@@ -88,13 +88,12 @@ html[data-p=home]{background:#000;--muted:#c4c4c4}
 html[data-p=home] body{min-height:100vh;min-height:100dvh;background:linear-gradient(180deg,#0b0b0b 0%,#4a4a4a 46%,#000 100%) fixed}
 html[data-p=home] main{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 html[data-p=home] .hero{flex:1 1 auto;display:flex;flex-direction:column;border:1px solid #ffffff1f;box-shadow:0 6px 22px #0007}
-.hero-fig{position:relative;flex:1 1 0;min-height:230px;max-height:min(132vw,660px);margin:10px 0 8px;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #000a}
+.hero-fig{position:relative;flex:1 1 0;min-height:230px;margin:10px 0 8px;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #000a}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
 .sig{position:absolute;right:7%;bottom:4%;width:19%;color:#fff;pointer-events:none;transform:rotate(-4deg);filter:drop-shadow(0 1px 2px #000c);line-height:0}.sig svg{width:100%;height:auto;display:block}
 html[data-p=home] .nav{background:#141414;margin-bottom:6px}
 html[data-p=home] .intro{margin:2px 2px 4px}
-html[data-p=home] .beer{border-color:#555;color:#e6e6e6;margin:8px 0 2px}html[data-p=home] .beer .bd{color:#c8c8c8}html[data-p=home] .beer .bs{color:#9a9a9a}html[data-p=home] .beer .bbtn{color:#eee;border-color:#666}
-html[data-p=home] footer{color:#cfcfcf;padding:6px 8px 4px}
+html[data-p=home] html[data-p=home] html[data-p=home] html[data-p=home] html[data-p=home] footer{color:#cfcfcf;padding:6px 8px 4px}
 @media(min-width:600px){main{padding:18px}.hero h1{font-size:30px}}
 
 html[data-p=transpose]{--bg:#f4fbf7;--panel:#fff;--panel2:#fff;--line:#dcefe4;--text:#173a2c;--muted:#58796a;--a1:#cdebd9;--a2:#e4f5ec;--ink:#173a2c;--glow:#f9fdfb;color-scheme:light}
@@ -143,7 +142,7 @@ html .btn.fsnBtn{margin-top:8px;font-size:13.5px;padding:9px;background:#d93636!
 <nav class="nav"><button class="active" data-page="home">Accueil</button><button data-page="learn">Théorie</button><button data-page="quiz">Quiz</button><button data-page="transpose">Transposer</button><button data-page="mynotes">Mémo</button><button data-page="progress">Progrès</button></nav>
 <section id="home" class="page active">
 <p class="intro">Triad Master t'apprend à lire le manche : trouve tes <b>triades</b>, retiens où vivent les <b>notes</b> et reconnais chaque <b>intervalle</b>. Découvre aussi le <b>cercle des quintes</b>, les <b>gammes</b>, la méthode <b>CAGED</b>, et <b>transpose</b> tes chansons.</p>
-<div class="beer"><span class="bt">🍻 Une tournée pour le dev ?</span><span class="bd">Si Triad Master t'aide à progresser, offre-moi un verre : sans mousse, sans pression, l'appli reste gratuite.</span><div class="bb"><button class="bbtn" data-amt="2">galopin · 2 €</button><button class="bbtn" data-amt="3">demi · 3 €</button><button class="bbtn" data-amt="5">pinte · 5 €</button></div><span class="bs" id="beerMsg">100 % volontaire · paiement sécurisé via PayPal</span></div>
+
 </section>
 <section id="learn" class="page">
 <div class="seg subseg"><button class="active" data-sub="triads">Triades</button><button data-sub="notes">Notes</button><button data-sub="intervals">Intervalles</button><button data-sub="fifths">Quintes</button><button data-sub="caged">CAGED</button><button data-sub="scales">Gammes</button></div>
@@ -237,7 +236,6 @@ html .btn.fsnBtn{margin-top:8px;font-size:13.5px;padding:9px;background:#d93636!
 
 <div id="fsn" class="hidden" role="dialog" aria-label="Manche en plein écran"><div class="fsn-h"><b id="fsnTitle"></b><span id="fsnTools"></span><button id="fsnPlay" aria-label="Écouter">🔊</button><button id="fsnClose" aria-label="Fermer">✕</button></div><div id="fsnBody" class="board"></div><p class="fsn-hint">Manche de la frette 0 à 19 · tourne ton téléphone en paysage si besoin · ✕ pour fermer</p></div>
 <script>
-const PP_CODE='c2FuZHJpbmVjbGVtZW50NjU=';
 (()=>{
 const $=id=>document.getElementById(id),
 N=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'],
@@ -626,11 +624,6 @@ function go(page,sub){
 document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>go(b.dataset.page));
 document.querySelectorAll('.subseg button').forEach(b=>b.onclick=()=>go(b.closest('.page').id,b.dataset.sub));
 document.addEventListener('click',e=>{let c=e.target.closest('[data-goto]');if(!c||c.closest('.nav'))return;go(c.dataset.goto,c.dataset.sub)});
-document.querySelectorAll('.bbtn').forEach(b=>b.onclick=()=>{
- let id='';try{id=atob(PP_CODE)}catch(e){}
- if(!id){$('beerMsg').textContent='Bouton PayPal bientôt activé 🍻';return}
- window.open('https://www.paypal.me/'+id+'/'+b.dataset.amt+'EUR','_blank','noopener');
-});
 renderIvTable();
 
 /* ---------- Cours : cartes repliables ---------- */
